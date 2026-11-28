@@ -187,6 +187,16 @@ static void write_obs(uint64_t frame, const uint32_t *argb, uint8_t want_rgb) {
         obs.entities[ec].kind = (gObjectEvents[i].graphicsId == OBJ_EVENT_GFX_ITEM_BALL) ? 2 : 1;
         ec++;
     }
+    /* Exporta todas as portas, escadas e warps do mapa atual (kind = 3). */
+    if (gMain.callback1 == CB1_Overworld && gMapHeader.events != NULL && gMapHeader.events->warps != NULL) {
+        int wc = gMapHeader.events->warpCount;
+        for (int i = 0; i < wc && ec < 16; i++) {
+            obs.entities[ec].x = gMapHeader.events->warps[i].x;
+            obs.entities[ec].y = gMapHeader.events->warps[i].y;
+            obs.entities[ec].kind = 3;
+            ec++;
+        }
+    }
     obs.entity_count = ec;
 
     if (gSaveBlock1Ptr != NULL && !obs.in_battle && gMain.callback1 == CB1_Overworld) {
