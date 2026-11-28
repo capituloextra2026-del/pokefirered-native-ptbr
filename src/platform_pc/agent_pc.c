@@ -21,7 +21,9 @@
 #include "global.h"
 #include "battle.h"
 #include "event_data.h"
+#include "fieldmap.h"
 #include "main.h"
+#include "metatile_behavior.h"
 #include "money.h"
 #include "overworld.h"
 #include "pokemon.h"
@@ -73,6 +75,7 @@ typedef struct {
     uint64_t flags_bitmap;
     uint8_t  entity_count;
     AgentEntity entities[16];
+    uint8_t  adj_tiles[4]; /* 0=UP, 1=DOWN, 2=LEFT, 3=RIGHT: 0=livre,1=parede,2=porta/warp,3=mato,4=agua,5=pulo,6=npc,7=item */
     uint8_t  screen_gray[120 * 80];
 } AgentObs;
 #pragma pack(pop)
@@ -185,6 +188,38 @@ static void write_obs(uint64_t frame, const uint32_t *argb, uint8_t want_rgb) {
         ec++;
     }
     obs.entity_count = ec;
+
+    if (gSaveBlock1Ptr != NULL && !obs.in_battle) {
+        static const int kDx[4] = { 0, 0, -1, 1 };
+        static const int kDy[4] = { -1, 1, 0, 0 };
+        for (int d = 0; d < 4; d++) {
+            int tx = (int)obs.x + kDx[d];
+            int ty = (int)obs.y + kDy[d];
+            uint8_t code = 0;
+            for (uint8_t j = 0; j < ec; j++) {
+                if (obs.entities[j].x == tx && obs.entities[j].y == ty) {
+                    code = (obs.entities[j].kind == 2) ? 7 : 6;
+                    break;
+                }
+            }
+            if (code == 0) {
+                u8 beh = (u8)MapGridGetMetatileBehaviorAt((s16)(tx + 7), (s16)(ty + 7));
+                if (MetatileBehavior_IsWarpDoor(beh) || MetatileBehavior_IsWarpDoor_2(beh) || MetatileBehavior_IsWarpPad(beh)) {
+                    code = 2;
+                } else if (MetatileBehavior_IsTallGrass(beh)) {
+                    code = 3;
+                } else if (MetatileBehavior_IsSurfable(beh)) {
+                    code = 4;
+                } else if (MetatileBehavior_IsJumpEast(beh) || MetatileBehavior_IsJumpWest(beh)
+                           || MetatileBehavior_IsJumpNorth(beh) || MetatileBehavior_IsJumpSouth(beh)) {
+                    code = 5;
+                } else if (MapGridGetCollisionAt(tx + 7, ty + 7)) {
+                    code = 1;
+                }
+            }
+            obs.adj_tiles[d] = code;
+        }
+    }
 
     if (argb) {
         /* Downsample 240x160 ARGB -> 120x80 grayscale (2x2 nearest). */
