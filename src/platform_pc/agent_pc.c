@@ -27,6 +27,8 @@
 #include "money.h"
 #include "overworld.h"
 #include "pokemon.h"
+#include "save.h"
+extern u32 gSaveCounter;
 #include "script.h"
 #include "constants/event_objects.h"
 #include "constants/flags.h"
@@ -139,6 +141,7 @@ static void write_obs(uint64_t frame, const uint32_t *argb, uint8_t want_rgb) {
     }
     obs.in_battle = (gMain.inBattle != 0) ? 1 : 0;
     obs.dialog_active = ScriptContext_IsEnabled() ? 1 : 0;
+    obs.menu_state = (uint8_t)(gSaveCounter & 0xFFu); /* contador real de saves in-game */
     obs.player_free = (gMain.callback1 == CB1_Overworld && !ArePlayerFieldControlsLocked() && !ScriptContext_IsEnabled()) ? 1 : 0;
 
     uint8_t badges = 0;
