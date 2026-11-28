@@ -1,0 +1,8445 @@
+{
+  "gTypeNames": {
+    "max_bytes": 7,
+    "entries": [
+      {
+        "index": 0,
+        "id": "TYPE_NORMAL",
+        "en": "NORMAL",
+        "pt_br": "NORMAL"
+      },
+      {
+        "index": 1,
+        "id": "TYPE_FIGHTING",
+        "en": "FIGHT",
+        "pt_br": "LUTAD."
+      },
+      {
+        "index": 2,
+        "id": "TYPE_FLYING",
+        "en": "FLYING",
+        "pt_br": "VOAD."
+      },
+      {
+        "index": 3,
+        "id": "TYPE_POISON",
+        "en": "POISON",
+        "pt_br": "VENEN."
+      },
+      {
+        "index": 4,
+        "id": "TYPE_GROUND",
+        "en": "GROUND",
+        "pt_br": "TERRA"
+      },
+      {
+        "index": 5,
+        "id": "TYPE_ROCK",
+        "en": "ROCK",
+        "pt_br": "PEDRA"
+      },
+      {
+        "index": 6,
+        "id": "TYPE_BUG",
+        "en": "BUG",
+        "pt_br": "INSETO"
+      },
+      {
+        "index": 7,
+        "id": "TYPE_GHOST",
+        "en": "GHOST",
+        "pt_br": "FANT."
+      },
+      {
+        "index": 8,
+        "id": "TYPE_STEEL",
+        "en": "STEEL",
+        "pt_br": "AÇO"
+      },
+      {
+        "index": 9,
+        "id": "TYPE_MYSTERY",
+        "en": "???",
+        "pt_br": "???"
+      },
+      {
+        "index": 10,
+        "id": "TYPE_FIRE",
+        "en": "FIRE",
+        "pt_br": "FOGO"
+      },
+      {
+        "index": 11,
+        "id": "TYPE_WATER",
+        "en": "WATER",
+        "pt_br": "ÁGUA"
+      },
+      {
+        "index": 12,
+        "id": "TYPE_GRASS",
+        "en": "GRASS",
+        "pt_br": "GRAMA"
+      },
+      {
+        "index": 13,
+        "id": "TYPE_ELECTRIC",
+        "en": "ELECTR",
+        "pt_br": "ELÉTR."
+      },
+      {
+        "index": 14,
+        "id": "TYPE_PSYCHIC",
+        "en": "PSYCHC",
+        "pt_br": "PSÍQ."
+      },
+      {
+        "index": 15,
+        "id": "TYPE_ICE",
+        "en": "ICE",
+        "pt_br": "GELO"
+      },
+      {
+        "index": 16,
+        "id": "TYPE_DRAGON",
+        "en": "DRAGON",
+        "pt_br": "DRAGÃO"
+      },
+      {
+        "index": 17,
+        "id": "TYPE_DARK",
+        "en": "DARK",
+        "pt_br": "SOMBR."
+      }
+    ]
+  },
+  "gAbilityNames": {
+    "max_bytes": 13,
+    "entries": [
+      {
+        "index": 0,
+        "id": "ABILITY_NONE",
+        "en": "-------",
+        "pt_br": "-------"
+      },
+      {
+        "index": 1,
+        "id": "ABILITY_STENCH",
+        "en": "STENCH",
+        "pt_br": "FEDOR"
+      },
+      {
+        "index": 2,
+        "id": "ABILITY_DRIZZLE",
+        "en": "DRIZZLE",
+        "pt_br": "GAROA"
+      },
+      {
+        "index": 3,
+        "id": "ABILITY_SPEED_BOOST",
+        "en": "SPEED BOOST",
+        "pt_br": "IMPULSO VEL."
+      },
+      {
+        "index": 4,
+        "id": "ABILITY_BATTLE_ARMOR",
+        "en": "BATTLE ARMOR",
+        "pt_br": "ARMAD. BAT."
+      },
+      {
+        "index": 5,
+        "id": "ABILITY_STURDY",
+        "en": "STURDY",
+        "pt_br": "ROBUSTEZ"
+      },
+      {
+        "index": 6,
+        "id": "ABILITY_DAMP",
+        "en": "DAMP",
+        "pt_br": "UMIDADE"
+      },
+      {
+        "index": 7,
+        "id": "ABILITY_LIMBER",
+        "en": "LIMBER",
+        "pt_br": "FLEXÍVEL"
+      },
+      {
+        "index": 8,
+        "id": "ABILITY_SAND_VEIL",
+        "en": "SAND VEIL",
+        "pt_br": "VÉU DE AREIA"
+      },
+      {
+        "index": 9,
+        "id": "ABILITY_STATIC",
+        "en": "STATIC",
+        "pt_br": "ESTÁTICA"
+      },
+      {
+        "index": 10,
+        "id": "ABILITY_VOLT_ABSORB",
+        "en": "VOLT ABSORB",
+        "pt_br": "ABSORV. VOLT"
+      },
+      {
+        "index": 11,
+        "id": "ABILITY_WATER_ABSORB",
+        "en": "WATER ABSORB",
+        "pt_br": "ABSORV. ÁGUA"
+      },
+      {
+        "index": 12,
+        "id": "ABILITY_OBLIVIOUS",
+        "en": "OBLIVIOUS",
+        "pt_br": "ALHEIO"
+      },
+      {
+        "index": 13,
+        "id": "ABILITY_CLOUD_NINE",
+        "en": "CLOUD NINE",
+        "pt_br": "ACLIMAÇÃO"
+      },
+      {
+        "index": 14,
+        "id": "ABILITY_COMPOUND_EYES",
+        "en": "COMPOUNDEYES",
+        "pt_br": "OLHOS COMP."
+      },
+      {
+        "index": 15,
+        "id": "ABILITY_INSOMNIA",
+        "en": "INSOMNIA",
+        "pt_br": "INSÔNIA"
+      },
+      {
+        "index": 16,
+        "id": "ABILITY_COLOR_CHANGE",
+        "en": "COLOR CHANGE",
+        "pt_br": "MUDA-COR"
+      },
+      {
+        "index": 17,
+        "id": "ABILITY_IMMUNITY",
+        "en": "IMMUNITY",
+        "pt_br": "IMUNIDADE"
+      },
+      {
+        "index": 18,
+        "id": "ABILITY_FLASH_FIRE",
+        "en": "FLASH FIRE",
+        "pt_br": "ABSORV. FOGO"
+      },
+      {
+        "index": 19,
+        "id": "ABILITY_SHIELD_DUST",
+        "en": "SHIELD DUST",
+        "pt_br": "PÓ PROTETOR"
+      },
+      {
+        "index": 20,
+        "id": "ABILITY_OWN_TEMPO",
+        "en": "OWN TEMPO",
+        "pt_br": "RITMO PRÓP."
+      },
+      {
+        "index": 21,
+        "id": "ABILITY_SUCTION_CUPS",
+        "en": "SUCTION CUPS",
+        "pt_br": "VENTOSAS"
+      },
+      {
+        "index": 22,
+        "id": "ABILITY_INTIMIDATE",
+        "en": "INTIMIDATE",
+        "pt_br": "INTIMIDAÇÃO"
+      },
+      {
+        "index": 23,
+        "id": "ABILITY_SHADOW_TAG",
+        "en": "SHADOW TAG",
+        "pt_br": "SOMBRA PRESA"
+      },
+      {
+        "index": 24,
+        "id": "ABILITY_ROUGH_SKIN",
+        "en": "ROUGH SKIN",
+        "pt_br": "PELE ÁSPERA"
+      },
+      {
+        "index": 25,
+        "id": "ABILITY_WONDER_GUARD",
+        "en": "WONDER GUARD",
+        "pt_br": "GUARDA MÍST."
+      },
+      {
+        "index": 26,
+        "id": "ABILITY_LEVITATE",
+        "en": "LEVITATE",
+        "pt_br": "LEVITAÇÃO"
+      },
+      {
+        "index": 27,
+        "id": "ABILITY_EFFECT_SPORE",
+        "en": "EFFECT SPORE",
+        "pt_br": "ESPORO EFEIT"
+      },
+      {
+        "index": 28,
+        "id": "ABILITY_SYNCHRONIZE",
+        "en": "SYNCHRONIZE",
+        "pt_br": "SINCRONIA"
+      },
+      {
+        "index": 29,
+        "id": "ABILITY_CLEAR_BODY",
+        "en": "CLEAR BODY",
+        "pt_br": "CORPO PURO"
+      },
+      {
+        "index": 30,
+        "id": "ABILITY_NATURAL_CURE",
+        "en": "NATURAL CURE",
+        "pt_br": "CURA NATURAL"
+      },
+      {
+        "index": 31,
+        "id": "ABILITY_LIGHTNING_ROD",
+        "en": "LIGHTNINGROD",
+        "pt_br": "PARA-RAIOS"
+      },
+      {
+        "index": 32,
+        "id": "ABILITY_SERENE_GRACE",
+        "en": "SERENE GRACE",
+        "pt_br": "GRAÇA SERENA"
+      },
+      {
+        "index": 33,
+        "id": "ABILITY_SWIFT_SWIM",
+        "en": "SWIFT SWIM",
+        "pt_br": "NADO RÁPIDO"
+      },
+      {
+        "index": 34,
+        "id": "ABILITY_CHLOROPHYLL",
+        "en": "CHLOROPHYLL",
+        "pt_br": "CLOROFILA"
+      },
+      {
+        "index": 35,
+        "id": "ABILITY_ILLUMINATE",
+        "en": "ILLUMINATE",
+        "pt_br": "ILUMINAR"
+      },
+      {
+        "index": 36,
+        "id": "ABILITY_TRACE",
+        "en": "TRACE",
+        "pt_br": "RASTREAR"
+      },
+      {
+        "index": 37,
+        "id": "ABILITY_HUGE_POWER",
+        "en": "HUGE POWER",
+        "pt_br": "FORÇA IMENSA"
+      },
+      {
+        "index": 38,
+        "id": "ABILITY_POISON_POINT",
+        "en": "POISON POINT",
+        "pt_br": "PONTO VENEN."
+      },
+      {
+        "index": 39,
+        "id": "ABILITY_INNER_FOCUS",
+        "en": "INNER FOCUS",
+        "pt_br": "FOCO INTERNO"
+      },
+      {
+        "index": 40,
+        "id": "ABILITY_MAGMA_ARMOR",
+        "en": "MAGMA ARMOR",
+        "pt_br": "ARMAD. MAGMA"
+      },
+      {
+        "index": 41,
+        "id": "ABILITY_WATER_VEIL",
+        "en": "WATER VEIL",
+        "pt_br": "VÉU DE ÁGUA"
+      },
+      {
+        "index": 42,
+        "id": "ABILITY_MAGNET_PULL",
+        "en": "MAGNET PULL",
+        "pt_br": "ATRAÇÃO MAG."
+      },
+      {
+        "index": 43,
+        "id": "ABILITY_SOUNDPROOF",
+        "en": "SOUNDPROOF",
+        "pt_br": "À PROVA SOM"
+      },
+      {
+        "index": 44,
+        "id": "ABILITY_RAIN_DISH",
+        "en": "RAIN DISH",
+        "pt_br": "PRATO CHUVA"
+      },
+      {
+        "index": 45,
+        "id": "ABILITY_SAND_STREAM",
+        "en": "SAND STREAM",
+        "pt_br": "FLUXO AREIA"
+      },
+      {
+        "index": 46,
+        "id": "ABILITY_PRESSURE",
+        "en": "PRESSURE",
+        "pt_br": "PRESSÃO"
+      },
+      {
+        "index": 47,
+        "id": "ABILITY_THICK_FAT",
+        "en": "THICK FAT",
+        "pt_br": "GORD. ESPES."
+      },
+      {
+        "index": 48,
+        "id": "ABILITY_EARLY_BIRD",
+        "en": "EARLY BIRD",
+        "pt_br": "MADRUGADOR"
+      },
+      {
+        "index": 49,
+        "id": "ABILITY_FLAME_BODY",
+        "en": "FLAME BODY",
+        "pt_br": "CORPO CHAMA"
+      },
+      {
+        "index": 50,
+        "id": "ABILITY_RUN_AWAY",
+        "en": "RUN AWAY",
+        "pt_br": "FUGA"
+      },
+      {
+        "index": 51,
+        "id": "ABILITY_KEEN_EYE",
+        "en": "KEEN EYE",
+        "pt_br": "OLHO AGUÇADO"
+      },
+      {
+        "index": 52,
+        "id": "ABILITY_HYPER_CUTTER",
+        "en": "HYPER CUTTER",
+        "pt_br": "HIPERCORTAD."
+      },
+      {
+        "index": 53,
+        "id": "ABILITY_PICKUP",
+        "en": "PICKUP",
+        "pt_br": "COLETA"
+      },
+      {
+        "index": 54,
+        "id": "ABILITY_TRUANT",
+        "en": "TRUANT",
+        "pt_br": "PREGUIÇA"
+      },
+      {
+        "index": 55,
+        "id": "ABILITY_HUSTLE",
+        "en": "HUSTLE",
+        "pt_br": "AGITAÇÃO"
+      },
+      {
+        "index": 56,
+        "id": "ABILITY_CUTE_CHARM",
+        "en": "CUTE CHARM",
+        "pt_br": "CHARME FOFO"
+      },
+      {
+        "index": 57,
+        "id": "ABILITY_PLUS",
+        "en": "PLUS",
+        "pt_br": "MAIS"
+      },
+      {
+        "index": 58,
+        "id": "ABILITY_MINUS",
+        "en": "MINUS",
+        "pt_br": "MENOS"
+      },
+      {
+        "index": 59,
+        "id": "ABILITY_FORECAST",
+        "en": "FORECAST",
+        "pt_br": "PREVISÃO"
+      },
+      {
+        "index": 60,
+        "id": "ABILITY_STICKY_HOLD",
+        "en": "STICKY HOLD",
+        "pt_br": "PEGAJOSO"
+      },
+      {
+        "index": 61,
+        "id": "ABILITY_SHED_SKIN",
+        "en": "SHED SKIN",
+        "pt_br": "TROCA PELE"
+      },
+      {
+        "index": 62,
+        "id": "ABILITY_GUTS",
+        "en": "GUTS",
+        "pt_br": "CORAGEM"
+      },
+      {
+        "index": 63,
+        "id": "ABILITY_MARVEL_SCALE",
+        "en": "MARVEL SCALE",
+        "pt_br": "ESCAMA MAR."
+      },
+      {
+        "index": 64,
+        "id": "ABILITY_LIQUID_OOZE",
+        "en": "LIQUID OOZE",
+        "pt_br": "LODO LÍQUIDO"
+      },
+      {
+        "index": 65,
+        "id": "ABILITY_OVERGROW",
+        "en": "OVERGROW",
+        "pt_br": "SUPERCRESC."
+      },
+      {
+        "index": 66,
+        "id": "ABILITY_BLAZE",
+        "en": "BLAZE",
+        "pt_br": "CHAMA"
+      },
+      {
+        "index": 67,
+        "id": "ABILITY_TORRENT",
+        "en": "TORRENT",
+        "pt_br": "TORRENTE"
+      },
+      {
+        "index": 68,
+        "id": "ABILITY_SWARM",
+        "en": "SWARM",
+        "pt_br": "ENXAME"
+      },
+      {
+        "index": 69,
+        "id": "ABILITY_ROCK_HEAD",
+        "en": "ROCK HEAD",
+        "pt_br": "CABEÇA PEDRA"
+      },
+      {
+        "index": 70,
+        "id": "ABILITY_DROUGHT",
+        "en": "DROUGHT",
+        "pt_br": "SECA"
+      },
+      {
+        "index": 71,
+        "id": "ABILITY_ARENA_TRAP",
+        "en": "ARENA TRAP",
+        "pt_br": "ARMAD. ARENA"
+      },
+      {
+        "index": 72,
+        "id": "ABILITY_VITAL_SPIRIT",
+        "en": "VITAL SPIRIT",
+        "pt_br": "ESP. VITAL"
+      },
+      {
+        "index": 73,
+        "id": "ABILITY_WHITE_SMOKE",
+        "en": "WHITE SMOKE",
+        "pt_br": "FUMAÇA BRAN."
+      },
+      {
+        "index": 74,
+        "id": "ABILITY_PURE_POWER",
+        "en": "PURE POWER",
+        "pt_br": "PODER PURO"
+      },
+      {
+        "index": 75,
+        "id": "ABILITY_SHELL_ARMOR",
+        "en": "SHELL ARMOR",
+        "pt_br": "ARMAD. CASCO"
+      },
+      {
+        "index": 76,
+        "id": "ABILITY_CACOPHONY",
+        "en": "CACOPHONY",
+        "pt_br": "CACOFONIA"
+      },
+      {
+        "index": 77,
+        "id": "ABILITY_AIR_LOCK",
+        "en": "AIR LOCK",
+        "pt_br": "BLOQUEIO AR"
+      }
+    ]
+  },
+  "gTrainerClassNames": {
+    "max_bytes": 13,
+    "entries": [
+      {
+        "index": 0,
+        "id": "TRAINER_CLASS_NONE",
+        "en": "{PKMN} TRAINER",
+        "pt_br": "TREIN. {PKMN}"
+      },
+      {
+        "index": 1,
+        "id": "TRAINER_CLASS_PKMN_TRAINER_UNUSED",
+        "en": "{PKMN} TRAINER",
+        "pt_br": "TREIN. {PKMN}"
+      },
+      {
+        "index": 2,
+        "id": "TRAINER_CLASS_AQUA_LEADER",
+        "en": "AQUA LEADER",
+        "pt_br": "LÍDER AQUA"
+      },
+      {
+        "index": 3,
+        "id": "TRAINER_CLASS_TEAM_AQUA",
+        "en": "TEAM AQUA",
+        "pt_br": "EQUIPE AQUA"
+      },
+      {
+        "index": 4,
+        "id": "TRAINER_CLASS_RS_AROMA_LADY",
+        "en": "AROMA LADY",
+        "pt_br": "DAMA AROMA"
+      },
+      {
+        "index": 5,
+        "id": "TRAINER_CLASS_RS_RUIN_MANIAC",
+        "en": "RUIN MANIAC",
+        "pt_br": "CAÇA-RUÍNAS"
+      },
+      {
+        "index": 6,
+        "id": "TRAINER_CLASS_INTERVIEWER",
+        "en": "INTERVIEWER",
+        "pt_br": "REPÓRTERES"
+      },
+      {
+        "index": 7,
+        "id": "TRAINER_CLASS_RS_TUBER_F",
+        "en": "TUBER",
+        "pt_br": "BANHISTA"
+      },
+      {
+        "index": 8,
+        "id": "TRAINER_CLASS_RS_TUBER_M",
+        "en": "TUBER",
+        "pt_br": "BANHISTA"
+      },
+      {
+        "index": 9,
+        "id": "TRAINER_CLASS_RS_COOLTRAINER",
+        "en": "COOLTRAINER",
+        "pt_br": "TREIN. ÁS"
+      },
+      {
+        "index": 10,
+        "id": "TRAINER_CLASS_HEX_MANIAC",
+        "en": "HEX MANIAC",
+        "pt_br": "BRUXA"
+      },
+      {
+        "index": 11,
+        "id": "TRAINER_CLASS_RS_LADY",
+        "en": "LADY",
+        "pt_br": "DAMA"
+      },
+      {
+        "index": 12,
+        "id": "TRAINER_CLASS_RS_BEAUTY",
+        "en": "BEAUTY",
+        "pt_br": "BELDADE"
+      },
+      {
+        "index": 13,
+        "id": "TRAINER_CLASS_RICH_BOY",
+        "en": "RICH BOY",
+        "pt_br": "RIQUINHO"
+      },
+      {
+        "index": 14,
+        "id": "TRAINER_CLASS_RS_POKEMANIAC",
+        "en": "POKéMANIAC",
+        "pt_br": "POKÉMANÍACO"
+      },
+      {
+        "index": 15,
+        "id": "TRAINER_CLASS_RS_SWIMMER_M",
+        "en": "SWIMMER♂",
+        "pt_br": "NADADOR♂"
+      },
+      {
+        "index": 16,
+        "id": "TRAINER_CLASS_RS_BLACK_BELT",
+        "en": "BLACK BELT",
+        "pt_br": "FAIXA-PRETA"
+      },
+      {
+        "index": 17,
+        "id": "TRAINER_CLASS_GUITARIST",
+        "en": "GUITARIST",
+        "pt_br": "GUITARRISTA"
+      },
+      {
+        "index": 18,
+        "id": "TRAINER_CLASS_KINDLER",
+        "en": "KINDLER",
+        "pt_br": "PIROMANÍACO"
+      },
+      {
+        "index": 19,
+        "id": "TRAINER_CLASS_RS_CAMPER",
+        "en": "CAMPER",
+        "pt_br": "CAMPISTA"
+      },
+      {
+        "index": 20,
+        "id": "TRAINER_CLASS_BUG_MANIAC",
+        "en": "BUG MANIAC",
+        "pt_br": "INSETOMAN."
+      },
+      {
+        "index": 21,
+        "id": "TRAINER_CLASS_RS_PSYCHIC",
+        "en": "PSYCHIC",
+        "pt_br": "PSÍQUICO"
+      },
+      {
+        "index": 22,
+        "id": "TRAINER_CLASS_RS_GENTLEMAN",
+        "en": "GENTLEMAN",
+        "pt_br": "CAVALHEIRO"
+      },
+      {
+        "index": 23,
+        "id": "TRAINER_CLASS_RS_ELITE_FOUR",
+        "en": "ELITE FOUR",
+        "pt_br": "ELITE QUATRO"
+      },
+      {
+        "index": 24,
+        "id": "TRAINER_CLASS_RS_LEADER",
+        "en": "LEADER",
+        "pt_br": "LÍDER GIN."
+      },
+      {
+        "index": 25,
+        "id": "TRAINER_CLASS_SCHOOL_KID",
+        "en": "SCHOOL KID",
+        "pt_br": "ESTUDANTE"
+      },
+      {
+        "index": 26,
+        "id": "TRAINER_CLASS_SR_AND_JR",
+        "en": "SR. AND JR.",
+        "pt_br": "VET. E CAL."
+      },
+      {
+        "index": 27,
+        "id": "TRAINER_CLASS_POKEFAN",
+        "en": "POKéFAN",
+        "pt_br": "POKÉFÃ"
+      },
+      {
+        "index": 28,
+        "id": "TRAINER_CLASS_EXPERT",
+        "en": "EXPERT",
+        "pt_br": "MESTRE"
+      },
+      {
+        "index": 29,
+        "id": "TRAINER_CLASS_RS_YOUNGSTER",
+        "en": "YOUNGSTER",
+        "pt_br": "JOVEM"
+      },
+      {
+        "index": 30,
+        "id": "TRAINER_CLASS_RS_CHAMPION",
+        "en": "CHAMPION",
+        "pt_br": "CAMPEÃO"
+      },
+      {
+        "index": 31,
+        "id": "TRAINER_CLASS_RS_FISHERMAN",
+        "en": "FISHERMAN",
+        "pt_br": "PESCADOR"
+      },
+      {
+        "index": 32,
+        "id": "TRAINER_CLASS_TRIATHLETE",
+        "en": "TRIATHLETE",
+        "pt_br": "TRIATLETA"
+      },
+      {
+        "index": 33,
+        "id": "TRAINER_CLASS_DRAGON_TAMER",
+        "en": "DRAGON TAMER",
+        "pt_br": "DOM. DRAGÃO"
+      },
+      {
+        "index": 34,
+        "id": "TRAINER_CLASS_RS_BIRD_KEEPER",
+        "en": "BIRD KEEPER",
+        "pt_br": "CRIAD. AVES"
+      },
+      {
+        "index": 35,
+        "id": "TRAINER_CLASS_NINJA_BOY",
+        "en": "NINJA BOY",
+        "pt_br": "GAROTO NINJA"
+      },
+      {
+        "index": 36,
+        "id": "TRAINER_CLASS_BATTLE_GIRL",
+        "en": "BATTLE GIRL",
+        "pt_br": "LUTADORA"
+      },
+      {
+        "index": 37,
+        "id": "TRAINER_CLASS_PARASOL_LADY",
+        "en": "PARASOL LADY",
+        "pt_br": "MOÇA GUARDA"
+      },
+      {
+        "index": 38,
+        "id": "TRAINER_CLASS_RS_SWIMMER_F",
+        "en": "SWIMMER♀",
+        "pt_br": "NADADORA♀"
+      },
+      {
+        "index": 39,
+        "id": "TRAINER_CLASS_RS_PICNICKER",
+        "en": "PICNICKER",
+        "pt_br": "PIQUENIQUE"
+      },
+      {
+        "index": 40,
+        "id": "TRAINER_CLASS_RS_TWINS",
+        "en": "TWINS",
+        "pt_br": "GÊMEAS"
+      },
+      {
+        "index": 41,
+        "id": "TRAINER_CLASS_RS_SAILOR",
+        "en": "SAILOR",
+        "pt_br": "MARINHEIRO"
+      },
+      {
+        "index": 42,
+        "id": "TRAINER_CLASS_BOARDER",
+        "en": "BOARDER",
+        "pt_br": "ESQUIADOR"
+      },
+      {
+        "index": 43,
+        "id": "TRAINER_CLASS_COLLECTOR",
+        "en": "COLLECTOR",
+        "pt_br": "COLECIONAD."
+      },
+      {
+        "index": 44,
+        "id": "TRAINER_CLASS_PKMN_TRAINER",
+        "en": "{PKMN} TRAINER",
+        "pt_br": "TREIN. {PKMN}"
+      },
+      {
+        "index": 45,
+        "id": "TRAINER_CLASS_RS_PKMN_BREEDER",
+        "en": "{PKMN} BREEDER",
+        "pt_br": "CRIADOR {PKMN}"
+      },
+      {
+        "index": 46,
+        "id": "TRAINER_CLASS_RS_PKMN_RANGER",
+        "en": "{PKMN} RANGER",
+        "pt_br": "GUARDA {PKMN}"
+      },
+      {
+        "index": 47,
+        "id": "TRAINER_CLASS_MAGMA_LEADER",
+        "en": "MAGMA LEADER",
+        "pt_br": "LÍDER MAGMA"
+      },
+      {
+        "index": 48,
+        "id": "TRAINER_CLASS_TEAM_MAGMA",
+        "en": "TEAM MAGMA",
+        "pt_br": "EQUIPE MAGMA"
+      },
+      {
+        "index": 49,
+        "id": "TRAINER_CLASS_RS_LASS",
+        "en": "LASS",
+        "pt_br": "GAROTA"
+      },
+      {
+        "index": 50,
+        "id": "TRAINER_CLASS_RS_BUG_CATCHER",
+        "en": "BUG CATCHER",
+        "pt_br": "CAÇA-INSETO"
+      },
+      {
+        "index": 51,
+        "id": "TRAINER_CLASS_RS_HIKER",
+        "en": "HIKER",
+        "pt_br": "MONTANHISTA"
+      },
+      {
+        "index": 52,
+        "id": "TRAINER_CLASS_RS_YOUNG_COUPLE",
+        "en": "YOUNG COUPLE",
+        "pt_br": "CASAL JOVEM"
+      },
+      {
+        "index": 53,
+        "id": "TRAINER_CLASS_OLD_COUPLE",
+        "en": "OLD COUPLE",
+        "pt_br": "CASAL IDOSO"
+      },
+      {
+        "index": 54,
+        "id": "TRAINER_CLASS_RS_SIS_AND_BRO",
+        "en": "SIS AND BRO",
+        "pt_br": "IRMÃ E IRMÃO"
+      },
+      {
+        "index": 55,
+        "id": "TRAINER_CLASS_AQUA_ADMIN",
+        "en": "AQUA ADMIN",
+        "pt_br": "ADMIN AQUA"
+      },
+      {
+        "index": 56,
+        "id": "TRAINER_CLASS_MAGMA_ADMIN",
+        "en": "MAGMA ADMIN",
+        "pt_br": "ADMIN MAGMA"
+      },
+      {
+        "index": 57,
+        "id": "TRAINER_CLASS_YOUNGSTER",
+        "en": "YOUNGSTER",
+        "pt_br": "JOVEM"
+      },
+      {
+        "index": 58,
+        "id": "TRAINER_CLASS_BUG_CATCHER",
+        "en": "BUG CATCHER",
+        "pt_br": "CAÇA-INSETO"
+      },
+      {
+        "index": 59,
+        "id": "TRAINER_CLASS_LASS",
+        "en": "LASS",
+        "pt_br": "GAROTA"
+      },
+      {
+        "index": 60,
+        "id": "TRAINER_CLASS_SAILOR",
+        "en": "SAILOR",
+        "pt_br": "MARINHEIRO"
+      },
+      {
+        "index": 61,
+        "id": "TRAINER_CLASS_CAMPER",
+        "en": "CAMPER",
+        "pt_br": "CAMPISTA"
+      },
+      {
+        "index": 62,
+        "id": "TRAINER_CLASS_PICNICKER",
+        "en": "PICNICKER",
+        "pt_br": "PIQUENIQUE"
+      },
+      {
+        "index": 63,
+        "id": "TRAINER_CLASS_POKEMANIAC",
+        "en": "POKéMANIAC",
+        "pt_br": "POKÉMANÍACO"
+      },
+      {
+        "index": 64,
+        "id": "TRAINER_CLASS_SUPER_NERD",
+        "en": "SUPER NERD",
+        "pt_br": "SUPER NERD"
+      },
+      {
+        "index": 65,
+        "id": "TRAINER_CLASS_HIKER",
+        "en": "HIKER",
+        "pt_br": "MONTANHISTA"
+      },
+      {
+        "index": 66,
+        "id": "TRAINER_CLASS_BIKER",
+        "en": "BIKER",
+        "pt_br": "MOTOQUEIRO"
+      },
+      {
+        "index": 67,
+        "id": "TRAINER_CLASS_BURGLAR",
+        "en": "BURGLAR",
+        "pt_br": "LADRÃO"
+      },
+      {
+        "index": 68,
+        "id": "TRAINER_CLASS_ENGINEER",
+        "en": "ENGINEER",
+        "pt_br": "ENGENHEIRO"
+      },
+      {
+        "index": 69,
+        "id": "TRAINER_CLASS_FISHERMAN",
+        "en": "FISHERMAN",
+        "pt_br": "PESCADOR"
+      },
+      {
+        "index": 70,
+        "id": "TRAINER_CLASS_SWIMMER_M",
+        "en": "SWIMMER♂",
+        "pt_br": "NADADOR♂"
+      },
+      {
+        "index": 71,
+        "id": "TRAINER_CLASS_CUE_BALL",
+        "en": "CUE BALL",
+        "pt_br": "BRIGÃO"
+      },
+      {
+        "index": 72,
+        "id": "TRAINER_CLASS_GAMER",
+        "en": "GAMER",
+        "pt_br": "JOGADOR"
+      },
+      {
+        "index": 73,
+        "id": "TRAINER_CLASS_BEAUTY",
+        "en": "BEAUTY",
+        "pt_br": "BELDADE"
+      },
+      {
+        "index": 74,
+        "id": "TRAINER_CLASS_SWIMMER_F",
+        "en": "SWIMMER♀",
+        "pt_br": "NADADORA♀"
+      },
+      {
+        "index": 75,
+        "id": "TRAINER_CLASS_PSYCHIC",
+        "en": "PSYCHIC",
+        "pt_br": "PSÍQUICO"
+      },
+      {
+        "index": 76,
+        "id": "TRAINER_CLASS_ROCKER",
+        "en": "ROCKER",
+        "pt_br": "ROQUEIRO"
+      },
+      {
+        "index": 77,
+        "id": "TRAINER_CLASS_JUGGLER",
+        "en": "JUGGLER",
+        "pt_br": "MALABARISTA"
+      },
+      {
+        "index": 78,
+        "id": "TRAINER_CLASS_TAMER",
+        "en": "TAMER",
+        "pt_br": "DOMADOR"
+      },
+      {
+        "index": 79,
+        "id": "TRAINER_CLASS_BIRD_KEEPER",
+        "en": "BIRD KEEPER",
+        "pt_br": "CRIAD. AVES"
+      },
+      {
+        "index": 80,
+        "id": "TRAINER_CLASS_BLACK_BELT",
+        "en": "BLACK BELT",
+        "pt_br": "FAIXA-PRETA"
+      },
+      {
+        "index": 81,
+        "id": "TRAINER_CLASS_RIVAL_EARLY",
+        "en": "RIVAL",
+        "pt_br": "RIVAL"
+      },
+      {
+        "index": 82,
+        "id": "TRAINER_CLASS_SCIENTIST",
+        "en": "SCIENTIST",
+        "pt_br": "CIENTISTA"
+      },
+      {
+        "index": 83,
+        "id": "TRAINER_CLASS_BOSS",
+        "en": "BOSS",
+        "pt_br": "CHEFE"
+      },
+      {
+        "index": 84,
+        "id": "TRAINER_CLASS_LEADER",
+        "en": "LEADER",
+        "pt_br": "LÍDER GIN."
+      },
+      {
+        "index": 85,
+        "id": "TRAINER_CLASS_TEAM_ROCKET",
+        "en": "TEAM ROCKET",
+        "pt_br": "EQ. ROCKET"
+      },
+      {
+        "index": 86,
+        "id": "TRAINER_CLASS_COOLTRAINER",
+        "en": "COOLTRAINER",
+        "pt_br": "TREIN. ÁS"
+      },
+      {
+        "index": 87,
+        "id": "TRAINER_CLASS_ELITE_FOUR",
+        "en": "ELITE FOUR",
+        "pt_br": "ELITE QUATRO"
+      },
+      {
+        "index": 88,
+        "id": "TRAINER_CLASS_GENTLEMAN",
+        "en": "GENTLEMAN",
+        "pt_br": "CAVALHEIRO"
+      },
+      {
+        "index": 89,
+        "id": "TRAINER_CLASS_RIVAL_LATE",
+        "en": "RIVAL",
+        "pt_br": "RIVAL"
+      },
+      {
+        "index": 90,
+        "id": "TRAINER_CLASS_CHAMPION",
+        "en": "CHAMPION",
+        "pt_br": "CAMPEÃO"
+      },
+      {
+        "index": 91,
+        "id": "TRAINER_CLASS_CHANNELER",
+        "en": "CHANNELER",
+        "pt_br": "MÉDIUM"
+      },
+      {
+        "index": 92,
+        "id": "TRAINER_CLASS_TWINS",
+        "en": "TWINS",
+        "pt_br": "GÊMEAS"
+      },
+      {
+        "index": 93,
+        "id": "TRAINER_CLASS_COOL_COUPLE",
+        "en": "COOL COUPLE",
+        "pt_br": "DUPLA ÁS"
+      },
+      {
+        "index": 94,
+        "id": "TRAINER_CLASS_YOUNG_COUPLE",
+        "en": "YOUNG COUPLE",
+        "pt_br": "CASAL JOVEM"
+      },
+      {
+        "index": 95,
+        "id": "TRAINER_CLASS_CRUSH_KIN",
+        "en": "CRUSH KIN",
+        "pt_br": "DUPLA LUTA"
+      },
+      {
+        "index": 96,
+        "id": "TRAINER_CLASS_SIS_AND_BRO",
+        "en": "SIS AND BRO",
+        "pt_br": "IRMÃ E IRMÃO"
+      },
+      {
+        "index": 97,
+        "id": "TRAINER_CLASS_PKMN_PROF",
+        "en": "{PKMN} PROF.",
+        "pt_br": "PROF. {PKMN}"
+      },
+      {
+        "index": 98,
+        "id": "TRAINER_CLASS_PLAYER",
+        "en": "PLAYER",
+        "pt_br": "JOGADOR"
+      },
+      {
+        "index": 99,
+        "id": "TRAINER_CLASS_CRUSH_GIRL",
+        "en": "CRUSH GIRL",
+        "pt_br": "GAROTA LUTA"
+      },
+      {
+        "index": 100,
+        "id": "TRAINER_CLASS_TUBER",
+        "en": "TUBER",
+        "pt_br": "BANHISTA"
+      },
+      {
+        "index": 101,
+        "id": "TRAINER_CLASS_PKMN_BREEDER",
+        "en": "{PKMN} BREEDER",
+        "pt_br": "CRIADOR {PKMN}"
+      },
+      {
+        "index": 102,
+        "id": "TRAINER_CLASS_PKMN_RANGER",
+        "en": "{PKMN} RANGER",
+        "pt_br": "GUARDA {PKMN}"
+      },
+      {
+        "index": 103,
+        "id": "TRAINER_CLASS_AROMA_LADY",
+        "en": "AROMA LADY",
+        "pt_br": "DAMA AROMA"
+      },
+      {
+        "index": 104,
+        "id": "TRAINER_CLASS_RUIN_MANIAC",
+        "en": "RUIN MANIAC",
+        "pt_br": "CAÇA-RUÍNAS"
+      },
+      {
+        "index": 105,
+        "id": "TRAINER_CLASS_LADY",
+        "en": "LADY",
+        "pt_br": "DAMA"
+      },
+      {
+        "index": 106,
+        "id": "TRAINER_CLASS_PAINTER",
+        "en": "PAINTER",
+        "pt_br": "PINTORA"
+      }
+    ]
+  },
+  "gMoveNames": {
+    "max_bytes": 13,
+    "entries": [
+      {
+        "index": 0,
+        "id": "MOVE_NONE",
+        "en": "-$$$$$$",
+        "pt_br": "-$$$$$$"
+      },
+      {
+        "index": 1,
+        "id": "MOVE_POUND",
+        "en": "POUND",
+        "pt_br": "PANCADINHA"
+      },
+      {
+        "index": 2,
+        "id": "MOVE_KARATE_CHOP",
+        "en": "KARATE CHOP",
+        "pt_br": "GOLPE KARATÊ"
+      },
+      {
+        "index": 3,
+        "id": "MOVE_DOUBLE_SLAP",
+        "en": "DOUBLESLAP",
+        "pt_br": "TAPA DUPLO"
+      },
+      {
+        "index": 4,
+        "id": "MOVE_COMET_PUNCH",
+        "en": "COMET PUNCH",
+        "pt_br": "SOCO COMETA"
+      },
+      {
+        "index": 5,
+        "id": "MOVE_MEGA_PUNCH",
+        "en": "MEGA PUNCH",
+        "pt_br": "MEGA SOCO"
+      },
+      {
+        "index": 6,
+        "id": "MOVE_PAY_DAY",
+        "en": "PAY DAY",
+        "pt_br": "DIA DE PAGA"
+      },
+      {
+        "index": 7,
+        "id": "MOVE_FIRE_PUNCH",
+        "en": "FIRE PUNCH",
+        "pt_br": "SOCO DE FOGO"
+      },
+      {
+        "index": 8,
+        "id": "MOVE_ICE_PUNCH",
+        "en": "ICE PUNCH",
+        "pt_br": "SOCO DE GELO"
+      },
+      {
+        "index": 9,
+        "id": "MOVE_THUNDER_PUNCH",
+        "en": "THUNDERPUNCH",
+        "pt_br": "SOCO TROVÃO"
+      },
+      {
+        "index": 10,
+        "id": "MOVE_SCRATCH",
+        "en": "SCRATCH",
+        "pt_br": "ARRANHÃO"
+      },
+      {
+        "index": 11,
+        "id": "MOVE_VICE_GRIP",
+        "en": "VICEGRIP",
+        "pt_br": "APERTÃO"
+      },
+      {
+        "index": 12,
+        "id": "MOVE_GUILLOTINE",
+        "en": "GUILLOTINE",
+        "pt_br": "GUILHOTINA"
+      },
+      {
+        "index": 13,
+        "id": "MOVE_RAZOR_WIND",
+        "en": "RAZOR WIND",
+        "pt_br": "VENTO NAVAL."
+      },
+      {
+        "index": 14,
+        "id": "MOVE_SWORDS_DANCE",
+        "en": "SWORDS DANCE",
+        "pt_br": "DANÇA ESPAD."
+      },
+      {
+        "index": 15,
+        "id": "MOVE_CUT",
+        "en": "CUT",
+        "pt_br": "CORTAR"
+      },
+      {
+        "index": 16,
+        "id": "MOVE_GUST",
+        "en": "GUST",
+        "pt_br": "RAJADA VENTO"
+      },
+      {
+        "index": 17,
+        "id": "MOVE_WING_ATTACK",
+        "en": "WING ATTACK",
+        "pt_br": "ATAQUE ASA"
+      },
+      {
+        "index": 18,
+        "id": "MOVE_WHIRLWIND",
+        "en": "WHIRLWIND",
+        "pt_br": "REDEMOINHO"
+      },
+      {
+        "index": 19,
+        "id": "MOVE_FLY",
+        "en": "FLY",
+        "pt_br": "VOAR"
+      },
+      {
+        "index": 20,
+        "id": "MOVE_BIND",
+        "en": "BIND",
+        "pt_br": "AMARRAR"
+      },
+      {
+        "index": 21,
+        "id": "MOVE_SLAM",
+        "en": "SLAM",
+        "pt_br": "PANCADA"
+      },
+      {
+        "index": 22,
+        "id": "MOVE_VINE_WHIP",
+        "en": "VINE WHIP",
+        "pt_br": "CHICOTE VIN."
+      },
+      {
+        "index": 23,
+        "id": "MOVE_STOMP",
+        "en": "STOMP",
+        "pt_br": "PISÃO"
+      },
+      {
+        "index": 24,
+        "id": "MOVE_DOUBLE_KICK",
+        "en": "DOUBLE KICK",
+        "pt_br": "CHUTE DUPLO"
+      },
+      {
+        "index": 25,
+        "id": "MOVE_MEGA_KICK",
+        "en": "MEGA KICK",
+        "pt_br": "MEGA CHUTE"
+      },
+      {
+        "index": 26,
+        "id": "MOVE_JUMP_KICK",
+        "en": "JUMP KICK",
+        "pt_br": "CHUTE VOAD."
+      },
+      {
+        "index": 27,
+        "id": "MOVE_ROLLING_KICK",
+        "en": "ROLLING KICK",
+        "pt_br": "CHUTE GIRAT."
+      },
+      {
+        "index": 28,
+        "id": "MOVE_SAND_ATTACK",
+        "en": "SAND-ATTACK",
+        "pt_br": "ATAQUE AREIA"
+      },
+      {
+        "index": 29,
+        "id": "MOVE_HEADBUTT",
+        "en": "HEADBUTT",
+        "pt_br": "CABEÇADA"
+      },
+      {
+        "index": 30,
+        "id": "MOVE_HORN_ATTACK",
+        "en": "HORN ATTACK",
+        "pt_br": "CHIFRADA"
+      },
+      {
+        "index": 31,
+        "id": "MOVE_FURY_ATTACK",
+        "en": "FURY ATTACK",
+        "pt_br": "ATAQUE FÚRIA"
+      },
+      {
+        "index": 32,
+        "id": "MOVE_HORN_DRILL",
+        "en": "HORN DRILL",
+        "pt_br": "CHIFRE BROCA"
+      },
+      {
+        "index": 33,
+        "id": "MOVE_TACKLE",
+        "en": "TACKLE",
+        "pt_br": "INVESTIDA"
+      },
+      {
+        "index": 34,
+        "id": "MOVE_BODY_SLAM",
+        "en": "BODY SLAM",
+        "pt_br": "GOLPE CORPO"
+      },
+      {
+        "index": 35,
+        "id": "MOVE_WRAP",
+        "en": "WRAP",
+        "pt_br": "ENVOLVER"
+      },
+      {
+        "index": 36,
+        "id": "MOVE_TAKE_DOWN",
+        "en": "TAKE DOWN",
+        "pt_br": "DERRUBADA"
+      },
+      {
+        "index": 37,
+        "id": "MOVE_THRASH",
+        "en": "THRASH",
+        "pt_br": "DEBATIDA"
+      },
+      {
+        "index": 38,
+        "id": "MOVE_DOUBLE_EDGE",
+        "en": "DOUBLE-EDGE",
+        "pt_br": "FACA 2 GUMES"
+      },
+      {
+        "index": 39,
+        "id": "MOVE_TAIL_WHIP",
+        "en": "TAIL WHIP",
+        "pt_br": "CHIC. CAUDA"
+      },
+      {
+        "index": 40,
+        "id": "MOVE_POISON_STING",
+        "en": "POISON STING",
+        "pt_br": "FERRÃO VEN."
+      },
+      {
+        "index": 41,
+        "id": "MOVE_TWINEEDLE",
+        "en": "TWINEEDLE",
+        "pt_br": "AGULHA DUPLA"
+      },
+      {
+        "index": 42,
+        "id": "MOVE_PIN_MISSILE",
+        "en": "PIN MISSILE",
+        "pt_br": "MÍSSIL PINOS"
+      },
+      {
+        "index": 43,
+        "id": "MOVE_LEER",
+        "en": "LEER",
+        "pt_br": "OLHAR FEROZ"
+      },
+      {
+        "index": 44,
+        "id": "MOVE_BITE",
+        "en": "BITE",
+        "pt_br": "MORDIDA"
+      },
+      {
+        "index": 45,
+        "id": "MOVE_GROWL",
+        "en": "GROWL",
+        "pt_br": "ROSNAR"
+      },
+      {
+        "index": 46,
+        "id": "MOVE_ROAR",
+        "en": "ROAR",
+        "pt_br": "RUGIDO"
+      },
+      {
+        "index": 47,
+        "id": "MOVE_SING",
+        "en": "SING",
+        "pt_br": "CANÇÃO"
+      },
+      {
+        "index": 48,
+        "id": "MOVE_SUPERSONIC",
+        "en": "SUPERSONIC",
+        "pt_br": "SUPERSÔNICO"
+      },
+      {
+        "index": 49,
+        "id": "MOVE_SONIC_BOOM",
+        "en": "SONICBOOM",
+        "pt_br": "ESTR. SÔNICO"
+      },
+      {
+        "index": 50,
+        "id": "MOVE_DISABLE",
+        "en": "DISABLE",
+        "pt_br": "DESABILITAR"
+      },
+      {
+        "index": 51,
+        "id": "MOVE_ACID",
+        "en": "ACID",
+        "pt_br": "ÁCIDO"
+      },
+      {
+        "index": 52,
+        "id": "MOVE_EMBER",
+        "en": "EMBER",
+        "pt_br": "BRASA"
+      },
+      {
+        "index": 53,
+        "id": "MOVE_FLAMETHROWER",
+        "en": "FLAMETHROWER",
+        "pt_br": "LANÇA-CHAMAS"
+      },
+      {
+        "index": 54,
+        "id": "MOVE_MIST",
+        "en": "MIST",
+        "pt_br": "NÉVOA"
+      },
+      {
+        "index": 55,
+        "id": "MOVE_WATER_GUN",
+        "en": "WATER GUN",
+        "pt_br": "JATO D'ÁGUA"
+      },
+      {
+        "index": 56,
+        "id": "MOVE_HYDRO_PUMP",
+        "en": "HYDRO PUMP",
+        "pt_br": "HIDRO BOMBA"
+      },
+      {
+        "index": 57,
+        "id": "MOVE_SURF",
+        "en": "SURF",
+        "pt_br": "SURFAR"
+      },
+      {
+        "index": 58,
+        "id": "MOVE_ICE_BEAM",
+        "en": "ICE BEAM",
+        "pt_br": "RAIO DE GELO"
+      },
+      {
+        "index": 59,
+        "id": "MOVE_BLIZZARD",
+        "en": "BLIZZARD",
+        "pt_br": "NEVASCA"
+      },
+      {
+        "index": 60,
+        "id": "MOVE_PSYBEAM",
+        "en": "PSYBEAM",
+        "pt_br": "RAIO PSÍQ."
+      },
+      {
+        "index": 61,
+        "id": "MOVE_BUBBLE_BEAM",
+        "en": "BUBBLEBEAM",
+        "pt_br": "RAIO BOLHA"
+      },
+      {
+        "index": 62,
+        "id": "MOVE_AURORA_BEAM",
+        "en": "AURORA BEAM",
+        "pt_br": "RAIO AURORA"
+      },
+      {
+        "index": 63,
+        "id": "MOVE_HYPER_BEAM",
+        "en": "HYPER BEAM",
+        "pt_br": "HIPER RAIO"
+      },
+      {
+        "index": 64,
+        "id": "MOVE_PECK",
+        "en": "PECK",
+        "pt_br": "BICADA"
+      },
+      {
+        "index": 65,
+        "id": "MOVE_DRILL_PECK",
+        "en": "DRILL PECK",
+        "pt_br": "BICO BROCA"
+      },
+      {
+        "index": 66,
+        "id": "MOVE_SUBMISSION",
+        "en": "SUBMISSION",
+        "pt_br": "SUBMISSÃO"
+      },
+      {
+        "index": 67,
+        "id": "MOVE_LOW_KICK",
+        "en": "LOW KICK",
+        "pt_br": "CHUTE BAIXO"
+      },
+      {
+        "index": 68,
+        "id": "MOVE_COUNTER",
+        "en": "COUNTER",
+        "pt_br": "CONTRA-ATAQ."
+      },
+      {
+        "index": 69,
+        "id": "MOVE_SEISMIC_TOSS",
+        "en": "SEISMIC TOSS",
+        "pt_br": "ARREM. SÍSM."
+      },
+      {
+        "index": 70,
+        "id": "MOVE_STRENGTH",
+        "en": "STRENGTH",
+        "pt_br": "FORÇA"
+      },
+      {
+        "index": 71,
+        "id": "MOVE_ABSORB",
+        "en": "ABSORB",
+        "pt_br": "ABSORVER"
+      },
+      {
+        "index": 72,
+        "id": "MOVE_MEGA_DRAIN",
+        "en": "MEGA DRAIN",
+        "pt_br": "MEGA DRENO"
+      },
+      {
+        "index": 73,
+        "id": "MOVE_LEECH_SEED",
+        "en": "LEECH SEED",
+        "pt_br": "SEM. SANGUES"
+      },
+      {
+        "index": 74,
+        "id": "MOVE_GROWTH",
+        "en": "GROWTH",
+        "pt_br": "CRESCIMENTO"
+      },
+      {
+        "index": 75,
+        "id": "MOVE_RAZOR_LEAF",
+        "en": "RAZOR LEAF",
+        "pt_br": "FOLHA NAVAL."
+      },
+      {
+        "index": 76,
+        "id": "MOVE_SOLAR_BEAM",
+        "en": "SOLARBEAM",
+        "pt_br": "RAIO SOLAR"
+      },
+      {
+        "index": 77,
+        "id": "MOVE_POISON_POWDER",
+        "en": "POISONPOWDER",
+        "pt_br": "PÓ VENENOSO"
+      },
+      {
+        "index": 78,
+        "id": "MOVE_STUN_SPORE",
+        "en": "STUN SPORE",
+        "pt_br": "ESPORO PARAL"
+      },
+      {
+        "index": 79,
+        "id": "MOVE_SLEEP_POWDER",
+        "en": "SLEEP POWDER",
+        "pt_br": "PÓ DO SONO"
+      },
+      {
+        "index": 80,
+        "id": "MOVE_PETAL_DANCE",
+        "en": "PETAL DANCE",
+        "pt_br": "DANÇA PÉTAL."
+      },
+      {
+        "index": 81,
+        "id": "MOVE_STRING_SHOT",
+        "en": "STRING SHOT",
+        "pt_br": "TIRO DE SEDA"
+      },
+      {
+        "index": 82,
+        "id": "MOVE_DRAGON_RAGE",
+        "en": "DRAGON RAGE",
+        "pt_br": "FÚRIA DRAGÃO"
+      },
+      {
+        "index": 83,
+        "id": "MOVE_FIRE_SPIN",
+        "en": "FIRE SPIN",
+        "pt_br": "GIRO DE FOGO"
+      },
+      {
+        "index": 84,
+        "id": "MOVE_THUNDER_SHOCK",
+        "en": "THUNDERSHOCK",
+        "pt_br": "CHOQ. TROVÃO"
+      },
+      {
+        "index": 85,
+        "id": "MOVE_THUNDERBOLT",
+        "en": "THUNDERBOLT",
+        "pt_br": "RAIO TROVÃO"
+      },
+      {
+        "index": 86,
+        "id": "MOVE_THUNDER_WAVE",
+        "en": "THUNDER WAVE",
+        "pt_br": "ONDA TROVÃO"
+      },
+      {
+        "index": 87,
+        "id": "MOVE_THUNDER",
+        "en": "THUNDER",
+        "pt_br": "TROVÃO"
+      },
+      {
+        "index": 88,
+        "id": "MOVE_ROCK_THROW",
+        "en": "ROCK THROW",
+        "pt_br": "JOGO PEDRAS"
+      },
+      {
+        "index": 89,
+        "id": "MOVE_EARTHQUAKE",
+        "en": "EARTHQUAKE",
+        "pt_br": "TERREMOTO"
+      },
+      {
+        "index": 90,
+        "id": "MOVE_FISSURE",
+        "en": "FISSURE",
+        "pt_br": "FISSURA"
+      },
+      {
+        "index": 91,
+        "id": "MOVE_DIG",
+        "en": "DIG",
+        "pt_br": "CAVAR"
+      },
+      {
+        "index": 92,
+        "id": "MOVE_TOXIC",
+        "en": "TOXIC",
+        "pt_br": "TÓXICO"
+      },
+      {
+        "index": 93,
+        "id": "MOVE_CONFUSION",
+        "en": "CONFUSION",
+        "pt_br": "CONFUSÃO"
+      },
+      {
+        "index": 94,
+        "id": "MOVE_PSYCHIC",
+        "en": "PSYCHIC",
+        "pt_br": "PSÍQUICO"
+      },
+      {
+        "index": 95,
+        "id": "MOVE_HYPNOSIS",
+        "en": "HYPNOSIS",
+        "pt_br": "HIPNOSE"
+      },
+      {
+        "index": 96,
+        "id": "MOVE_MEDITATE",
+        "en": "MEDITATE",
+        "pt_br": "MEDITAR"
+      },
+      {
+        "index": 97,
+        "id": "MOVE_AGILITY",
+        "en": "AGILITY",
+        "pt_br": "AGILIDADE"
+      },
+      {
+        "index": 98,
+        "id": "MOVE_QUICK_ATTACK",
+        "en": "QUICK ATTACK",
+        "pt_br": "ATAQ. RÁPIDO"
+      },
+      {
+        "index": 99,
+        "id": "MOVE_RAGE",
+        "en": "RAGE",
+        "pt_br": "RAIVA"
+      },
+      {
+        "index": 100,
+        "id": "MOVE_TELEPORT",
+        "en": "TELEPORT",
+        "pt_br": "TELETRANSP."
+      },
+      {
+        "index": 101,
+        "id": "MOVE_NIGHT_SHADE",
+        "en": "NIGHT SHADE",
+        "pt_br": "SOMBRA NOT."
+      },
+      {
+        "index": 102,
+        "id": "MOVE_MIMIC",
+        "en": "MIMIC",
+        "pt_br": "MÍMICA"
+      },
+      {
+        "index": 103,
+        "id": "MOVE_SCREECH",
+        "en": "SCREECH",
+        "pt_br": "GUINCHO"
+      },
+      {
+        "index": 104,
+        "id": "MOVE_DOUBLE_TEAM",
+        "en": "DOUBLE TEAM",
+        "pt_br": "TIME DUPLO"
+      },
+      {
+        "index": 105,
+        "id": "MOVE_RECOVER",
+        "en": "RECOVER",
+        "pt_br": "RECUPERAR"
+      },
+      {
+        "index": 106,
+        "id": "MOVE_HARDEN",
+        "en": "HARDEN",
+        "pt_br": "ENDURECER"
+      },
+      {
+        "index": 107,
+        "id": "MOVE_MINIMIZE",
+        "en": "MINIMIZE",
+        "pt_br": "MINIMIZAR"
+      },
+      {
+        "index": 108,
+        "id": "MOVE_SMOKESCREEN",
+        "en": "SMOKESCREEN",
+        "pt_br": "CORT. FUMAÇA"
+      },
+      {
+        "index": 109,
+        "id": "MOVE_CONFUSE_RAY",
+        "en": "CONFUSE RAY",
+        "pt_br": "RAIO CONFUS."
+      },
+      {
+        "index": 110,
+        "id": "MOVE_WITHDRAW",
+        "en": "WITHDRAW",
+        "pt_br": "RETRAIR"
+      },
+      {
+        "index": 111,
+        "id": "MOVE_DEFENSE_CURL",
+        "en": "DEFENSE CURL",
+        "pt_br": "BOLA DEFESA"
+      },
+      {
+        "index": 112,
+        "id": "MOVE_BARRIER",
+        "en": "BARRIER",
+        "pt_br": "BARREIRA"
+      },
+      {
+        "index": 113,
+        "id": "MOVE_LIGHT_SCREEN",
+        "en": "LIGHT SCREEN",
+        "pt_br": "TELA DE LUZ"
+      },
+      {
+        "index": 114,
+        "id": "MOVE_HAZE",
+        "en": "HAZE",
+        "pt_br": "NEBLINA"
+      },
+      {
+        "index": 115,
+        "id": "MOVE_REFLECT",
+        "en": "REFLECT",
+        "pt_br": "REFLETIR"
+      },
+      {
+        "index": 116,
+        "id": "MOVE_FOCUS_ENERGY",
+        "en": "FOCUS ENERGY",
+        "pt_br": "FOCO ENERGIA"
+      },
+      {
+        "index": 117,
+        "id": "MOVE_BIDE",
+        "en": "BIDE",
+        "pt_br": "PACIÊNCIA"
+      },
+      {
+        "index": 118,
+        "id": "MOVE_METRONOME",
+        "en": "METRONOME",
+        "pt_br": "METRÔNOMO"
+      },
+      {
+        "index": 119,
+        "id": "MOVE_MIRROR_MOVE",
+        "en": "MIRROR MOVE",
+        "pt_br": "MOV. ESPELHO"
+      },
+      {
+        "index": 120,
+        "id": "MOVE_SELF_DESTRUCT",
+        "en": "SELFDESTRUCT",
+        "pt_br": "AUTODESTR."
+      },
+      {
+        "index": 121,
+        "id": "MOVE_EGG_BOMB",
+        "en": "EGG BOMB",
+        "pt_br": "BOMBA DE OVO"
+      },
+      {
+        "index": 122,
+        "id": "MOVE_LICK",
+        "en": "LICK",
+        "pt_br": "LAMBIDA"
+      },
+      {
+        "index": 123,
+        "id": "MOVE_SMOG",
+        "en": "SMOG",
+        "pt_br": "POLUIÇÃO"
+      },
+      {
+        "index": 124,
+        "id": "MOVE_SLUDGE",
+        "en": "SLUDGE",
+        "pt_br": "LODO"
+      },
+      {
+        "index": 125,
+        "id": "MOVE_BONE_CLUB",
+        "en": "BONE CLUB",
+        "pt_br": "CLAVA OSSO"
+      },
+      {
+        "index": 126,
+        "id": "MOVE_FIRE_BLAST",
+        "en": "FIRE BLAST",
+        "pt_br": "RAJADA FOGO"
+      },
+      {
+        "index": 127,
+        "id": "MOVE_WATERFALL",
+        "en": "WATERFALL",
+        "pt_br": "CACHOEIRA"
+      },
+      {
+        "index": 128,
+        "id": "MOVE_CLAMP",
+        "en": "CLAMP",
+        "pt_br": "PINÇA"
+      },
+      {
+        "index": 129,
+        "id": "MOVE_SWIFT",
+        "en": "SWIFT",
+        "pt_br": "ESTREL. CAD."
+      },
+      {
+        "index": 130,
+        "id": "MOVE_SKULL_BASH",
+        "en": "SKULL BASH",
+        "pt_br": "QUEBRA-CRÂN."
+      },
+      {
+        "index": 131,
+        "id": "MOVE_SPIKE_CANNON",
+        "en": "SPIKE CANNON",
+        "pt_br": "CANHÃO ESP."
+      },
+      {
+        "index": 132,
+        "id": "MOVE_CONSTRICT",
+        "en": "CONSTRICT",
+        "pt_br": "CONSTRIÇÃO"
+      },
+      {
+        "index": 133,
+        "id": "MOVE_AMNESIA",
+        "en": "AMNESIA",
+        "pt_br": "AMNÉSIA"
+      },
+      {
+        "index": 134,
+        "id": "MOVE_KINESIS",
+        "en": "KINESIS",
+        "pt_br": "CINESE"
+      },
+      {
+        "index": 135,
+        "id": "MOVE_SOFT_BOILED",
+        "en": "SOFTBOILED",
+        "pt_br": "OVO COZIDO"
+      },
+      {
+        "index": 136,
+        "id": "MOVE_HI_JUMP_KICK",
+        "en": "HI JUMP KICK",
+        "pt_br": "VOAD. ALTA"
+      },
+      {
+        "index": 137,
+        "id": "MOVE_GLARE",
+        "en": "GLARE",
+        "pt_br": "OLHAR PARAL."
+      },
+      {
+        "index": 138,
+        "id": "MOVE_DREAM_EATER",
+        "en": "DREAM EATER",
+        "pt_br": "DEVORA SONHO"
+      },
+      {
+        "index": 139,
+        "id": "MOVE_POISON_GAS",
+        "en": "POISON GAS",
+        "pt_br": "GÁS VENENOSO"
+      },
+      {
+        "index": 140,
+        "id": "MOVE_BARRAGE",
+        "en": "BARRAGE",
+        "pt_br": "BARRAGEM"
+      },
+      {
+        "index": 141,
+        "id": "MOVE_LEECH_LIFE",
+        "en": "LEECH LIFE",
+        "pt_br": "SUGA-VIDA"
+      },
+      {
+        "index": 142,
+        "id": "MOVE_LOVELY_KISS",
+        "en": "LOVELY KISS",
+        "pt_br": "BEIJO AMOR."
+      },
+      {
+        "index": 143,
+        "id": "MOVE_SKY_ATTACK",
+        "en": "SKY ATTACK",
+        "pt_br": "ATAQUE CÉU"
+      },
+      {
+        "index": 144,
+        "id": "MOVE_TRANSFORM",
+        "en": "TRANSFORM",
+        "pt_br": "TRANSFORMAR"
+      },
+      {
+        "index": 145,
+        "id": "MOVE_BUBBLE",
+        "en": "BUBBLE",
+        "pt_br": "BOLHAS"
+      },
+      {
+        "index": 146,
+        "id": "MOVE_DIZZY_PUNCH",
+        "en": "DIZZY PUNCH",
+        "pt_br": "SOCO TONTO"
+      },
+      {
+        "index": 147,
+        "id": "MOVE_SPORE",
+        "en": "SPORE",
+        "pt_br": "ESPORO"
+      },
+      {
+        "index": 148,
+        "id": "MOVE_FLASH",
+        "en": "FLASH",
+        "pt_br": "CLARÃO"
+      },
+      {
+        "index": 149,
+        "id": "MOVE_PSYWAVE",
+        "en": "PSYWAVE",
+        "pt_br": "ONDA PSÍQ."
+      },
+      {
+        "index": 150,
+        "id": "MOVE_SPLASH",
+        "en": "SPLASH",
+        "pt_br": "BORRIFAR"
+      },
+      {
+        "index": 151,
+        "id": "MOVE_ACID_ARMOR",
+        "en": "ACID ARMOR",
+        "pt_br": "ARMAD. ÁCIDA"
+      },
+      {
+        "index": 152,
+        "id": "MOVE_CRABHAMMER",
+        "en": "CRABHAMMER",
+        "pt_br": "MART. CARAN."
+      },
+      {
+        "index": 153,
+        "id": "MOVE_EXPLOSION",
+        "en": "EXPLOSION",
+        "pt_br": "EXPLOSÃO"
+      },
+      {
+        "index": 154,
+        "id": "MOVE_FURY_SWIPES",
+        "en": "FURY SWIPES",
+        "pt_br": "GARRAS FÚRIA"
+      },
+      {
+        "index": 155,
+        "id": "MOVE_BONEMERANG",
+        "en": "BONEMERANG",
+        "pt_br": "OSSOMERANGUE"
+      },
+      {
+        "index": 156,
+        "id": "MOVE_REST",
+        "en": "REST",
+        "pt_br": "DESCANSO"
+      },
+      {
+        "index": 157,
+        "id": "MOVE_ROCK_SLIDE",
+        "en": "ROCK SLIDE",
+        "pt_br": "DESLIZAMENTO"
+      },
+      {
+        "index": 158,
+        "id": "MOVE_HYPER_FANG",
+        "en": "HYPER FANG",
+        "pt_br": "HIPER PRESA"
+      },
+      {
+        "index": 159,
+        "id": "MOVE_SHARPEN",
+        "en": "SHARPEN",
+        "pt_br": "AFIAR"
+      },
+      {
+        "index": 160,
+        "id": "MOVE_CONVERSION",
+        "en": "CONVERSION",
+        "pt_br": "CONVERSÃO"
+      },
+      {
+        "index": 161,
+        "id": "MOVE_TRI_ATTACK",
+        "en": "TRI ATTACK",
+        "pt_br": "TRI-ATAQUE"
+      },
+      {
+        "index": 162,
+        "id": "MOVE_SUPER_FANG",
+        "en": "SUPER FANG",
+        "pt_br": "SUPER PRESA"
+      },
+      {
+        "index": 163,
+        "id": "MOVE_SLASH",
+        "en": "SLASH",
+        "pt_br": "TALHO"
+      },
+      {
+        "index": 164,
+        "id": "MOVE_SUBSTITUTE",
+        "en": "SUBSTITUTE",
+        "pt_br": "SUBSTITUTO"
+      },
+      {
+        "index": 165,
+        "id": "MOVE_STRUGGLE",
+        "en": "STRUGGLE",
+        "pt_br": "ESFORÇO"
+      },
+      {
+        "index": 166,
+        "id": "MOVE_SKETCH",
+        "en": "SKETCH",
+        "pt_br": "ESBOÇO"
+      },
+      {
+        "index": 167,
+        "id": "MOVE_TRIPLE_KICK",
+        "en": "TRIPLE KICK",
+        "pt_br": "CHUTE TRIPLO"
+      },
+      {
+        "index": 168,
+        "id": "MOVE_THIEF",
+        "en": "THIEF",
+        "pt_br": "LADRÃO"
+      },
+      {
+        "index": 169,
+        "id": "MOVE_SPIDER_WEB",
+        "en": "SPIDER WEB",
+        "pt_br": "TEIA ARANHA"
+      },
+      {
+        "index": 170,
+        "id": "MOVE_MIND_READER",
+        "en": "MIND READER",
+        "pt_br": "LEITOR MENTE"
+      },
+      {
+        "index": 171,
+        "id": "MOVE_NIGHTMARE",
+        "en": "NIGHTMARE",
+        "pt_br": "PESADELO"
+      },
+      {
+        "index": 172,
+        "id": "MOVE_FLAME_WHEEL",
+        "en": "FLAME WHEEL",
+        "pt_br": "RODA DE FOGO"
+      },
+      {
+        "index": 173,
+        "id": "MOVE_SNORE",
+        "en": "SNORE",
+        "pt_br": "RONCO"
+      },
+      {
+        "index": 174,
+        "id": "MOVE_CURSE",
+        "en": "CURSE",
+        "pt_br": "MALDIÇÃO"
+      },
+      {
+        "index": 175,
+        "id": "MOVE_FLAIL",
+        "en": "FLAIL",
+        "pt_br": "DEBATER-SE"
+      },
+      {
+        "index": 176,
+        "id": "MOVE_CONVERSION_2",
+        "en": "CONVERSION 2",
+        "pt_br": "CONVERSÃO 2"
+      },
+      {
+        "index": 177,
+        "id": "MOVE_AEROBLAST",
+        "en": "AEROBLAST",
+        "pt_br": "AEROEXPLOSÃO"
+      },
+      {
+        "index": 178,
+        "id": "MOVE_COTTON_SPORE",
+        "en": "COTTON SPORE",
+        "pt_br": "ESPORO ALGOD"
+      },
+      {
+        "index": 179,
+        "id": "MOVE_REVERSAL",
+        "en": "REVERSAL",
+        "pt_br": "REVERSÃO"
+      },
+      {
+        "index": 180,
+        "id": "MOVE_SPITE",
+        "en": "SPITE",
+        "pt_br": "RANCOR"
+      },
+      {
+        "index": 181,
+        "id": "MOVE_POWDER_SNOW",
+        "en": "POWDER SNOW",
+        "pt_br": "NEVE EM PÓ"
+      },
+      {
+        "index": 182,
+        "id": "MOVE_PROTECT",
+        "en": "PROTECT",
+        "pt_br": "PROTEÇÃO"
+      },
+      {
+        "index": 183,
+        "id": "MOVE_MACH_PUNCH",
+        "en": "MACH PUNCH",
+        "pt_br": "SOCO MACH"
+      },
+      {
+        "index": 184,
+        "id": "MOVE_SCARY_FACE",
+        "en": "SCARY FACE",
+        "pt_br": "CARA FEIA"
+      },
+      {
+        "index": 185,
+        "id": "MOVE_FAINT_ATTACK",
+        "en": "FAINT ATTACK",
+        "pt_br": "FINTA"
+      },
+      {
+        "index": 186,
+        "id": "MOVE_SWEET_KISS",
+        "en": "SWEET KISS",
+        "pt_br": "BEIJO DOCE"
+      },
+      {
+        "index": 187,
+        "id": "MOVE_BELLY_DRUM",
+        "en": "BELLY DRUM",
+        "pt_br": "TAMBOR BARR."
+      },
+      {
+        "index": 188,
+        "id": "MOVE_SLUDGE_BOMB",
+        "en": "SLUDGE BOMB",
+        "pt_br": "BOMBA LODO"
+      },
+      {
+        "index": 189,
+        "id": "MOVE_MUD_SLAP",
+        "en": "MUD-SLAP",
+        "pt_br": "TAPA DE LAMA"
+      },
+      {
+        "index": 190,
+        "id": "MOVE_OCTAZOOKA",
+        "en": "OCTAZOOKA",
+        "pt_br": "OCTAZUCA"
+      },
+      {
+        "index": 191,
+        "id": "MOVE_SPIKES",
+        "en": "SPIKES",
+        "pt_br": "ESPINHOS"
+      },
+      {
+        "index": 192,
+        "id": "MOVE_ZAP_CANNON",
+        "en": "ZAP CANNON",
+        "pt_br": "CANHÃO ZAP"
+      },
+      {
+        "index": 193,
+        "id": "MOVE_FORESIGHT",
+        "en": "FORESIGHT",
+        "pt_br": "PREVISÃO"
+      },
+      {
+        "index": 194,
+        "id": "MOVE_DESTINY_BOND",
+        "en": "DESTINY BOND",
+        "pt_br": "LAÇO DESTINO"
+      },
+      {
+        "index": 195,
+        "id": "MOVE_PERISH_SONG",
+        "en": "PERISH SONG",
+        "pt_br": "CANTO MORTAL"
+      },
+      {
+        "index": 196,
+        "id": "MOVE_ICY_WIND",
+        "en": "ICY WIND",
+        "pt_br": "VENTO GELADO"
+      },
+      {
+        "index": 197,
+        "id": "MOVE_DETECT",
+        "en": "DETECT",
+        "pt_br": "DETECTAR"
+      },
+      {
+        "index": 198,
+        "id": "MOVE_BONE_RUSH",
+        "en": "BONE RUSH",
+        "pt_br": "RAJADA OSSO"
+      },
+      {
+        "index": 199,
+        "id": "MOVE_LOCK_ON",
+        "en": "LOCK-ON",
+        "pt_br": "MIRA CERTA"
+      },
+      {
+        "index": 200,
+        "id": "MOVE_OUTRAGE",
+        "en": "OUTRAGE",
+        "pt_br": "FÚRIA CEGA"
+      },
+      {
+        "index": 201,
+        "id": "MOVE_SANDSTORM",
+        "en": "SANDSTORM",
+        "pt_br": "TEMP. AREIA"
+      },
+      {
+        "index": 202,
+        "id": "MOVE_GIGA_DRAIN",
+        "en": "GIGA DRAIN",
+        "pt_br": "GIGA DRENO"
+      },
+      {
+        "index": 203,
+        "id": "MOVE_ENDURE",
+        "en": "ENDURE",
+        "pt_br": "RESISTIR"
+      },
+      {
+        "index": 204,
+        "id": "MOVE_CHARM",
+        "en": "CHARM",
+        "pt_br": "CHARME"
+      },
+      {
+        "index": 205,
+        "id": "MOVE_ROLLOUT",
+        "en": "ROLLOUT",
+        "pt_br": "ROLAMENTO"
+      },
+      {
+        "index": 206,
+        "id": "MOVE_FALSE_SWIPE",
+        "en": "FALSE SWIPE",
+        "pt_br": "GOLPE FALSO"
+      },
+      {
+        "index": 207,
+        "id": "MOVE_SWAGGER",
+        "en": "SWAGGER",
+        "pt_br": "ARROGÂNCIA"
+      },
+      {
+        "index": 208,
+        "id": "MOVE_MILK_DRINK",
+        "en": "MILK DRINK",
+        "pt_br": "BEBER LEITE"
+      },
+      {
+        "index": 209,
+        "id": "MOVE_SPARK",
+        "en": "SPARK",
+        "pt_br": "FAÍSCA"
+      },
+      {
+        "index": 210,
+        "id": "MOVE_FURY_CUTTER",
+        "en": "FURY CUTTER",
+        "pt_br": "CORTE FÚRIA"
+      },
+      {
+        "index": 211,
+        "id": "MOVE_STEEL_WING",
+        "en": "STEEL WING",
+        "pt_br": "ASA DE AÇO"
+      },
+      {
+        "index": 212,
+        "id": "MOVE_MEAN_LOOK",
+        "en": "MEAN LOOK",
+        "pt_br": "OLHAR MALIG."
+      },
+      {
+        "index": 213,
+        "id": "MOVE_ATTRACT",
+        "en": "ATTRACT",
+        "pt_br": "ATRAÇÃO"
+      },
+      {
+        "index": 214,
+        "id": "MOVE_SLEEP_TALK",
+        "en": "SLEEP TALK",
+        "pt_br": "SONÂMBULO"
+      },
+      {
+        "index": 215,
+        "id": "MOVE_HEAL_BELL",
+        "en": "HEAL BELL",
+        "pt_br": "SINO DE CURA"
+      },
+      {
+        "index": 216,
+        "id": "MOVE_RETURN",
+        "en": "RETURN",
+        "pt_br": "RETORNO"
+      },
+      {
+        "index": 217,
+        "id": "MOVE_PRESENT",
+        "en": "PRESENT",
+        "pt_br": "PRESENTE"
+      },
+      {
+        "index": 218,
+        "id": "MOVE_FRUSTRATION",
+        "en": "FRUSTRATION",
+        "pt_br": "FRUSTRAÇÃO"
+      },
+      {
+        "index": 219,
+        "id": "MOVE_SAFEGUARD",
+        "en": "SAFEGUARD",
+        "pt_br": "SALVAGUARDA"
+      },
+      {
+        "index": 220,
+        "id": "MOVE_PAIN_SPLIT",
+        "en": "PAIN SPLIT",
+        "pt_br": "DIVIDIR DOR"
+      },
+      {
+        "index": 221,
+        "id": "MOVE_SACRED_FIRE",
+        "en": "SACRED FIRE",
+        "pt_br": "FOGO SAGRADO"
+      },
+      {
+        "index": 222,
+        "id": "MOVE_MAGNITUDE",
+        "en": "MAGNITUDE",
+        "pt_br": "MAGNITUDE"
+      },
+      {
+        "index": 223,
+        "id": "MOVE_DYNAMIC_PUNCH",
+        "en": "DYNAMICPUNCH",
+        "pt_br": "SOCO DINÂM."
+      },
+      {
+        "index": 224,
+        "id": "MOVE_MEGAHORN",
+        "en": "MEGAHORN",
+        "pt_br": "MEGACHIFRE"
+      },
+      {
+        "index": 225,
+        "id": "MOVE_DRAGON_BREATH",
+        "en": "DRAGONBREATH",
+        "pt_br": "SOPRO DRAGÃO"
+      },
+      {
+        "index": 226,
+        "id": "MOVE_BATON_PASS",
+        "en": "BATON PASS",
+        "pt_br": "PASSA BASTÃO"
+      },
+      {
+        "index": 227,
+        "id": "MOVE_ENCORE",
+        "en": "ENCORE",
+        "pt_br": "BIS"
+      },
+      {
+        "index": 228,
+        "id": "MOVE_PURSUIT",
+        "en": "PURSUIT",
+        "pt_br": "PERSEGUIÇÃO"
+      },
+      {
+        "index": 229,
+        "id": "MOVE_RAPID_SPIN",
+        "en": "RAPID SPIN",
+        "pt_br": "GIRO RÁPIDO"
+      },
+      {
+        "index": 230,
+        "id": "MOVE_SWEET_SCENT",
+        "en": "SWEET SCENT",
+        "pt_br": "AROMA DOCE"
+      },
+      {
+        "index": 231,
+        "id": "MOVE_IRON_TAIL",
+        "en": "IRON TAIL",
+        "pt_br": "CAUDA FERRO"
+      },
+      {
+        "index": 232,
+        "id": "MOVE_METAL_CLAW",
+        "en": "METAL CLAW",
+        "pt_br": "GARRA METAL"
+      },
+      {
+        "index": 233,
+        "id": "MOVE_VITAL_THROW",
+        "en": "VITAL THROW",
+        "pt_br": "ARREM. VITAL"
+      },
+      {
+        "index": 234,
+        "id": "MOVE_MORNING_SUN",
+        "en": "MORNING SUN",
+        "pt_br": "SOL DA MANHÃ"
+      },
+      {
+        "index": 235,
+        "id": "MOVE_SYNTHESIS",
+        "en": "SYNTHESIS",
+        "pt_br": "SÍNTESE"
+      },
+      {
+        "index": 236,
+        "id": "MOVE_MOONLIGHT",
+        "en": "MOONLIGHT",
+        "pt_br": "LUAR"
+      },
+      {
+        "index": 237,
+        "id": "MOVE_HIDDEN_POWER",
+        "en": "HIDDEN POWER",
+        "pt_br": "PODER OCULTO"
+      },
+      {
+        "index": 238,
+        "id": "MOVE_CROSS_CHOP",
+        "en": "CROSS CHOP",
+        "pt_br": "GOLPE CRUZ."
+      },
+      {
+        "index": 239,
+        "id": "MOVE_TWISTER",
+        "en": "TWISTER",
+        "pt_br": "FURACÃO"
+      },
+      {
+        "index": 240,
+        "id": "MOVE_RAIN_DANCE",
+        "en": "RAIN DANCE",
+        "pt_br": "DANÇA CHUVA"
+      },
+      {
+        "index": 241,
+        "id": "MOVE_SUNNY_DAY",
+        "en": "SUNNY DAY",
+        "pt_br": "DIA ENSOLAR."
+      },
+      {
+        "index": 242,
+        "id": "MOVE_CRUNCH",
+        "en": "CRUNCH",
+        "pt_br": "TRITURAR"
+      },
+      {
+        "index": 243,
+        "id": "MOVE_MIRROR_COAT",
+        "en": "MIRROR COAT",
+        "pt_br": "MANTO ESPEL."
+      },
+      {
+        "index": 244,
+        "id": "MOVE_PSYCH_UP",
+        "en": "PSYCH UP",
+        "pt_br": "AUTOESTIMA"
+      },
+      {
+        "index": 245,
+        "id": "MOVE_EXTREME_SPEED",
+        "en": "EXTREMESPEED",
+        "pt_br": "VEL. EXTREMA"
+      },
+      {
+        "index": 246,
+        "id": "MOVE_ANCIENT_POWER",
+        "en": "ANCIENTPOWER",
+        "pt_br": "PODER ANTIGO"
+      },
+      {
+        "index": 247,
+        "id": "MOVE_SHADOW_BALL",
+        "en": "SHADOW BALL",
+        "pt_br": "BOLA SOMBRIA"
+      },
+      {
+        "index": 248,
+        "id": "MOVE_FUTURE_SIGHT",
+        "en": "FUTURE SIGHT",
+        "pt_br": "VISÃO FUTURO"
+      },
+      {
+        "index": 249,
+        "id": "MOVE_ROCK_SMASH",
+        "en": "ROCK SMASH",
+        "pt_br": "QUEBRA-PEDRA"
+      },
+      {
+        "index": 250,
+        "id": "MOVE_WHIRLPOOL",
+        "en": "WHIRLPOOL",
+        "pt_br": "TURBILHÃO"
+      },
+      {
+        "index": 251,
+        "id": "MOVE_BEAT_UP",
+        "en": "BEAT UP",
+        "pt_br": "SURRA"
+      },
+      {
+        "index": 252,
+        "id": "MOVE_FAKE_OUT",
+        "en": "FAKE OUT",
+        "pt_br": "SURPRESA"
+      },
+      {
+        "index": 253,
+        "id": "MOVE_UPROAR",
+        "en": "UPROAR",
+        "pt_br": "ALVOROÇO"
+      },
+      {
+        "index": 254,
+        "id": "MOVE_STOCKPILE",
+        "en": "STOCKPILE",
+        "pt_br": "ESTOCAGEM"
+      },
+      {
+        "index": 255,
+        "id": "MOVE_SPIT_UP",
+        "en": "SPIT UP",
+        "pt_br": "CUSPIR"
+      },
+      {
+        "index": 256,
+        "id": "MOVE_SWALLOW",
+        "en": "SWALLOW",
+        "pt_br": "ENGOLIR"
+      },
+      {
+        "index": 257,
+        "id": "MOVE_HEAT_WAVE",
+        "en": "HEAT WAVE",
+        "pt_br": "ONDA CALOR"
+      },
+      {
+        "index": 258,
+        "id": "MOVE_HAIL",
+        "en": "HAIL",
+        "pt_br": "GRANIZO"
+      },
+      {
+        "index": 259,
+        "id": "MOVE_TORMENT",
+        "en": "TORMENT",
+        "pt_br": "TORMENTO"
+      },
+      {
+        "index": 260,
+        "id": "MOVE_FLATTER",
+        "en": "FLATTER",
+        "pt_br": "BAJULAÇÃO"
+      },
+      {
+        "index": 261,
+        "id": "MOVE_WILL_O_WISP",
+        "en": "WILL-O-WISP",
+        "pt_br": "FOGO FÁTUO"
+      },
+      {
+        "index": 262,
+        "id": "MOVE_MEMENTO",
+        "en": "MEMENTO",
+        "pt_br": "LEMBRANÇA"
+      },
+      {
+        "index": 263,
+        "id": "MOVE_FACADE",
+        "en": "FACADE",
+        "pt_br": "FACHADA"
+      },
+      {
+        "index": 264,
+        "id": "MOVE_FOCUS_PUNCH",
+        "en": "FOCUS PUNCH",
+        "pt_br": "SOCO FOCADO"
+      },
+      {
+        "index": 265,
+        "id": "MOVE_SMELLING_SALT",
+        "en": "SMELLINGSALT",
+        "pt_br": "SAIS AROMÁT."
+      },
+      {
+        "index": 266,
+        "id": "MOVE_FOLLOW_ME",
+        "en": "FOLLOW ME",
+        "pt_br": "SIGA-ME"
+      },
+      {
+        "index": 267,
+        "id": "MOVE_NATURE_POWER",
+        "en": "NATURE POWER",
+        "pt_br": "PODER NATUR."
+      },
+      {
+        "index": 268,
+        "id": "MOVE_CHARGE",
+        "en": "CHARGE",
+        "pt_br": "CARGA"
+      },
+      {
+        "index": 269,
+        "id": "MOVE_TAUNT",
+        "en": "TAUNT",
+        "pt_br": "PROVOCAÇÃO"
+      },
+      {
+        "index": 270,
+        "id": "MOVE_HELPING_HAND",
+        "en": "HELPING HAND",
+        "pt_br": "MÃO AMIGA"
+      },
+      {
+        "index": 271,
+        "id": "MOVE_TRICK",
+        "en": "TRICK",
+        "pt_br": "TRUQUE"
+      },
+      {
+        "index": 272,
+        "id": "MOVE_ROLE_PLAY",
+        "en": "ROLE PLAY",
+        "pt_br": "ENCENAÇÃO"
+      },
+      {
+        "index": 273,
+        "id": "MOVE_WISH",
+        "en": "WISH",
+        "pt_br": "DESEJO"
+      },
+      {
+        "index": 274,
+        "id": "MOVE_ASSIST",
+        "en": "ASSIST",
+        "pt_br": "ASSISTÊNCIA"
+      },
+      {
+        "index": 275,
+        "id": "MOVE_INGRAIN",
+        "en": "INGRAIN",
+        "pt_br": "ENRAIZAR"
+      },
+      {
+        "index": 276,
+        "id": "MOVE_SUPERPOWER",
+        "en": "SUPERPOWER",
+        "pt_br": "SUPERPODER"
+      },
+      {
+        "index": 277,
+        "id": "MOVE_MAGIC_COAT",
+        "en": "MAGIC COAT",
+        "pt_br": "MANTO MÁGICO"
+      },
+      {
+        "index": 278,
+        "id": "MOVE_RECYCLE",
+        "en": "RECYCLE",
+        "pt_br": "RECICLAR"
+      },
+      {
+        "index": 279,
+        "id": "MOVE_REVENGE",
+        "en": "REVENGE",
+        "pt_br": "VINGANÇA"
+      },
+      {
+        "index": 280,
+        "id": "MOVE_BRICK_BREAK",
+        "en": "BRICK BREAK",
+        "pt_br": "QUEBRA-TIJ."
+      },
+      {
+        "index": 281,
+        "id": "MOVE_YAWN",
+        "en": "YAWN",
+        "pt_br": "BOCEJO"
+      },
+      {
+        "index": 282,
+        "id": "MOVE_KNOCK_OFF",
+        "en": "KNOCK OFF",
+        "pt_br": "DERRUBAR"
+      },
+      {
+        "index": 283,
+        "id": "MOVE_ENDEAVOR",
+        "en": "ENDEAVOR",
+        "pt_br": "EMPENHO"
+      },
+      {
+        "index": 284,
+        "id": "MOVE_ERUPTION",
+        "en": "ERUPTION",
+        "pt_br": "ERUPÇÃO"
+      },
+      {
+        "index": 285,
+        "id": "MOVE_SKILL_SWAP",
+        "en": "SKILL SWAP",
+        "pt_br": "TROCA HABIL."
+      },
+      {
+        "index": 286,
+        "id": "MOVE_IMPRISON",
+        "en": "IMPRISON",
+        "pt_br": "APRISIONAR"
+      },
+      {
+        "index": 287,
+        "id": "MOVE_REFRESH",
+        "en": "REFRESH",
+        "pt_br": "REFRESCAR"
+      },
+      {
+        "index": 288,
+        "id": "MOVE_GRUDGE",
+        "en": "GRUDGE",
+        "pt_br": "RANCOR MORT."
+      },
+      {
+        "index": 289,
+        "id": "MOVE_SNATCH",
+        "en": "SNATCH",
+        "pt_br": "ROUBAR"
+      },
+      {
+        "index": 290,
+        "id": "MOVE_SECRET_POWER",
+        "en": "SECRET POWER",
+        "pt_br": "PODER SECR."
+      },
+      {
+        "index": 291,
+        "id": "MOVE_DIVE",
+        "en": "DIVE",
+        "pt_br": "MERGULHO"
+      },
+      {
+        "index": 292,
+        "id": "MOVE_ARM_THRUST",
+        "en": "ARM THRUST",
+        "pt_br": "EMPURRÃO"
+      },
+      {
+        "index": 293,
+        "id": "MOVE_CAMOUFLAGE",
+        "en": "CAMOUFLAGE",
+        "pt_br": "CAMUFLAGEM"
+      },
+      {
+        "index": 294,
+        "id": "MOVE_TAIL_GLOW",
+        "en": "TAIL GLOW",
+        "pt_br": "BRILHO CAUDA"
+      },
+      {
+        "index": 295,
+        "id": "MOVE_LUSTER_PURGE",
+        "en": "LUSTER PURGE",
+        "pt_br": "BRILHO PURIF"
+      },
+      {
+        "index": 296,
+        "id": "MOVE_MIST_BALL",
+        "en": "MIST BALL",
+        "pt_br": "BOLA NÉVOA"
+      },
+      {
+        "index": 297,
+        "id": "MOVE_FEATHER_DANCE",
+        "en": "FEATHERDANCE",
+        "pt_br": "DANÇA PENAS"
+      },
+      {
+        "index": 298,
+        "id": "MOVE_TEETER_DANCE",
+        "en": "TEETER DANCE",
+        "pt_br": "DANÇA TONTA"
+      },
+      {
+        "index": 299,
+        "id": "MOVE_BLAZE_KICK",
+        "en": "BLAZE KICK",
+        "pt_br": "CHUTE CHAMA"
+      },
+      {
+        "index": 300,
+        "id": "MOVE_MUD_SPORT",
+        "en": "MUD SPORT",
+        "pt_br": "LAMA ESPORT."
+      },
+      {
+        "index": 301,
+        "id": "MOVE_ICE_BALL",
+        "en": "ICE BALL",
+        "pt_br": "BOLA DE GELO"
+      },
+      {
+        "index": 302,
+        "id": "MOVE_NEEDLE_ARM",
+        "en": "NEEDLE ARM",
+        "pt_br": "BRAÇO AGULHA"
+      },
+      {
+        "index": 303,
+        "id": "MOVE_SLACK_OFF",
+        "en": "SLACK OFF",
+        "pt_br": "RELAXAR"
+      },
+      {
+        "index": 304,
+        "id": "MOVE_HYPER_VOICE",
+        "en": "HYPER VOICE",
+        "pt_br": "HIPERVOZ"
+      },
+      {
+        "index": 305,
+        "id": "MOVE_POISON_FANG",
+        "en": "POISON FANG",
+        "pt_br": "PRESA VENEN."
+      },
+      {
+        "index": 306,
+        "id": "MOVE_CRUSH_CLAW",
+        "en": "CRUSH CLAW",
+        "pt_br": "GARRA ESMAG."
+      },
+      {
+        "index": 307,
+        "id": "MOVE_BLAST_BURN",
+        "en": "BLAST BURN",
+        "pt_br": "QUEIM. EXPL."
+      },
+      {
+        "index": 308,
+        "id": "MOVE_HYDRO_CANNON",
+        "en": "HYDRO CANNON",
+        "pt_br": "HIDRO CANHÃO"
+      },
+      {
+        "index": 309,
+        "id": "MOVE_METEOR_MASH",
+        "en": "METEOR MASH",
+        "pt_br": "SOCO METEORO"
+      },
+      {
+        "index": 310,
+        "id": "MOVE_ASTONISH",
+        "en": "ASTONISH",
+        "pt_br": "ESPANTO"
+      },
+      {
+        "index": 311,
+        "id": "MOVE_WEATHER_BALL",
+        "en": "WEATHER BALL",
+        "pt_br": "BOLA CLIMA"
+      },
+      {
+        "index": 312,
+        "id": "MOVE_AROMATHERAPY",
+        "en": "AROMATHERAPY",
+        "pt_br": "AROMATERAPIA"
+      },
+      {
+        "index": 313,
+        "id": "MOVE_FAKE_TEARS",
+        "en": "FAKE TEARS",
+        "pt_br": "CHORO FALSO"
+      },
+      {
+        "index": 314,
+        "id": "MOVE_AIR_CUTTER",
+        "en": "AIR CUTTER",
+        "pt_br": "CORTE AÉREO"
+      },
+      {
+        "index": 315,
+        "id": "MOVE_OVERHEAT",
+        "en": "OVERHEAT",
+        "pt_br": "SUPERAQUEC."
+      },
+      {
+        "index": 316,
+        "id": "MOVE_ODOR_SLEUTH",
+        "en": "ODOR SLEUTH",
+        "pt_br": "FARO AGUDO"
+      },
+      {
+        "index": 317,
+        "id": "MOVE_ROCK_TOMB",
+        "en": "ROCK TOMB",
+        "pt_br": "TUMBA PEDRA"
+      },
+      {
+        "index": 318,
+        "id": "MOVE_SILVER_WIND",
+        "en": "SILVER WIND",
+        "pt_br": "VENTO PRATA"
+      },
+      {
+        "index": 319,
+        "id": "MOVE_METAL_SOUND",
+        "en": "METAL SOUND",
+        "pt_br": "SOM METÁLICO"
+      },
+      {
+        "index": 320,
+        "id": "MOVE_GRASS_WHISTLE",
+        "en": "GRASSWHISTLE",
+        "pt_br": "APITO GRAMA"
+      },
+      {
+        "index": 321,
+        "id": "MOVE_TICKLE",
+        "en": "TICKLE",
+        "pt_br": "CÓCEGAS"
+      },
+      {
+        "index": 322,
+        "id": "MOVE_COSMIC_POWER",
+        "en": "COSMIC POWER",
+        "pt_br": "PODER CÓSM."
+      },
+      {
+        "index": 323,
+        "id": "MOVE_WATER_SPOUT",
+        "en": "WATER SPOUT",
+        "pt_br": "JATO MARINHO"
+      },
+      {
+        "index": 324,
+        "id": "MOVE_SIGNAL_BEAM",
+        "en": "SIGNAL BEAM",
+        "pt_br": "RAIO SINAL"
+      },
+      {
+        "index": 325,
+        "id": "MOVE_SHADOW_PUNCH",
+        "en": "SHADOW PUNCH",
+        "pt_br": "SOCO SOMBRIO"
+      },
+      {
+        "index": 326,
+        "id": "MOVE_EXTRASENSORY",
+        "en": "EXTRASENSORY",
+        "pt_br": "EXTRASSENS."
+      },
+      {
+        "index": 327,
+        "id": "MOVE_SKY_UPPERCUT",
+        "en": "SKY UPPERCUT",
+        "pt_br": "GANCHO CÉU"
+      },
+      {
+        "index": 328,
+        "id": "MOVE_SAND_TOMB",
+        "en": "SAND TOMB",
+        "pt_br": "TUMBA AREIA"
+      },
+      {
+        "index": 329,
+        "id": "MOVE_SHEER_COLD",
+        "en": "SHEER COLD",
+        "pt_br": "FRIO EXTREMO"
+      },
+      {
+        "index": 330,
+        "id": "MOVE_MUDDY_WATER",
+        "en": "MUDDY WATER",
+        "pt_br": "ÁGUA BARREN."
+      },
+      {
+        "index": 331,
+        "id": "MOVE_BULLET_SEED",
+        "en": "BULLET SEED",
+        "pt_br": "BALA SEMENTE"
+      },
+      {
+        "index": 332,
+        "id": "MOVE_AERIAL_ACE",
+        "en": "AERIAL ACE",
+        "pt_br": "ÁS AÉREO"
+      },
+      {
+        "index": 333,
+        "id": "MOVE_ICICLE_SPEAR",
+        "en": "ICICLE SPEAR",
+        "pt_br": "LANÇA GELO"
+      },
+      {
+        "index": 334,
+        "id": "MOVE_IRON_DEFENSE",
+        "en": "IRON DEFENSE",
+        "pt_br": "DEFESA FERRO"
+      },
+      {
+        "index": 335,
+        "id": "MOVE_BLOCK",
+        "en": "BLOCK",
+        "pt_br": "BLOQUEAR"
+      },
+      {
+        "index": 336,
+        "id": "MOVE_HOWL",
+        "en": "HOWL",
+        "pt_br": "UIVO"
+      },
+      {
+        "index": 337,
+        "id": "MOVE_DRAGON_CLAW",
+        "en": "DRAGON CLAW",
+        "pt_br": "GARRA DRAGÃO"
+      },
+      {
+        "index": 338,
+        "id": "MOVE_FRENZY_PLANT",
+        "en": "FRENZY PLANT",
+        "pt_br": "PLANTA FEROZ"
+      },
+      {
+        "index": 339,
+        "id": "MOVE_BULK_UP",
+        "en": "BULK UP",
+        "pt_br": "FORTALECER"
+      },
+      {
+        "index": 340,
+        "id": "MOVE_BOUNCE",
+        "en": "BOUNCE",
+        "pt_br": "SALTO"
+      },
+      {
+        "index": 341,
+        "id": "MOVE_MUD_SHOT",
+        "en": "MUD SHOT",
+        "pt_br": "TIRO DE LAMA"
+      },
+      {
+        "index": 342,
+        "id": "MOVE_POISON_TAIL",
+        "en": "POISON TAIL",
+        "pt_br": "CAUDA VENEN."
+      },
+      {
+        "index": 343,
+        "id": "MOVE_COVET",
+        "en": "COVET",
+        "pt_br": "COBIÇA"
+      },
+      {
+        "index": 344,
+        "id": "MOVE_VOLT_TACKLE",
+        "en": "VOLT TACKLE",
+        "pt_br": "INVEST. VOLT"
+      },
+      {
+        "index": 345,
+        "id": "MOVE_MAGICAL_LEAF",
+        "en": "MAGICAL LEAF",
+        "pt_br": "FOLHA MÁGICA"
+      },
+      {
+        "index": 346,
+        "id": "MOVE_WATER_SPORT",
+        "en": "WATER SPORT",
+        "pt_br": "ÁGUA ESPORT."
+      },
+      {
+        "index": 347,
+        "id": "MOVE_CALM_MIND",
+        "en": "CALM MIND",
+        "pt_br": "MENTE CALMA"
+      },
+      {
+        "index": 348,
+        "id": "MOVE_LEAF_BLADE",
+        "en": "LEAF BLADE",
+        "pt_br": "LÂMINA FOLHA"
+      },
+      {
+        "index": 349,
+        "id": "MOVE_DRAGON_DANCE",
+        "en": "DRAGON DANCE",
+        "pt_br": "DANÇA DRAGÃO"
+      },
+      {
+        "index": 350,
+        "id": "MOVE_ROCK_BLAST",
+        "en": "ROCK BLAST",
+        "pt_br": "PEDRA RAJADA"
+      },
+      {
+        "index": 351,
+        "id": "MOVE_SHOCK_WAVE",
+        "en": "SHOCK WAVE",
+        "pt_br": "ONDA CHOQUE"
+      },
+      {
+        "index": 352,
+        "id": "MOVE_WATER_PULSE",
+        "en": "WATER PULSE",
+        "pt_br": "PULSO D'ÁGUA"
+      },
+      {
+        "index": 353,
+        "id": "MOVE_DOOM_DESIRE",
+        "en": "DOOM DESIRE",
+        "pt_br": "DESEJO FATAL"
+      },
+      {
+        "index": 354,
+        "id": "MOVE_PSYCHO_BOOST",
+        "en": "PSYCHO BOOST",
+        "pt_br": "IMPULSO PSÍ."
+      }
+    ]
+  },
+  "gItems": {
+    "max_bytes": 14,
+    "entries": [
+      {
+        "index": 0,
+        "id": "ITEM_NONE",
+        "en": "????????",
+        "pt_br": "????????"
+      },
+      {
+        "index": 1,
+        "id": "ITEM_MASTER_BALL",
+        "en": "MASTER BALL",
+        "pt_br": "MASTER BOLA"
+      },
+      {
+        "index": 2,
+        "id": "ITEM_ULTRA_BALL",
+        "en": "ULTRA BALL",
+        "pt_br": "ULTRA BOLA"
+      },
+      {
+        "index": 3,
+        "id": "ITEM_GREAT_BALL",
+        "en": "GREAT BALL",
+        "pt_br": "GRANDE BOLA"
+      },
+      {
+        "index": 4,
+        "id": "ITEM_POKE_BALL",
+        "en": "POKé BALL",
+        "pt_br": "POKÉ BOLA"
+      },
+      {
+        "index": 5,
+        "id": "ITEM_SAFARI_BALL",
+        "en": "SAFARI BALL",
+        "pt_br": "BOLA SAFÁRI"
+      },
+      {
+        "index": 6,
+        "id": "ITEM_NET_BALL",
+        "en": "NET BALL",
+        "pt_br": "BOLA REDE"
+      },
+      {
+        "index": 7,
+        "id": "ITEM_DIVE_BALL",
+        "en": "DIVE BALL",
+        "pt_br": "BOLA MERGULHO"
+      },
+      {
+        "index": 8,
+        "id": "ITEM_NEST_BALL",
+        "en": "NEST BALL",
+        "pt_br": "BOLA NINHO"
+      },
+      {
+        "index": 9,
+        "id": "ITEM_REPEAT_BALL",
+        "en": "REPEAT BALL",
+        "pt_br": "BOLA REPET."
+      },
+      {
+        "index": 10,
+        "id": "ITEM_TIMER_BALL",
+        "en": "TIMER BALL",
+        "pt_br": "BOLA TEMPO"
+      },
+      {
+        "index": 11,
+        "id": "ITEM_LUXURY_BALL",
+        "en": "LUXURY BALL",
+        "pt_br": "BOLA LUXO"
+      },
+      {
+        "index": 12,
+        "id": "ITEM_PREMIER_BALL",
+        "en": "PREMIER BALL",
+        "pt_br": "BOLA PREMIER"
+      },
+      {
+        "index": 13,
+        "id": "ITEM_POTION",
+        "en": "POTION",
+        "pt_br": "POÇÃO"
+      },
+      {
+        "index": 14,
+        "id": "ITEM_ANTIDOTE",
+        "en": "ANTIDOTE",
+        "pt_br": "ANTÍDOTO"
+      },
+      {
+        "index": 15,
+        "id": "ITEM_BURN_HEAL",
+        "en": "BURN HEAL",
+        "pt_br": "CURA QUEIM."
+      },
+      {
+        "index": 16,
+        "id": "ITEM_ICE_HEAL",
+        "en": "ICE HEAL",
+        "pt_br": "CURA GELO"
+      },
+      {
+        "index": 17,
+        "id": "ITEM_AWAKENING",
+        "en": "AWAKENING",
+        "pt_br": "DESPERTADOR"
+      },
+      {
+        "index": 18,
+        "id": "ITEM_PARALYZE_HEAL",
+        "en": "PARLYZ HEAL",
+        "pt_br": "CURA PARAL."
+      },
+      {
+        "index": 19,
+        "id": "ITEM_FULL_RESTORE",
+        "en": "FULL RESTORE",
+        "pt_br": "REST. TOTAL"
+      },
+      {
+        "index": 20,
+        "id": "ITEM_MAX_POTION",
+        "en": "MAX POTION",
+        "pt_br": "POÇÃO MÁX."
+      },
+      {
+        "index": 21,
+        "id": "ITEM_HYPER_POTION",
+        "en": "HYPER POTION",
+        "pt_br": "HIPER POÇÃO"
+      },
+      {
+        "index": 22,
+        "id": "ITEM_SUPER_POTION",
+        "en": "SUPER POTION",
+        "pt_br": "SUPER POÇÃO"
+      },
+      {
+        "index": 23,
+        "id": "ITEM_FULL_HEAL",
+        "en": "FULL HEAL",
+        "pt_br": "CURA TOTAL"
+      },
+      {
+        "index": 24,
+        "id": "ITEM_REVIVE",
+        "en": "REVIVE",
+        "pt_br": "REVIVER"
+      },
+      {
+        "index": 25,
+        "id": "ITEM_MAX_REVIVE",
+        "en": "MAX REVIVE",
+        "pt_br": "REVIVER MÁX."
+      },
+      {
+        "index": 26,
+        "id": "ITEM_FRESH_WATER",
+        "en": "FRESH WATER",
+        "pt_br": "ÁGUA FRESCA"
+      },
+      {
+        "index": 27,
+        "id": "ITEM_SODA_POP",
+        "en": "SODA POP",
+        "pt_br": "REFRIGERANTE"
+      },
+      {
+        "index": 28,
+        "id": "ITEM_LEMONADE",
+        "en": "LEMONADE",
+        "pt_br": "LIMONADA"
+      },
+      {
+        "index": 29,
+        "id": "ITEM_MOOMOO_MILK",
+        "en": "MOOMOO MILK",
+        "pt_br": "LEITE MOOMOO"
+      },
+      {
+        "index": 30,
+        "id": "ITEM_ENERGY_POWDER",
+        "en": "ENERGYPOWDER",
+        "pt_br": "PÓ ENERGIA"
+      },
+      {
+        "index": 31,
+        "id": "ITEM_ENERGY_ROOT",
+        "en": "ENERGY ROOT",
+        "pt_br": "RAIZ ENERGIA"
+      },
+      {
+        "index": 32,
+        "id": "ITEM_HEAL_POWDER",
+        "en": "HEAL POWDER",
+        "pt_br": "PÓ DE CURA"
+      },
+      {
+        "index": 33,
+        "id": "ITEM_REVIVAL_HERB",
+        "en": "REVIVAL HERB",
+        "pt_br": "ERVA REVIVER"
+      },
+      {
+        "index": 34,
+        "id": "ITEM_ETHER",
+        "en": "ETHER",
+        "pt_br": "ÉTER"
+      },
+      {
+        "index": 35,
+        "id": "ITEM_MAX_ETHER",
+        "en": "MAX ETHER",
+        "pt_br": "ÉTER MÁX."
+      },
+      {
+        "index": 36,
+        "id": "ITEM_ELIXIR",
+        "en": "ELIXIR",
+        "pt_br": "ELIXIR"
+      },
+      {
+        "index": 37,
+        "id": "ITEM_MAX_ELIXIR",
+        "en": "MAX ELIXIR",
+        "pt_br": "ELIXIR MÁX."
+      },
+      {
+        "index": 38,
+        "id": "ITEM_LAVA_COOKIE",
+        "en": "LAVA COOKIE",
+        "pt_br": "BISC. LAVA"
+      },
+      {
+        "index": 39,
+        "id": "ITEM_BLUE_FLUTE",
+        "en": "BLUE FLUTE",
+        "pt_br": "FLAUTA AZUL"
+      },
+      {
+        "index": 40,
+        "id": "ITEM_YELLOW_FLUTE",
+        "en": "YELLOW FLUTE",
+        "pt_br": "FLAUTA AMAR."
+      },
+      {
+        "index": 41,
+        "id": "ITEM_RED_FLUTE",
+        "en": "RED FLUTE",
+        "pt_br": "FLAUTA VERM."
+      },
+      {
+        "index": 42,
+        "id": "ITEM_BLACK_FLUTE",
+        "en": "BLACK FLUTE",
+        "pt_br": "FLAUTA PRETA"
+      },
+      {
+        "index": 43,
+        "id": "ITEM_WHITE_FLUTE",
+        "en": "WHITE FLUTE",
+        "pt_br": "FLAUTA BRAN."
+      },
+      {
+        "index": 44,
+        "id": "ITEM_BERRY_JUICE",
+        "en": "BERRY JUICE",
+        "pt_br": "SUCO FRUTA"
+      },
+      {
+        "index": 45,
+        "id": "ITEM_SACRED_ASH",
+        "en": "SACRED ASH",
+        "pt_br": "CINZA SAGR."
+      },
+      {
+        "index": 46,
+        "id": "ITEM_SHOAL_SALT",
+        "en": "SHOAL SALT",
+        "pt_br": "SAL MARINHO"
+      },
+      {
+        "index": 47,
+        "id": "ITEM_SHOAL_SHELL",
+        "en": "SHOAL SHELL",
+        "pt_br": "CONCHA MAR."
+      },
+      {
+        "index": 48,
+        "id": "ITEM_RED_SHARD",
+        "en": "RED SHARD",
+        "pt_br": "CACO VERM."
+      },
+      {
+        "index": 49,
+        "id": "ITEM_BLUE_SHARD",
+        "en": "BLUE SHARD",
+        "pt_br": "CACO AZUL"
+      },
+      {
+        "index": 50,
+        "id": "ITEM_YELLOW_SHARD",
+        "en": "YELLOW SHARD",
+        "pt_br": "CACO AMARELO"
+      },
+      {
+        "index": 51,
+        "id": "ITEM_GREEN_SHARD",
+        "en": "GREEN SHARD",
+        "pt_br": "CACO VERDE"
+      },
+      {
+        "index": 52,
+        "id": "ITEM_NONE",
+        "en": "????????",
+        "pt_br": "????????"
+      },
+      {
+        "index": 53,
+        "id": "ITEM_NONE",
+        "en": "????????",
+        "pt_br": "????????"
+      },
+      {
+        "index": 54,
+        "id": "ITEM_NONE",
+        "en": "????????",
+        "pt_br": "????????"
+      },
+      {
+        "index": 55,
+        "id": "ITEM_NONE",
+        "en": "????????",
+        "pt_br": "????????"
+      },
+      {
+        "index": 56,
+        "id": "ITEM_NONE",
+        "en": "????????",
+        "pt_br": "????????"
+      },
+      {
+        "index": 57,
+        "id": "ITEM_NONE",
+        "en": "????????",
+        "pt_br": "????????"
+      },
+      {
+        "index": 58,
+        "id": "ITEM_NONE",
+        "en": "????????",
+        "pt_br": "????????"
+      },
+      {
+        "index": 59,
+        "id": "ITEM_NONE",
+        "en": "????????",
+        "pt_br": "????????"
+      },
+      {
+        "index": 60,
+        "id": "ITEM_NONE",
+        "en": "????????",
+        "pt_br": "????????"
+      },
+      {
+        "index": 61,
+        "id": "ITEM_NONE",
+        "en": "????????",
+        "pt_br": "????????"
+      },
+      {
+        "index": 62,
+        "id": "ITEM_NONE",
+        "en": "????????",
+        "pt_br": "????????"
+      },
+      {
+        "index": 63,
+        "id": "ITEM_HP_UP",
+        "en": "HP UP",
+        "pt_br": "MAIS HP"
+      },
+      {
+        "index": 64,
+        "id": "ITEM_PROTEIN",
+        "en": "PROTEIN",
+        "pt_br": "PROTEÍNA"
+      },
+      {
+        "index": 65,
+        "id": "ITEM_IRON",
+        "en": "IRON",
+        "pt_br": "FERRO"
+      },
+      {
+        "index": 66,
+        "id": "ITEM_CARBOS",
+        "en": "CARBOS",
+        "pt_br": "CARBOS"
+      },
+      {
+        "index": 67,
+        "id": "ITEM_CALCIUM",
+        "en": "CALCIUM",
+        "pt_br": "CÁLCIO"
+      },
+      {
+        "index": 68,
+        "id": "ITEM_RARE_CANDY",
+        "en": "RARE CANDY",
+        "pt_br": "DOCE RARO"
+      },
+      {
+        "index": 69,
+        "id": "ITEM_PP_UP",
+        "en": "PP UP",
+        "pt_br": "MAIS PP"
+      },
+      {
+        "index": 70,
+        "id": "ITEM_ZINC",
+        "en": "ZINC",
+        "pt_br": "ZINCO"
+      },
+      {
+        "index": 71,
+        "id": "ITEM_PP_MAX",
+        "en": "PP MAX",
+        "pt_br": "PP MÁXIMO"
+      },
+      {
+        "index": 72,
+        "id": "ITEM_NONE",
+        "en": "????????",
+        "pt_br": "????????"
+      },
+      {
+        "index": 73,
+        "id": "ITEM_GUARD_SPEC",
+        "en": "GUARD SPEC.",
+        "pt_br": "PROTEÇÃO ESP"
+      },
+      {
+        "index": 74,
+        "id": "ITEM_DIRE_HIT",
+        "en": "DIRE HIT",
+        "pt_br": "GOLPE CRÍT."
+      },
+      {
+        "index": 75,
+        "id": "ITEM_X_ATTACK",
+        "en": "X ATTACK",
+        "pt_br": "ATAQUE X"
+      },
+      {
+        "index": 76,
+        "id": "ITEM_X_DEFEND",
+        "en": "X DEFEND",
+        "pt_br": "DEFESA X"
+      },
+      {
+        "index": 77,
+        "id": "ITEM_X_SPEED",
+        "en": "X SPEED",
+        "pt_br": "VELOCID. X"
+      },
+      {
+        "index": 78,
+        "id": "ITEM_X_ACCURACY",
+        "en": "X ACCURACY",
+        "pt_br": "PRECISÃO X"
+      },
+      {
+        "index": 79,
+        "id": "ITEM_X_SPECIAL",
+        "en": "X SPECIAL",
+        "pt_br": "ESPECIAL X"
+      },
+      {
+        "index": 80,
+        "id": "ITEM_POKE_DOLL",
+        "en": "POKé DOLL",
+        "pt_br": "BONECO POKÉ"
+      },
+      {
+        "index": 81,
+        "id": "ITEM_FLUFFY_TAIL",
+        "en": "FLUFFY TAIL",
+        "pt_br": "CAUDA FOFA"
+      },
+      {
+        "index": 82,
+        "id": "ITEM_NONE",
+        "en": "????????",
+        "pt_br": "????????"
+      },
+      {
+        "index": 83,
+        "id": "ITEM_SUPER_REPEL",
+        "en": "SUPER REPEL",
+        "pt_br": "SUPER REPEL."
+      },
+      {
+        "index": 84,
+        "id": "ITEM_MAX_REPEL",
+        "en": "MAX REPEL",
+        "pt_br": "REPEL. MÁX."
+      },
+      {
+        "index": 85,
+        "id": "ITEM_ESCAPE_ROPE",
+        "en": "ESCAPE ROPE",
+        "pt_br": "CORDA FUGA"
+      },
+      {
+        "index": 86,
+        "id": "ITEM_REPEL",
+        "en": "REPEL",
+        "pt_br": "REPELENTE"
+      },
+      {
+        "index": 87,
+        "id": "ITEM_NONE",
+        "en": "????????",
+        "pt_br": "????????"
+      },
+      {
+        "index": 88,
+        "id": "ITEM_NONE",
+        "en": "????????",
+        "pt_br": "????????"
+      },
+      {
+        "index": 89,
+        "id": "ITEM_NONE",
+        "en": "????????",
+        "pt_br": "????????"
+      },
+      {
+        "index": 90,
+        "id": "ITEM_NONE",
+        "en": "????????",
+        "pt_br": "????????"
+      },
+      {
+        "index": 91,
+        "id": "ITEM_NONE",
+        "en": "????????",
+        "pt_br": "????????"
+      },
+      {
+        "index": 92,
+        "id": "ITEM_NONE",
+        "en": "????????",
+        "pt_br": "????????"
+      },
+      {
+        "index": 93,
+        "id": "ITEM_SUN_STONE",
+        "en": "SUN STONE",
+        "pt_br": "PEDRA DO SOL"
+      },
+      {
+        "index": 94,
+        "id": "ITEM_MOON_STONE",
+        "en": "MOON STONE",
+        "pt_br": "PEDRA DA LUA"
+      },
+      {
+        "index": 95,
+        "id": "ITEM_FIRE_STONE",
+        "en": "FIRE STONE",
+        "pt_br": "PEDRA FOGO"
+      },
+      {
+        "index": 96,
+        "id": "ITEM_THUNDER_STONE",
+        "en": "THUNDERSTONE",
+        "pt_br": "PEDRA TROVÃO"
+      },
+      {
+        "index": 97,
+        "id": "ITEM_WATER_STONE",
+        "en": "WATER STONE",
+        "pt_br": "PEDRA ÁGUA"
+      },
+      {
+        "index": 98,
+        "id": "ITEM_LEAF_STONE",
+        "en": "LEAF STONE",
+        "pt_br": "PEDRA FOLHA"
+      },
+      {
+        "index": 99,
+        "id": "ITEM_NONE",
+        "en": "????????",
+        "pt_br": "????????"
+      },
+      {
+        "index": 100,
+        "id": "ITEM_NONE",
+        "en": "????????",
+        "pt_br": "????????"
+      },
+      {
+        "index": 101,
+        "id": "ITEM_NONE",
+        "en": "????????",
+        "pt_br": "????????"
+      },
+      {
+        "index": 102,
+        "id": "ITEM_NONE",
+        "en": "????????",
+        "pt_br": "????????"
+      },
+      {
+        "index": 103,
+        "id": "ITEM_TINY_MUSHROOM",
+        "en": "TINYMUSHROOM",
+        "pt_br": "COGUM. PEQ."
+      },
+      {
+        "index": 104,
+        "id": "ITEM_BIG_MUSHROOM",
+        "en": "BIG MUSHROOM",
+        "pt_br": "COGUM. GRD."
+      },
+      {
+        "index": 105,
+        "id": "ITEM_NONE",
+        "en": "????????",
+        "pt_br": "????????"
+      },
+      {
+        "index": 106,
+        "id": "ITEM_PEARL",
+        "en": "PEARL",
+        "pt_br": "PÉROLA"
+      },
+      {
+        "index": 107,
+        "id": "ITEM_BIG_PEARL",
+        "en": "BIG PEARL",
+        "pt_br": "GRANDE PÉR."
+      },
+      {
+        "index": 108,
+        "id": "ITEM_STARDUST",
+        "en": "STARDUST",
+        "pt_br": "PÓ ESTELAR"
+      },
+      {
+        "index": 109,
+        "id": "ITEM_STAR_PIECE",
+        "en": "STAR PIECE",
+        "pt_br": "PEDAÇO ESTR."
+      },
+      {
+        "index": 110,
+        "id": "ITEM_NUGGET",
+        "en": "NUGGET",
+        "pt_br": "PEPITA OURO"
+      },
+      {
+        "index": 111,
+        "id": "ITEM_HEART_SCALE",
+        "en": "HEART SCALE",
+        "pt_br": "ESC. CORAÇÃO"
+      },
+      {
+        "index": 112,
+        "id": "ITEM_NONE",
+        "en": "????????",
+        "pt_br": "????????"
+      },
+      {
+        "index": 113,
+        "id": "ITEM_NONE",
+        "en": "????????",
+        "pt_br": "????????"
+      },
+      {
+        "index": 114,
+        "id": "ITEM_NONE",
+        "en": "????????",
+        "pt_br": "????????"
+      },
+      {
+        "index": 115,
+        "id": "ITEM_NONE",
+        "en": "????????",
+        "pt_br": "????????"
+      },
+      {
+        "index": 116,
+        "id": "ITEM_NONE",
+        "en": "????????",
+        "pt_br": "????????"
+      },
+      {
+        "index": 117,
+        "id": "ITEM_NONE",
+        "en": "????????",
+        "pt_br": "????????"
+      },
+      {
+        "index": 118,
+        "id": "ITEM_NONE",
+        "en": "????????",
+        "pt_br": "????????"
+      },
+      {
+        "index": 119,
+        "id": "ITEM_NONE",
+        "en": "????????",
+        "pt_br": "????????"
+      },
+      {
+        "index": 120,
+        "id": "ITEM_NONE",
+        "en": "????????",
+        "pt_br": "????????"
+      },
+      {
+        "index": 121,
+        "id": "ITEM_ORANGE_MAIL",
+        "en": "ORANGE MAIL",
+        "pt_br": "CARTA LARAN."
+      },
+      {
+        "index": 122,
+        "id": "ITEM_HARBOR_MAIL",
+        "en": "HARBOR MAIL",
+        "pt_br": "CARTA PORTO"
+      },
+      {
+        "index": 123,
+        "id": "ITEM_GLITTER_MAIL",
+        "en": "GLITTER MAIL",
+        "pt_br": "CARTA BRILHO"
+      },
+      {
+        "index": 124,
+        "id": "ITEM_MECH_MAIL",
+        "en": "MECH MAIL",
+        "pt_br": "CARTA MECÂN."
+      },
+      {
+        "index": 125,
+        "id": "ITEM_WOOD_MAIL",
+        "en": "WOOD MAIL",
+        "pt_br": "CARTA MADEIR"
+      },
+      {
+        "index": 126,
+        "id": "ITEM_WAVE_MAIL",
+        "en": "WAVE MAIL",
+        "pt_br": "CARTA ONDA"
+      },
+      {
+        "index": 127,
+        "id": "ITEM_BEAD_MAIL",
+        "en": "BEAD MAIL",
+        "pt_br": "CARTA CONTAS"
+      },
+      {
+        "index": 128,
+        "id": "ITEM_SHADOW_MAIL",
+        "en": "SHADOW MAIL",
+        "pt_br": "CARTA SOMBRA"
+      },
+      {
+        "index": 129,
+        "id": "ITEM_TROPIC_MAIL",
+        "en": "TROPIC MAIL",
+        "pt_br": "CARTA TRÓPIC"
+      },
+      {
+        "index": 130,
+        "id": "ITEM_DREAM_MAIL",
+        "en": "DREAM MAIL",
+        "pt_br": "CARTA SONHO"
+      },
+      {
+        "index": 131,
+        "id": "ITEM_FAB_MAIL",
+        "en": "FAB MAIL",
+        "pt_br": "CARTA LUXO"
+      },
+      {
+        "index": 132,
+        "id": "ITEM_RETRO_MAIL",
+        "en": "RETRO MAIL",
+        "pt_br": "CARTA RETRÔ"
+      },
+      {
+        "index": 133,
+        "id": "ITEM_CHERI_BERRY",
+        "en": "CHERI BERRY",
+        "pt_br": "FRUTA CHERI"
+      },
+      {
+        "index": 134,
+        "id": "ITEM_CHESTO_BERRY",
+        "en": "CHESTO BERRY",
+        "pt_br": "FRUTA CHESTO"
+      },
+      {
+        "index": 135,
+        "id": "ITEM_PECHA_BERRY",
+        "en": "PECHA BERRY",
+        "pt_br": "FRUTA PECHA"
+      },
+      {
+        "index": 136,
+        "id": "ITEM_RAWST_BERRY",
+        "en": "RAWST BERRY",
+        "pt_br": "FRUTA RAWST"
+      },
+      {
+        "index": 137,
+        "id": "ITEM_ASPEAR_BERRY",
+        "en": "ASPEAR BERRY",
+        "pt_br": "FRUTA ASPEAR"
+      },
+      {
+        "index": 138,
+        "id": "ITEM_LEPPA_BERRY",
+        "en": "LEPPA BERRY",
+        "pt_br": "FRUTA LEPPA"
+      },
+      {
+        "index": 139,
+        "id": "ITEM_ORAN_BERRY",
+        "en": "ORAN BERRY",
+        "pt_br": "FRUTA ORAN"
+      },
+      {
+        "index": 140,
+        "id": "ITEM_PERSIM_BERRY",
+        "en": "PERSIM BERRY",
+        "pt_br": "FRUTA PERSIM"
+      },
+      {
+        "index": 141,
+        "id": "ITEM_LUM_BERRY",
+        "en": "LUM BERRY",
+        "pt_br": "FRUTA LUM"
+      },
+      {
+        "index": 142,
+        "id": "ITEM_SITRUS_BERRY",
+        "en": "SITRUS BERRY",
+        "pt_br": "FRUTA SITRUS"
+      },
+      {
+        "index": 143,
+        "id": "ITEM_FIGY_BERRY",
+        "en": "FIGY BERRY",
+        "pt_br": "FRUTA FIGY"
+      },
+      {
+        "index": 144,
+        "id": "ITEM_WIKI_BERRY",
+        "en": "WIKI BERRY",
+        "pt_br": "FRUTA WIKI"
+      },
+      {
+        "index": 145,
+        "id": "ITEM_MAGO_BERRY",
+        "en": "MAGO BERRY",
+        "pt_br": "FRUTA MAGO"
+      },
+      {
+        "index": 146,
+        "id": "ITEM_AGUAV_BERRY",
+        "en": "AGUAV BERRY",
+        "pt_br": "FRUTA AGUAV"
+      },
+      {
+        "index": 147,
+        "id": "ITEM_IAPAPA_BERRY",
+        "en": "IAPAPA BERRY",
+        "pt_br": "FRUTA IAPAPA"
+      },
+      {
+        "index": 148,
+        "id": "ITEM_RAZZ_BERRY",
+        "en": "RAZZ BERRY",
+        "pt_br": "FRUTA RAZZ"
+      },
+      {
+        "index": 149,
+        "id": "ITEM_BLUK_BERRY",
+        "en": "BLUK BERRY",
+        "pt_br": "FRUTA BLUK"
+      },
+      {
+        "index": 150,
+        "id": "ITEM_NANAB_BERRY",
+        "en": "NANAB BERRY",
+        "pt_br": "FRUTA NANAB"
+      },
+      {
+        "index": 151,
+        "id": "ITEM_WEPEAR_BERRY",
+        "en": "WEPEAR BERRY",
+        "pt_br": "FRUTA WEPEAR"
+      },
+      {
+        "index": 152,
+        "id": "ITEM_PINAP_BERRY",
+        "en": "PINAP BERRY",
+        "pt_br": "FRUTA PINAP"
+      },
+      {
+        "index": 153,
+        "id": "ITEM_POMEG_BERRY",
+        "en": "POMEG BERRY",
+        "pt_br": "FRUTA POMEG"
+      },
+      {
+        "index": 154,
+        "id": "ITEM_KELPSY_BERRY",
+        "en": "KELPSY BERRY",
+        "pt_br": "FRUTA KELPSY"
+      },
+      {
+        "index": 155,
+        "id": "ITEM_QUALOT_BERRY",
+        "en": "QUALOT BERRY",
+        "pt_br": "FRUTA QUALOT"
+      },
+      {
+        "index": 156,
+        "id": "ITEM_HONDEW_BERRY",
+        "en": "HONDEW BERRY",
+        "pt_br": "FRUTA HONDEW"
+      },
+      {
+        "index": 157,
+        "id": "ITEM_GREPA_BERRY",
+        "en": "GREPA BERRY",
+        "pt_br": "FRUTA GREPA"
+      },
+      {
+        "index": 158,
+        "id": "ITEM_TAMATO_BERRY",
+        "en": "TAMATO BERRY",
+        "pt_br": "FRUTA TAMATO"
+      },
+      {
+        "index": 159,
+        "id": "ITEM_CORNN_BERRY",
+        "en": "CORNN BERRY",
+        "pt_br": "FRUTA CORNN"
+      },
+      {
+        "index": 160,
+        "id": "ITEM_MAGOST_BERRY",
+        "en": "MAGOST BERRY",
+        "pt_br": "FRUTA MAGOST"
+      },
+      {
+        "index": 161,
+        "id": "ITEM_RABUTA_BERRY",
+        "en": "RABUTA BERRY",
+        "pt_br": "FRUTA RABUTA"
+      },
+      {
+        "index": 162,
+        "id": "ITEM_NOMEL_BERRY",
+        "en": "NOMEL BERRY",
+        "pt_br": "FRUTA NOMEL"
+      },
+      {
+        "index": 163,
+        "id": "ITEM_SPELON_BERRY",
+        "en": "SPELON BERRY",
+        "pt_br": "FRUTA SPELON"
+      },
+      {
+        "index": 164,
+        "id": "ITEM_PAMTRE_BERRY",
+        "en": "PAMTRE BERRY",
+        "pt_br": "FRUTA PAMTRE"
+      },
+      {
+        "index": 165,
+        "id": "ITEM_WATMEL_BERRY",
+        "en": "WATMEL BERRY",
+        "pt_br": "FRUTA WATMEL"
+      },
+      {
+        "index": 166,
+        "id": "ITEM_DURIN_BERRY",
+        "en": "DURIN BERRY",
+        "pt_br": "FRUTA DURIN"
+      },
+      {
+        "index": 167,
+        "id": "ITEM_BELUE_BERRY",
+        "en": "BELUE BERRY",
+        "pt_br": "FRUTA BELUE"
+      },
+      {
+        "index": 168,
+        "id": "ITEM_LIECHI_BERRY",
+        "en": "LIECHI BERRY",
+        "pt_br": "FRUTA LIECHI"
+      },
+      {
+        "index": 169,
+        "id": "ITEM_GANLON_BERRY",
+        "en": "GANLON BERRY",
+        "pt_br": "FRUTA GANLON"
+      },
+      {
+        "index": 170,
+        "id": "ITEM_SALAC_BERRY",
+        "en": "SALAC BERRY",
+        "pt_br": "FRUTA SALAC"
+      },
+      {
+        "index": 171,
+        "id": "ITEM_PETAYA_BERRY",
+        "en": "PETAYA BERRY",
+        "pt_br": "FRUTA PETAYA"
+      },
+      {
+        "index": 172,
+        "id": "ITEM_APICOT_BERRY",
+        "en": "APICOT BERRY",
+        "pt_br": "FRUTA APICOT"
+      },
+      {
+        "index": 173,
+        "id": "ITEM_LANSAT_BERRY",
+        "en": "LANSAT BERRY",
+        "pt_br": "FRUTA LANSAT"
+      },
+      {
+        "index": 174,
+        "id": "ITEM_STARF_BERRY",
+        "en": "STARF BERRY",
+        "pt_br": "FRUTA STARF"
+      },
+      {
+        "index": 175,
+        "id": "ITEM_ENIGMA_BERRY",
+        "en": "ENIGMA BERRY",
+        "pt_br": "FRUTA ENIGMA"
+      },
+      {
+        "index": 176,
+        "id": "ITEM_NONE",
+        "en": "????????",
+        "pt_br": "????????"
+      },
+      {
+        "index": 177,
+        "id": "ITEM_NONE",
+        "en": "????????",
+        "pt_br": "????????"
+      },
+      {
+        "index": 178,
+        "id": "ITEM_NONE",
+        "en": "????????",
+        "pt_br": "????????"
+      },
+      {
+        "index": 179,
+        "id": "ITEM_BRIGHT_POWDER",
+        "en": "BRIGHTPOWDER",
+        "pt_br": "PÓ BRILHANTE"
+      },
+      {
+        "index": 180,
+        "id": "ITEM_WHITE_HERB",
+        "en": "WHITE HERB",
+        "pt_br": "ERVA BRANCA"
+      },
+      {
+        "index": 181,
+        "id": "ITEM_MACHO_BRACE",
+        "en": "MACHO BRACE",
+        "pt_br": "BRAÇAD. PESO"
+      },
+      {
+        "index": 182,
+        "id": "ITEM_EXP_SHARE",
+        "en": "EXP. SHARE",
+        "pt_br": "PART. EXP."
+      },
+      {
+        "index": 183,
+        "id": "ITEM_QUICK_CLAW",
+        "en": "QUICK CLAW",
+        "pt_br": "GARRA RÁPIDA"
+      },
+      {
+        "index": 184,
+        "id": "ITEM_SOOTHE_BELL",
+        "en": "SOOTHE BELL",
+        "pt_br": "SINO CALMAN."
+      },
+      {
+        "index": 185,
+        "id": "ITEM_MENTAL_HERB",
+        "en": "MENTAL HERB",
+        "pt_br": "ERVA MENTAL"
+      },
+      {
+        "index": 186,
+        "id": "ITEM_CHOICE_BAND",
+        "en": "CHOICE BAND",
+        "pt_br": "FAIXA ESCOL."
+      },
+      {
+        "index": 187,
+        "id": "ITEM_KINGS_ROCK",
+        "en": "KING'S ROCK",
+        "pt_br": "PEDRA DO REI"
+      },
+      {
+        "index": 188,
+        "id": "ITEM_SILVER_POWDER",
+        "en": "SILVERPOWDER",
+        "pt_br": "PÓ PRATEADO"
+      },
+      {
+        "index": 189,
+        "id": "ITEM_AMULET_COIN",
+        "en": "AMULET COIN",
+        "pt_br": "MOEDA AMUL."
+      },
+      {
+        "index": 190,
+        "id": "ITEM_CLEANSE_TAG",
+        "en": "CLEANSE TAG",
+        "pt_br": "TALISMÃ PURO"
+      },
+      {
+        "index": 191,
+        "id": "ITEM_SOUL_DEW",
+        "en": "SOUL DEW",
+        "pt_br": "ORVALHO ALMA"
+      },
+      {
+        "index": 192,
+        "id": "ITEM_DEEP_SEA_TOOTH",
+        "en": "DEEPSEATOOTH",
+        "pt_br": "DENTE ABISM."
+      },
+      {
+        "index": 193,
+        "id": "ITEM_DEEP_SEA_SCALE",
+        "en": "DEEPSEASCALE",
+        "pt_br": "ESC. ABISMAL"
+      },
+      {
+        "index": 194,
+        "id": "ITEM_SMOKE_BALL",
+        "en": "SMOKE BALL",
+        "pt_br": "BOLA FUMAÇA"
+      },
+      {
+        "index": 195,
+        "id": "ITEM_EVERSTONE",
+        "en": "EVERSTONE",
+        "pt_br": "PEDRA ETERNA"
+      },
+      {
+        "index": 196,
+        "id": "ITEM_FOCUS_BAND",
+        "en": "FOCUS BAND",
+        "pt_br": "FAIXA FOCO"
+      },
+      {
+        "index": 197,
+        "id": "ITEM_LUCKY_EGG",
+        "en": "LUCKY EGG",
+        "pt_br": "OVO DA SORTE"
+      },
+      {
+        "index": 198,
+        "id": "ITEM_SCOPE_LENS",
+        "en": "SCOPE LENS",
+        "pt_br": "LENTE MIRA"
+      },
+      {
+        "index": 199,
+        "id": "ITEM_METAL_COAT",
+        "en": "METAL COAT",
+        "pt_br": "REVEST. MET."
+      },
+      {
+        "index": 200,
+        "id": "ITEM_LEFTOVERS",
+        "en": "LEFTOVERS",
+        "pt_br": "SOBRAS"
+      },
+      {
+        "index": 201,
+        "id": "ITEM_DRAGON_SCALE",
+        "en": "DRAGON SCALE",
+        "pt_br": "ESC. DRAGÃO"
+      },
+      {
+        "index": 202,
+        "id": "ITEM_LIGHT_BALL",
+        "en": "LIGHT BALL",
+        "pt_br": "BOLA DE LUZ"
+      },
+      {
+        "index": 203,
+        "id": "ITEM_SOFT_SAND",
+        "en": "SOFT SAND",
+        "pt_br": "AREIA FINA"
+      },
+      {
+        "index": 204,
+        "id": "ITEM_HARD_STONE",
+        "en": "HARD STONE",
+        "pt_br": "PEDRA DURA"
+      },
+      {
+        "index": 205,
+        "id": "ITEM_MIRACLE_SEED",
+        "en": "MIRACLE SEED",
+        "pt_br": "SEM. MILAGR."
+      },
+      {
+        "index": 206,
+        "id": "ITEM_BLACK_GLASSES",
+        "en": "BLACKGLASSES",
+        "pt_br": "ÓCULOS ESC."
+      },
+      {
+        "index": 207,
+        "id": "ITEM_BLACK_BELT",
+        "en": "BLACK BELT",
+        "pt_br": "FAIXA PRETA"
+      },
+      {
+        "index": 208,
+        "id": "ITEM_MAGNET",
+        "en": "MAGNET",
+        "pt_br": "ÍMÃ"
+      },
+      {
+        "index": 209,
+        "id": "ITEM_MYSTIC_WATER",
+        "en": "MYSTIC WATER",
+        "pt_br": "ÁGUA MÍSTICA"
+      },
+      {
+        "index": 210,
+        "id": "ITEM_SHARP_BEAK",
+        "en": "SHARP BEAK",
+        "pt_br": "BICO AFIADO"
+      },
+      {
+        "index": 211,
+        "id": "ITEM_POISON_BARB",
+        "en": "POISON BARB",
+        "pt_br": "FARP. VENEN."
+      },
+      {
+        "index": 212,
+        "id": "ITEM_NEVER_MELT_ICE",
+        "en": "NEVERMELTICE",
+        "pt_br": "GELO ETERNO"
+      },
+      {
+        "index": 213,
+        "id": "ITEM_SPELL_TAG",
+        "en": "SPELL TAG",
+        "pt_br": "TAG FEITIÇO"
+      },
+      {
+        "index": 214,
+        "id": "ITEM_TWISTED_SPOON",
+        "en": "TWISTEDSPOON",
+        "pt_br": "COLHER TORTA"
+      },
+      {
+        "index": 215,
+        "id": "ITEM_CHARCOAL",
+        "en": "CHARCOAL",
+        "pt_br": "CARVÃO"
+      },
+      {
+        "index": 216,
+        "id": "ITEM_DRAGON_FANG",
+        "en": "DRAGON FANG",
+        "pt_br": "PRESA DRAGÃO"
+      },
+      {
+        "index": 217,
+        "id": "ITEM_SILK_SCARF",
+        "en": "SILK SCARF",
+        "pt_br": "LENÇO SEDA"
+      },
+      {
+        "index": 218,
+        "id": "ITEM_UP_GRADE",
+        "en": "UP-GRADE",
+        "pt_br": "UP-GRADE"
+      },
+      {
+        "index": 219,
+        "id": "ITEM_SHELL_BELL",
+        "en": "SHELL BELL",
+        "pt_br": "SINO CONCHA"
+      },
+      {
+        "index": 220,
+        "id": "ITEM_SEA_INCENSE",
+        "en": "SEA INCENSE",
+        "pt_br": "INCENSO MAR"
+      },
+      {
+        "index": 221,
+        "id": "ITEM_LAX_INCENSE",
+        "en": "LAX INCENSE",
+        "pt_br": "INCENSO SUAV"
+      },
+      {
+        "index": 222,
+        "id": "ITEM_LUCKY_PUNCH",
+        "en": "LUCKY PUNCH",
+        "pt_br": "LUVA SORTE"
+      },
+      {
+        "index": 223,
+        "id": "ITEM_METAL_POWDER",
+        "en": "METAL POWDER",
+        "pt_br": "PÓ METÁLICO"
+      },
+      {
+        "index": 224,
+        "id": "ITEM_THICK_CLUB",
+        "en": "THICK CLUB",
+        "pt_br": "OSSO GROSSO"
+      },
+      {
+        "index": 225,
+        "id": "ITEM_STICK",
+        "en": "STICK",
+        "pt_br": "ALHO-PORÓ"
+      },
+      {
+        "index": 226,
+        "id": "ITEM_NONE",
+        "en": "????????",
+        "pt_br": "????????"
+      },
+      {
+        "index": 227,
+        "id": "ITEM_NONE",
+        "en": "????????",
+        "pt_br": "????????"
+      },
+      {
+        "index": 228,
+        "id": "ITEM_NONE",
+        "en": "????????",
+        "pt_br": "????????"
+      },
+      {
+        "index": 229,
+        "id": "ITEM_NONE",
+        "en": "????????",
+        "pt_br": "????????"
+      },
+      {
+        "index": 230,
+        "id": "ITEM_NONE",
+        "en": "????????",
+        "pt_br": "????????"
+      },
+      {
+        "index": 231,
+        "id": "ITEM_NONE",
+        "en": "????????",
+        "pt_br": "????????"
+      },
+      {
+        "index": 232,
+        "id": "ITEM_NONE",
+        "en": "????????",
+        "pt_br": "????????"
+      },
+      {
+        "index": 233,
+        "id": "ITEM_NONE",
+        "en": "????????",
+        "pt_br": "????????"
+      },
+      {
+        "index": 234,
+        "id": "ITEM_NONE",
+        "en": "????????",
+        "pt_br": "????????"
+      },
+      {
+        "index": 235,
+        "id": "ITEM_NONE",
+        "en": "????????",
+        "pt_br": "????????"
+      },
+      {
+        "index": 236,
+        "id": "ITEM_NONE",
+        "en": "????????",
+        "pt_br": "????????"
+      },
+      {
+        "index": 237,
+        "id": "ITEM_NONE",
+        "en": "????????",
+        "pt_br": "????????"
+      },
+      {
+        "index": 238,
+        "id": "ITEM_NONE",
+        "en": "????????",
+        "pt_br": "????????"
+      },
+      {
+        "index": 239,
+        "id": "ITEM_NONE",
+        "en": "????????",
+        "pt_br": "????????"
+      },
+      {
+        "index": 240,
+        "id": "ITEM_NONE",
+        "en": "????????",
+        "pt_br": "????????"
+      },
+      {
+        "index": 241,
+        "id": "ITEM_NONE",
+        "en": "????????",
+        "pt_br": "????????"
+      },
+      {
+        "index": 242,
+        "id": "ITEM_NONE",
+        "en": "????????",
+        "pt_br": "????????"
+      },
+      {
+        "index": 243,
+        "id": "ITEM_NONE",
+        "en": "????????",
+        "pt_br": "????????"
+      },
+      {
+        "index": 244,
+        "id": "ITEM_NONE",
+        "en": "????????",
+        "pt_br": "????????"
+      },
+      {
+        "index": 245,
+        "id": "ITEM_NONE",
+        "en": "????????",
+        "pt_br": "????????"
+      },
+      {
+        "index": 246,
+        "id": "ITEM_NONE",
+        "en": "????????",
+        "pt_br": "????????"
+      },
+      {
+        "index": 247,
+        "id": "ITEM_NONE",
+        "en": "????????",
+        "pt_br": "????????"
+      },
+      {
+        "index": 248,
+        "id": "ITEM_NONE",
+        "en": "????????",
+        "pt_br": "????????"
+      },
+      {
+        "index": 249,
+        "id": "ITEM_NONE",
+        "en": "????????",
+        "pt_br": "????????"
+      },
+      {
+        "index": 250,
+        "id": "ITEM_NONE",
+        "en": "????????",
+        "pt_br": "????????"
+      },
+      {
+        "index": 251,
+        "id": "ITEM_NONE",
+        "en": "????????",
+        "pt_br": "????????"
+      },
+      {
+        "index": 252,
+        "id": "ITEM_NONE",
+        "en": "????????",
+        "pt_br": "????????"
+      },
+      {
+        "index": 253,
+        "id": "ITEM_NONE",
+        "en": "????????",
+        "pt_br": "????????"
+      },
+      {
+        "index": 254,
+        "id": "ITEM_RED_SCARF",
+        "en": "RED SCARF",
+        "pt_br": "LENÇO VERM."
+      },
+      {
+        "index": 255,
+        "id": "ITEM_BLUE_SCARF",
+        "en": "BLUE SCARF",
+        "pt_br": "LENÇO AZUL"
+      },
+      {
+        "index": 256,
+        "id": "ITEM_PINK_SCARF",
+        "en": "PINK SCARF",
+        "pt_br": "LENÇO ROSA"
+      },
+      {
+        "index": 257,
+        "id": "ITEM_GREEN_SCARF",
+        "en": "GREEN SCARF",
+        "pt_br": "LENÇO VERDE"
+      },
+      {
+        "index": 258,
+        "id": "ITEM_YELLOW_SCARF",
+        "en": "YELLOW SCARF",
+        "pt_br": "LENÇO AMAR."
+      },
+      {
+        "index": 259,
+        "id": "ITEM_MACH_BIKE",
+        "en": "MACH BIKE",
+        "pt_br": "BICI VELOZ"
+      },
+      {
+        "index": 260,
+        "id": "ITEM_COIN_CASE",
+        "en": "COIN CASE",
+        "pt_br": "PORTA-FICHAS"
+      },
+      {
+        "index": 261,
+        "id": "ITEM_ITEMFINDER",
+        "en": "ITEMFINDER",
+        "pt_br": "BUSCA-ITENS"
+      },
+      {
+        "index": 262,
+        "id": "ITEM_OLD_ROD",
+        "en": "OLD ROD",
+        "pt_br": "VARA VELHA"
+      },
+      {
+        "index": 263,
+        "id": "ITEM_GOOD_ROD",
+        "en": "GOOD ROD",
+        "pt_br": "VARA BOA"
+      },
+      {
+        "index": 264,
+        "id": "ITEM_SUPER_ROD",
+        "en": "SUPER ROD",
+        "pt_br": "SUPER VARA"
+      },
+      {
+        "index": 265,
+        "id": "ITEM_SS_TICKET",
+        "en": "S.S. TICKET",
+        "pt_br": "BILHETE S.S."
+      },
+      {
+        "index": 266,
+        "id": "ITEM_CONTEST_PASS",
+        "en": "CONTEST PASS",
+        "pt_br": "PASSE CONC."
+      },
+      {
+        "index": 267,
+        "id": "ITEM_NONE",
+        "en": "????????",
+        "pt_br": "????????"
+      },
+      {
+        "index": 268,
+        "id": "ITEM_WAILMER_PAIL",
+        "en": "WAILMER PAIL",
+        "pt_br": "REG. WAILMER"
+      },
+      {
+        "index": 269,
+        "id": "ITEM_DEVON_GOODS",
+        "en": "DEVON GOODS",
+        "pt_br": "ENCOM. DEVON"
+      },
+      {
+        "index": 270,
+        "id": "ITEM_SOOT_SACK",
+        "en": "SOOT SACK",
+        "pt_br": "SACO CINZAS"
+      },
+      {
+        "index": 271,
+        "id": "ITEM_BASEMENT_KEY",
+        "en": "BASEMENT KEY",
+        "pt_br": "CHAVE PORÃO"
+      },
+      {
+        "index": 272,
+        "id": "ITEM_ACRO_BIKE",
+        "en": "ACRO BIKE",
+        "pt_br": "BICI ACROB."
+      },
+      {
+        "index": 273,
+        "id": "ITEM_POKEBLOCK_CASE",
+        "en": "{POKEBLOCK} CASE",
+        "pt_br": "ESTOJO BLOCO"
+      },
+      {
+        "index": 274,
+        "id": "ITEM_LETTER",
+        "en": "LETTER",
+        "pt_br": "CARTA"
+      },
+      {
+        "index": 275,
+        "id": "ITEM_EON_TICKET",
+        "en": "EON TICKET",
+        "pt_br": "BILHETE EON"
+      },
+      {
+        "index": 276,
+        "id": "ITEM_RED_ORB",
+        "en": "RED ORB",
+        "pt_br": "ORBE VERM."
+      },
+      {
+        "index": 277,
+        "id": "ITEM_BLUE_ORB",
+        "en": "BLUE ORB",
+        "pt_br": "ORBE AZUL"
+      },
+      {
+        "index": 278,
+        "id": "ITEM_SCANNER",
+        "en": "SCANNER",
+        "pt_br": "SCANNER"
+      },
+      {
+        "index": 279,
+        "id": "ITEM_GO_GOGGLES",
+        "en": "GO-GOGGLES",
+        "pt_br": "ÓCULOS AREIA"
+      },
+      {
+        "index": 280,
+        "id": "ITEM_METEORITE",
+        "en": "METEORITE",
+        "pt_br": "METEORITO"
+      },
+      {
+        "index": 281,
+        "id": "ITEM_ROOM_1_KEY",
+        "en": "RM. 1 KEY",
+        "pt_br": "CHAVE SALA 1"
+      },
+      {
+        "index": 282,
+        "id": "ITEM_ROOM_2_KEY",
+        "en": "RM. 2 KEY",
+        "pt_br": "CHAVE SALA 2"
+      },
+      {
+        "index": 283,
+        "id": "ITEM_ROOM_4_KEY",
+        "en": "RM. 4 KEY",
+        "pt_br": "CHAVE SALA 4"
+      },
+      {
+        "index": 284,
+        "id": "ITEM_ROOM_6_KEY",
+        "en": "RM. 6 KEY",
+        "pt_br": "CHAVE SALA 6"
+      },
+      {
+        "index": 285,
+        "id": "ITEM_STORAGE_KEY",
+        "en": "STORAGE KEY",
+        "pt_br": "CHAVE DEPÓS."
+      },
+      {
+        "index": 286,
+        "id": "ITEM_ROOT_FOSSIL",
+        "en": "ROOT FOSSIL",
+        "pt_br": "FÓSSIL RAIZ"
+      },
+      {
+        "index": 287,
+        "id": "ITEM_CLAW_FOSSIL",
+        "en": "CLAW FOSSIL",
+        "pt_br": "FÓSSIL GARRA"
+      },
+      {
+        "index": 288,
+        "id": "ITEM_DEVON_SCOPE",
+        "en": "DEVON SCOPE",
+        "pt_br": "VISOR DEVON"
+      },
+      {
+        "index": 289,
+        "id": "ITEM_TM01",
+        "en": "TM01",
+        "pt_br": "TM01"
+      },
+      {
+        "index": 290,
+        "id": "ITEM_TM02",
+        "en": "TM02",
+        "pt_br": "TM02"
+      },
+      {
+        "index": 291,
+        "id": "ITEM_TM03",
+        "en": "TM03",
+        "pt_br": "TM03"
+      },
+      {
+        "index": 292,
+        "id": "ITEM_TM04",
+        "en": "TM04",
+        "pt_br": "TM04"
+      },
+      {
+        "index": 293,
+        "id": "ITEM_TM05",
+        "en": "TM05",
+        "pt_br": "TM05"
+      },
+      {
+        "index": 294,
+        "id": "ITEM_TM06",
+        "en": "TM06",
+        "pt_br": "TM06"
+      },
+      {
+        "index": 295,
+        "id": "ITEM_TM07",
+        "en": "TM07",
+        "pt_br": "TM07"
+      },
+      {
+        "index": 296,
+        "id": "ITEM_TM08",
+        "en": "TM08",
+        "pt_br": "TM08"
+      },
+      {
+        "index": 297,
+        "id": "ITEM_TM09",
+        "en": "TM09",
+        "pt_br": "TM09"
+      },
+      {
+        "index": 298,
+        "id": "ITEM_TM10",
+        "en": "TM10",
+        "pt_br": "TM10"
+      },
+      {
+        "index": 299,
+        "id": "ITEM_TM11",
+        "en": "TM11",
+        "pt_br": "TM11"
+      },
+      {
+        "index": 300,
+        "id": "ITEM_TM12",
+        "en": "TM12",
+        "pt_br": "TM12"
+      },
+      {
+        "index": 301,
+        "id": "ITEM_TM13",
+        "en": "TM13",
+        "pt_br": "TM13"
+      },
+      {
+        "index": 302,
+        "id": "ITEM_TM14",
+        "en": "TM14",
+        "pt_br": "TM14"
+      },
+      {
+        "index": 303,
+        "id": "ITEM_TM15",
+        "en": "TM15",
+        "pt_br": "TM15"
+      },
+      {
+        "index": 304,
+        "id": "ITEM_TM16",
+        "en": "TM16",
+        "pt_br": "TM16"
+      },
+      {
+        "index": 305,
+        "id": "ITEM_TM17",
+        "en": "TM17",
+        "pt_br": "TM17"
+      },
+      {
+        "index": 306,
+        "id": "ITEM_TM18",
+        "en": "TM18",
+        "pt_br": "TM18"
+      },
+      {
+        "index": 307,
+        "id": "ITEM_TM19",
+        "en": "TM19",
+        "pt_br": "TM19"
+      },
+      {
+        "index": 308,
+        "id": "ITEM_TM20",
+        "en": "TM20",
+        "pt_br": "TM20"
+      },
+      {
+        "index": 309,
+        "id": "ITEM_TM21",
+        "en": "TM21",
+        "pt_br": "TM21"
+      },
+      {
+        "index": 310,
+        "id": "ITEM_TM22",
+        "en": "TM22",
+        "pt_br": "TM22"
+      },
+      {
+        "index": 311,
+        "id": "ITEM_TM23",
+        "en": "TM23",
+        "pt_br": "TM23"
+      },
+      {
+        "index": 312,
+        "id": "ITEM_TM24",
+        "en": "TM24",
+        "pt_br": "TM24"
+      },
+      {
+        "index": 313,
+        "id": "ITEM_TM25",
+        "en": "TM25",
+        "pt_br": "TM25"
+      },
+      {
+        "index": 314,
+        "id": "ITEM_TM26",
+        "en": "TM26",
+        "pt_br": "TM26"
+      },
+      {
+        "index": 315,
+        "id": "ITEM_TM27",
+        "en": "TM27",
+        "pt_br": "TM27"
+      },
+      {
+        "index": 316,
+        "id": "ITEM_TM28",
+        "en": "TM28",
+        "pt_br": "TM28"
+      },
+      {
+        "index": 317,
+        "id": "ITEM_TM29",
+        "en": "TM29",
+        "pt_br": "TM29"
+      },
+      {
+        "index": 318,
+        "id": "ITEM_TM30",
+        "en": "TM30",
+        "pt_br": "TM30"
+      },
+      {
+        "index": 319,
+        "id": "ITEM_TM31",
+        "en": "TM31",
+        "pt_br": "TM31"
+      },
+      {
+        "index": 320,
+        "id": "ITEM_TM32",
+        "en": "TM32",
+        "pt_br": "TM32"
+      },
+      {
+        "index": 321,
+        "id": "ITEM_TM33",
+        "en": "TM33",
+        "pt_br": "TM33"
+      },
+      {
+        "index": 322,
+        "id": "ITEM_TM34",
+        "en": "TM34",
+        "pt_br": "TM34"
+      },
+      {
+        "index": 323,
+        "id": "ITEM_TM35",
+        "en": "TM35",
+        "pt_br": "TM35"
+      },
+      {
+        "index": 324,
+        "id": "ITEM_TM36",
+        "en": "TM36",
+        "pt_br": "TM36"
+      },
+      {
+        "index": 325,
+        "id": "ITEM_TM37",
+        "en": "TM37",
+        "pt_br": "TM37"
+      },
+      {
+        "index": 326,
+        "id": "ITEM_TM38",
+        "en": "TM38",
+        "pt_br": "TM38"
+      },
+      {
+        "index": 327,
+        "id": "ITEM_TM39",
+        "en": "TM39",
+        "pt_br": "TM39"
+      },
+      {
+        "index": 328,
+        "id": "ITEM_TM40",
+        "en": "TM40",
+        "pt_br": "TM40"
+      },
+      {
+        "index": 329,
+        "id": "ITEM_TM41",
+        "en": "TM41",
+        "pt_br": "TM41"
+      },
+      {
+        "index": 330,
+        "id": "ITEM_TM42",
+        "en": "TM42",
+        "pt_br": "TM42"
+      },
+      {
+        "index": 331,
+        "id": "ITEM_TM43",
+        "en": "TM43",
+        "pt_br": "TM43"
+      },
+      {
+        "index": 332,
+        "id": "ITEM_TM44",
+        "en": "TM44",
+        "pt_br": "TM44"
+      },
+      {
+        "index": 333,
+        "id": "ITEM_TM45",
+        "en": "TM45",
+        "pt_br": "TM45"
+      },
+      {
+        "index": 334,
+        "id": "ITEM_TM46",
+        "en": "TM46",
+        "pt_br": "TM46"
+      },
+      {
+        "index": 335,
+        "id": "ITEM_TM47",
+        "en": "TM47",
+        "pt_br": "TM47"
+      },
+      {
+        "index": 336,
+        "id": "ITEM_TM48",
+        "en": "TM48",
+        "pt_br": "TM48"
+      },
+      {
+        "index": 337,
+        "id": "ITEM_TM49",
+        "en": "TM49",
+        "pt_br": "TM49"
+      },
+      {
+        "index": 338,
+        "id": "ITEM_TM50",
+        "en": "TM50",
+        "pt_br": "TM50"
+      },
+      {
+        "index": 339,
+        "id": "ITEM_HM01",
+        "en": "HM01",
+        "pt_br": "HM01"
+      },
+      {
+        "index": 340,
+        "id": "ITEM_HM02",
+        "en": "HM02",
+        "pt_br": "HM02"
+      },
+      {
+        "index": 341,
+        "id": "ITEM_HM03",
+        "en": "HM03",
+        "pt_br": "HM03"
+      },
+      {
+        "index": 342,
+        "id": "ITEM_HM04",
+        "en": "HM04",
+        "pt_br": "HM04"
+      },
+      {
+        "index": 343,
+        "id": "ITEM_HM05",
+        "en": "HM05",
+        "pt_br": "HM05"
+      },
+      {
+        "index": 344,
+        "id": "ITEM_HM06",
+        "en": "HM06",
+        "pt_br": "HM06"
+      },
+      {
+        "index": 345,
+        "id": "ITEM_HM07",
+        "en": "HM07",
+        "pt_br": "HM07"
+      },
+      {
+        "index": 346,
+        "id": "ITEM_HM08",
+        "en": "HM08",
+        "pt_br": "HM08"
+      },
+      {
+        "index": 347,
+        "id": "ITEM_NONE",
+        "en": "????????",
+        "pt_br": "????????"
+      },
+      {
+        "index": 348,
+        "id": "ITEM_NONE",
+        "en": "????????",
+        "pt_br": "????????"
+      },
+      {
+        "index": 349,
+        "id": "ITEM_OAKS_PARCEL",
+        "en": "OAK'S PARCEL",
+        "pt_br": "ENCOM. CARV."
+      },
+      {
+        "index": 350,
+        "id": "ITEM_POKE_FLUTE",
+        "en": "POKé FLUTE",
+        "pt_br": "POKÉ FLAUTA"
+      },
+      {
+        "index": 351,
+        "id": "ITEM_SECRET_KEY",
+        "en": "SECRET KEY",
+        "pt_br": "CHAVE SECR."
+      },
+      {
+        "index": 352,
+        "id": "ITEM_BIKE_VOUCHER",
+        "en": "BIKE VOUCHER",
+        "pt_br": "VALE BICI"
+      },
+      {
+        "index": 353,
+        "id": "ITEM_GOLD_TEETH",
+        "en": "GOLD TEETH",
+        "pt_br": "DENTES OURO"
+      },
+      {
+        "index": 354,
+        "id": "ITEM_OLD_AMBER",
+        "en": "OLD AMBER",
+        "pt_br": "ÂMBAR VELHO"
+      },
+      {
+        "index": 355,
+        "id": "ITEM_CARD_KEY",
+        "en": "CARD KEY",
+        "pt_br": "CARTÃO-CHAVE"
+      },
+      {
+        "index": 356,
+        "id": "ITEM_LIFT_KEY",
+        "en": "LIFT KEY",
+        "pt_br": "CHAVE ELEV."
+      },
+      {
+        "index": 357,
+        "id": "ITEM_HELIX_FOSSIL",
+        "en": "HELIX FOSSIL",
+        "pt_br": "FÓSSIL HÉL."
+      },
+      {
+        "index": 358,
+        "id": "ITEM_DOME_FOSSIL",
+        "en": "DOME FOSSIL",
+        "pt_br": "FÓSSIL DOMO"
+      },
+      {
+        "index": 359,
+        "id": "ITEM_SILPH_SCOPE",
+        "en": "SILPH SCOPE",
+        "pt_br": "VISOR SILPH"
+      },
+      {
+        "index": 360,
+        "id": "ITEM_BICYCLE",
+        "en": "BICYCLE",
+        "pt_br": "BICICLETA"
+      },
+      {
+        "index": 361,
+        "id": "ITEM_TOWN_MAP",
+        "en": "TOWN MAP",
+        "pt_br": "MAPA CIDADE"
+      },
+      {
+        "index": 362,
+        "id": "ITEM_VS_SEEKER",
+        "en": "VS SEEKER",
+        "pt_br": "BUSC. LUTAS"
+      },
+      {
+        "index": 363,
+        "id": "ITEM_FAME_CHECKER",
+        "en": "FAME CHECKER",
+        "pt_br": "FAMA CHECK"
+      },
+      {
+        "index": 364,
+        "id": "ITEM_TM_CASE",
+        "en": "TM CASE",
+        "pt_br": "ESTOJO TM"
+      },
+      {
+        "index": 365,
+        "id": "ITEM_BERRY_POUCH",
+        "en": "BERRY POUCH",
+        "pt_br": "BOLSA FRUTAS"
+      },
+      {
+        "index": 366,
+        "id": "ITEM_TEACHY_TV",
+        "en": "TEACHY TV",
+        "pt_br": "TV ENSINO"
+      },
+      {
+        "index": 367,
+        "id": "ITEM_TRI_PASS",
+        "en": "TRI-PASS",
+        "pt_br": "TRI-PASSE"
+      },
+      {
+        "index": 368,
+        "id": "ITEM_RAINBOW_PASS",
+        "en": "RAINBOW PASS",
+        "pt_br": "PASSE ARCO-Í"
+      },
+      {
+        "index": 369,
+        "id": "ITEM_TEA",
+        "en": "TEA",
+        "pt_br": "CHÁ"
+      },
+      {
+        "index": 370,
+        "id": "ITEM_MYSTIC_TICKET",
+        "en": "MYSTICTICKET",
+        "pt_br": "BILH. MÍST."
+      },
+      {
+        "index": 371,
+        "id": "ITEM_AURORA_TICKET",
+        "en": "AURORATICKET",
+        "pt_br": "BILH. AURORA"
+      },
+      {
+        "index": 372,
+        "id": "ITEM_POWDER_JAR",
+        "en": "POWDER JAR",
+        "pt_br": "POTE DE PÓ"
+      },
+      {
+        "index": 373,
+        "id": "ITEM_RUBY",
+        "en": "RUBY",
+        "pt_br": "RUBI"
+      },
+      {
+        "index": 374,
+        "id": "ITEM_SAPPHIRE",
+        "en": "SAPPHIRE",
+        "pt_br": "SAFIRA"
+      }
+    ]
+  },
+  "gPokedexEntries": {
+    "max_bytes": 12,
+    "entries": [
+      {
+        "index": 0,
+        "id": "NATIONAL_DEX_NONE",
+        "en": "UNKNOWN",
+        "pt_br": "DESCONHEC."
+      },
+      {
+        "index": 1,
+        "id": "NATIONAL_DEX_BULBASAUR",
+        "en": "SEED",
+        "pt_br": "SEMENTE"
+      },
+      {
+        "index": 2,
+        "id": "NATIONAL_DEX_IVYSAUR",
+        "en": "SEED",
+        "pt_br": "SEMENTE"
+      },
+      {
+        "index": 3,
+        "id": "NATIONAL_DEX_VENUSAUR",
+        "en": "SEED",
+        "pt_br": "SEMENTE"
+      },
+      {
+        "index": 4,
+        "id": "NATIONAL_DEX_CHARMANDER",
+        "en": "LIZARD",
+        "pt_br": "LAGARTO"
+      },
+      {
+        "index": 5,
+        "id": "NATIONAL_DEX_CHARMELEON",
+        "en": "FLAME",
+        "pt_br": "CHAMA"
+      },
+      {
+        "index": 6,
+        "id": "NATIONAL_DEX_CHARIZARD",
+        "en": "FLAME",
+        "pt_br": "CHAMA"
+      },
+      {
+        "index": 7,
+        "id": "NATIONAL_DEX_SQUIRTLE",
+        "en": "TINY TURTLE",
+        "pt_br": "TARTARUG."
+      },
+      {
+        "index": 8,
+        "id": "NATIONAL_DEX_WARTORTLE",
+        "en": "TURTLE",
+        "pt_br": "TARTARUGA"
+      },
+      {
+        "index": 9,
+        "id": "NATIONAL_DEX_BLASTOISE",
+        "en": "SHELLFISH",
+        "pt_br": "MARISCO"
+      },
+      {
+        "index": 10,
+        "id": "NATIONAL_DEX_CATERPIE",
+        "en": "WORM",
+        "pt_br": "MINHOCA"
+      },
+      {
+        "index": 11,
+        "id": "NATIONAL_DEX_METAPOD",
+        "en": "COCOON",
+        "pt_br": "CASULO"
+      },
+      {
+        "index": 12,
+        "id": "NATIONAL_DEX_BUTTERFREE",
+        "en": "BUTTERFLY",
+        "pt_br": "BORBOLETA"
+      },
+      {
+        "index": 13,
+        "id": "NATIONAL_DEX_WEEDLE",
+        "en": "HAIRY BUG",
+        "pt_br": "INSETO PEL."
+      },
+      {
+        "index": 14,
+        "id": "NATIONAL_DEX_KAKUNA",
+        "en": "COCOON",
+        "pt_br": "CASULO"
+      },
+      {
+        "index": 15,
+        "id": "NATIONAL_DEX_BEEDRILL",
+        "en": "POISON BEE",
+        "pt_br": "ABELHA VEN."
+      },
+      {
+        "index": 16,
+        "id": "NATIONAL_DEX_PIDGEY",
+        "en": "TINY BIRD",
+        "pt_br": "PASSARINHO"
+      },
+      {
+        "index": 17,
+        "id": "NATIONAL_DEX_PIDGEOTTO",
+        "en": "BIRD",
+        "pt_br": "PÁSSARO"
+      },
+      {
+        "index": 18,
+        "id": "NATIONAL_DEX_PIDGEOT",
+        "en": "BIRD",
+        "pt_br": "PÁSSARO"
+      },
+      {
+        "index": 19,
+        "id": "NATIONAL_DEX_RATTATA",
+        "en": "MOUSE",
+        "pt_br": "RATO"
+      },
+      {
+        "index": 20,
+        "id": "NATIONAL_DEX_RATICATE",
+        "en": "MOUSE",
+        "pt_br": "RATO"
+      },
+      {
+        "index": 21,
+        "id": "NATIONAL_DEX_SPEAROW",
+        "en": "TINY BIRD",
+        "pt_br": "PASSARINHO"
+      },
+      {
+        "index": 22,
+        "id": "NATIONAL_DEX_FEAROW",
+        "en": "BEAK",
+        "pt_br": "BICO"
+      },
+      {
+        "index": 23,
+        "id": "NATIONAL_DEX_EKANS",
+        "en": "SNAKE",
+        "pt_br": "SERPENTE"
+      },
+      {
+        "index": 24,
+        "id": "NATIONAL_DEX_ARBOK",
+        "en": "COBRA",
+        "pt_br": "COBRA"
+      },
+      {
+        "index": 25,
+        "id": "NATIONAL_DEX_PIKACHU",
+        "en": "MOUSE",
+        "pt_br": "RATO"
+      },
+      {
+        "index": 26,
+        "id": "NATIONAL_DEX_RAICHU",
+        "en": "MOUSE",
+        "pt_br": "RATO"
+      },
+      {
+        "index": 27,
+        "id": "NATIONAL_DEX_SANDSHREW",
+        "en": "MOUSE",
+        "pt_br": "RATO"
+      },
+      {
+        "index": 28,
+        "id": "NATIONAL_DEX_SANDSLASH",
+        "en": "MOUSE",
+        "pt_br": "RATO"
+      },
+      {
+        "index": 29,
+        "id": "NATIONAL_DEX_NIDORAN_F",
+        "en": "POISON PIN",
+        "pt_br": "ESPIN. VEN."
+      },
+      {
+        "index": 30,
+        "id": "NATIONAL_DEX_NIDORINA",
+        "en": "POISON PIN",
+        "pt_br": "ESPIN. VEN."
+      },
+      {
+        "index": 31,
+        "id": "NATIONAL_DEX_NIDOQUEEN",
+        "en": "DRILL",
+        "pt_br": "BROCA"
+      },
+      {
+        "index": 32,
+        "id": "NATIONAL_DEX_NIDORAN_M",
+        "en": "POISON PIN",
+        "pt_br": "ESPIN. VEN."
+      },
+      {
+        "index": 33,
+        "id": "NATIONAL_DEX_NIDORINO",
+        "en": "POISON PIN",
+        "pt_br": "ESPIN. VEN."
+      },
+      {
+        "index": 34,
+        "id": "NATIONAL_DEX_NIDOKING",
+        "en": "DRILL",
+        "pt_br": "BROCA"
+      },
+      {
+        "index": 35,
+        "id": "NATIONAL_DEX_CLEFAIRY",
+        "en": "FAIRY",
+        "pt_br": "FADA"
+      },
+      {
+        "index": 36,
+        "id": "NATIONAL_DEX_CLEFABLE",
+        "en": "FAIRY",
+        "pt_br": "FADA"
+      },
+      {
+        "index": 37,
+        "id": "NATIONAL_DEX_VULPIX",
+        "en": "FOX",
+        "pt_br": "RAPOSA"
+      },
+      {
+        "index": 38,
+        "id": "NATIONAL_DEX_NINETALES",
+        "en": "FOX",
+        "pt_br": "RAPOSA"
+      },
+      {
+        "index": 39,
+        "id": "NATIONAL_DEX_JIGGLYPUFF",
+        "en": "BALLOON",
+        "pt_br": "BALÃO"
+      },
+      {
+        "index": 40,
+        "id": "NATIONAL_DEX_WIGGLYTUFF",
+        "en": "BALLOON",
+        "pt_br": "BALÃO"
+      },
+      {
+        "index": 41,
+        "id": "NATIONAL_DEX_ZUBAT",
+        "en": "BAT",
+        "pt_br": "MORCEGO"
+      },
+      {
+        "index": 42,
+        "id": "NATIONAL_DEX_GOLBAT",
+        "en": "BAT",
+        "pt_br": "MORCEGO"
+      },
+      {
+        "index": 43,
+        "id": "NATIONAL_DEX_ODDISH",
+        "en": "WEED",
+        "pt_br": "ERVA"
+      },
+      {
+        "index": 44,
+        "id": "NATIONAL_DEX_GLOOM",
+        "en": "WEED",
+        "pt_br": "ERVA"
+      },
+      {
+        "index": 45,
+        "id": "NATIONAL_DEX_VILEPLUME",
+        "en": "FLOWER",
+        "pt_br": "FLOR"
+      },
+      {
+        "index": 46,
+        "id": "NATIONAL_DEX_PARAS",
+        "en": "MUSHROOM",
+        "pt_br": "COGUMELO"
+      },
+      {
+        "index": 47,
+        "id": "NATIONAL_DEX_PARASECT",
+        "en": "MUSHROOM",
+        "pt_br": "COGUMELO"
+      },
+      {
+        "index": 48,
+        "id": "NATIONAL_DEX_VENONAT",
+        "en": "INSECT",
+        "pt_br": "INSETO"
+      },
+      {
+        "index": 49,
+        "id": "NATIONAL_DEX_VENOMOTH",
+        "en": "POISON MOTH",
+        "pt_br": "MARIP. VEN."
+      },
+      {
+        "index": 50,
+        "id": "NATIONAL_DEX_DIGLETT",
+        "en": "MOLE",
+        "pt_br": "TOUPEIRA"
+      },
+      {
+        "index": 51,
+        "id": "NATIONAL_DEX_DUGTRIO",
+        "en": "MOLE",
+        "pt_br": "TOUPEIRA"
+      },
+      {
+        "index": 52,
+        "id": "NATIONAL_DEX_MEOWTH",
+        "en": "SCRATCH CAT",
+        "pt_br": "GATO ARRAN."
+      },
+      {
+        "index": 53,
+        "id": "NATIONAL_DEX_PERSIAN",
+        "en": "CLASSY CAT",
+        "pt_br": "GATO FINO"
+      },
+      {
+        "index": 54,
+        "id": "NATIONAL_DEX_PSYDUCK",
+        "en": "DUCK",
+        "pt_br": "PATO"
+      },
+      {
+        "index": 55,
+        "id": "NATIONAL_DEX_GOLDUCK",
+        "en": "DUCK",
+        "pt_br": "PATO"
+      },
+      {
+        "index": 56,
+        "id": "NATIONAL_DEX_MANKEY",
+        "en": "PIG MONKEY",
+        "pt_br": "PORCO-MAC."
+      },
+      {
+        "index": 57,
+        "id": "NATIONAL_DEX_PRIMEAPE",
+        "en": "PIG MONKEY",
+        "pt_br": "PORCO-MAC."
+      },
+      {
+        "index": 58,
+        "id": "NATIONAL_DEX_GROWLITHE",
+        "en": "PUPPY",
+        "pt_br": "FILHOTE"
+      },
+      {
+        "index": 59,
+        "id": "NATIONAL_DEX_ARCANINE",
+        "en": "LEGENDARY",
+        "pt_br": "LENDÁRIO"
+      },
+      {
+        "index": 60,
+        "id": "NATIONAL_DEX_POLIWAG",
+        "en": "TADPOLE",
+        "pt_br": "GIRINO"
+      },
+      {
+        "index": 61,
+        "id": "NATIONAL_DEX_POLIWHIRL",
+        "en": "TADPOLE",
+        "pt_br": "GIRINO"
+      },
+      {
+        "index": 62,
+        "id": "NATIONAL_DEX_POLIWRATH",
+        "en": "TADPOLE",
+        "pt_br": "GIRINO"
+      },
+      {
+        "index": 63,
+        "id": "NATIONAL_DEX_ABRA",
+        "en": "PSI",
+        "pt_br": "PSI"
+      },
+      {
+        "index": 64,
+        "id": "NATIONAL_DEX_KADABRA",
+        "en": "PSI",
+        "pt_br": "PSI"
+      },
+      {
+        "index": 65,
+        "id": "NATIONAL_DEX_ALAKAZAM",
+        "en": "PSI",
+        "pt_br": "PSI"
+      },
+      {
+        "index": 66,
+        "id": "NATIONAL_DEX_MACHOP",
+        "en": "SUPERPOWER",
+        "pt_br": "SUPERPODER"
+      },
+      {
+        "index": 67,
+        "id": "NATIONAL_DEX_MACHOKE",
+        "en": "SUPERPOWER",
+        "pt_br": "SUPERPODER"
+      },
+      {
+        "index": 68,
+        "id": "NATIONAL_DEX_MACHAMP",
+        "en": "SUPERPOWER",
+        "pt_br": "SUPERPODER"
+      },
+      {
+        "index": 69,
+        "id": "NATIONAL_DEX_BELLSPROUT",
+        "en": "FLOWER",
+        "pt_br": "FLOR"
+      },
+      {
+        "index": 70,
+        "id": "NATIONAL_DEX_WEEPINBELL",
+        "en": "FLYCATCHER",
+        "pt_br": "PAPA-MOSCAS"
+      },
+      {
+        "index": 71,
+        "id": "NATIONAL_DEX_VICTREEBEL",
+        "en": "FLYCATCHER",
+        "pt_br": "PAPA-MOSCAS"
+      },
+      {
+        "index": 72,
+        "id": "NATIONAL_DEX_TENTACOOL",
+        "en": "JELLYFISH",
+        "pt_br": "ÁGUA-VIVA"
+      },
+      {
+        "index": 73,
+        "id": "NATIONAL_DEX_TENTACRUEL",
+        "en": "JELLYFISH",
+        "pt_br": "ÁGUA-VIVA"
+      },
+      {
+        "index": 74,
+        "id": "NATIONAL_DEX_GEODUDE",
+        "en": "ROCK",
+        "pt_br": "ROCHA"
+      },
+      {
+        "index": 75,
+        "id": "NATIONAL_DEX_GRAVELER",
+        "en": "ROCK",
+        "pt_br": "ROCHA"
+      },
+      {
+        "index": 76,
+        "id": "NATIONAL_DEX_GOLEM",
+        "en": "MEGATON",
+        "pt_br": "MEGATON"
+      },
+      {
+        "index": 77,
+        "id": "NATIONAL_DEX_PONYTA",
+        "en": "FIRE HORSE",
+        "pt_br": "CAVALO FOGO"
+      },
+      {
+        "index": 78,
+        "id": "NATIONAL_DEX_RAPIDASH",
+        "en": "FIRE HORSE",
+        "pt_br": "CAVALO FOGO"
+      },
+      {
+        "index": 79,
+        "id": "NATIONAL_DEX_SLOWPOKE",
+        "en": "DOPEY",
+        "pt_br": "PATETA"
+      },
+      {
+        "index": 80,
+        "id": "NATIONAL_DEX_SLOWBRO",
+        "en": "HERMIT CRAB",
+        "pt_br": "EREMITA"
+      },
+      {
+        "index": 81,
+        "id": "NATIONAL_DEX_MAGNEMITE",
+        "en": "MAGNET",
+        "pt_br": "ÍMÃ"
+      },
+      {
+        "index": 82,
+        "id": "NATIONAL_DEX_MAGNETON",
+        "en": "MAGNET",
+        "pt_br": "ÍMÃ"
+      },
+      {
+        "index": 83,
+        "id": "NATIONAL_DEX_FARFETCHD",
+        "en": "WILD DUCK",
+        "pt_br": "PATO SELV."
+      },
+      {
+        "index": 84,
+        "id": "NATIONAL_DEX_DODUO",
+        "en": "TWIN BIRD",
+        "pt_br": "AVE DUPLA"
+      },
+      {
+        "index": 85,
+        "id": "NATIONAL_DEX_DODRIO",
+        "en": "TRIPLE BIRD",
+        "pt_br": "AVE TRIPLA"
+      },
+      {
+        "index": 86,
+        "id": "NATIONAL_DEX_SEEL",
+        "en": "SEA LION",
+        "pt_br": "LEÃO MAR."
+      },
+      {
+        "index": 87,
+        "id": "NATIONAL_DEX_DEWGONG",
+        "en": "SEA LION",
+        "pt_br": "LEÃO MAR."
+      },
+      {
+        "index": 88,
+        "id": "NATIONAL_DEX_GRIMER",
+        "en": "SLUDGE",
+        "pt_br": "LODO"
+      },
+      {
+        "index": 89,
+        "id": "NATIONAL_DEX_MUK",
+        "en": "SLUDGE",
+        "pt_br": "LODO"
+      },
+      {
+        "index": 90,
+        "id": "NATIONAL_DEX_SHELLDER",
+        "en": "BIVALVE",
+        "pt_br": "BIVALVE"
+      },
+      {
+        "index": 91,
+        "id": "NATIONAL_DEX_CLOYSTER",
+        "en": "BIVALVE",
+        "pt_br": "BIVALVE"
+      },
+      {
+        "index": 92,
+        "id": "NATIONAL_DEX_GASTLY",
+        "en": "GAS",
+        "pt_br": "GÁS"
+      },
+      {
+        "index": 93,
+        "id": "NATIONAL_DEX_HAUNTER",
+        "en": "GAS",
+        "pt_br": "GÁS"
+      },
+      {
+        "index": 94,
+        "id": "NATIONAL_DEX_GENGAR",
+        "en": "SHADOW",
+        "pt_br": "SOMBRA"
+      },
+      {
+        "index": 95,
+        "id": "NATIONAL_DEX_ONIX",
+        "en": "ROCK SNAKE",
+        "pt_br": "COBRA ROCHA"
+      },
+      {
+        "index": 96,
+        "id": "NATIONAL_DEX_DROWZEE",
+        "en": "HYPNOSIS",
+        "pt_br": "HIPNOSE"
+      },
+      {
+        "index": 97,
+        "id": "NATIONAL_DEX_HYPNO",
+        "en": "HYPNOSIS",
+        "pt_br": "HIPNOSE"
+      },
+      {
+        "index": 98,
+        "id": "NATIONAL_DEX_KRABBY",
+        "en": "RIVER CRAB",
+        "pt_br": "CARANGUEJO"
+      },
+      {
+        "index": 99,
+        "id": "NATIONAL_DEX_KINGLER",
+        "en": "PINCER",
+        "pt_br": "PINÇA"
+      },
+      {
+        "index": 100,
+        "id": "NATIONAL_DEX_VOLTORB",
+        "en": "BALL",
+        "pt_br": "BOLA"
+      },
+      {
+        "index": 101,
+        "id": "NATIONAL_DEX_ELECTRODE",
+        "en": "BALL",
+        "pt_br": "BOLA"
+      },
+      {
+        "index": 102,
+        "id": "NATIONAL_DEX_EXEGGCUTE",
+        "en": "EGG",
+        "pt_br": "OVO"
+      },
+      {
+        "index": 103,
+        "id": "NATIONAL_DEX_EXEGGUTOR",
+        "en": "COCONUT",
+        "pt_br": "COCO"
+      },
+      {
+        "index": 104,
+        "id": "NATIONAL_DEX_CUBONE",
+        "en": "LONELY",
+        "pt_br": "SOLITÁRIO"
+      },
+      {
+        "index": 105,
+        "id": "NATIONAL_DEX_MAROWAK",
+        "en": "BONE KEEPER",
+        "pt_br": "GUARDA OSSO"
+      },
+      {
+        "index": 106,
+        "id": "NATIONAL_DEX_HITMONLEE",
+        "en": "KICKING",
+        "pt_br": "CHUTE"
+      },
+      {
+        "index": 107,
+        "id": "NATIONAL_DEX_HITMONCHAN",
+        "en": "PUNCHING",
+        "pt_br": "SOCO"
+      },
+      {
+        "index": 108,
+        "id": "NATIONAL_DEX_LICKITUNG",
+        "en": "LICKING",
+        "pt_br": "LAMBIDA"
+      },
+      {
+        "index": 109,
+        "id": "NATIONAL_DEX_KOFFING",
+        "en": "POISON GAS",
+        "pt_br": "GÁS VENEN."
+      },
+      {
+        "index": 110,
+        "id": "NATIONAL_DEX_WEEZING",
+        "en": "POISON GAS",
+        "pt_br": "GÁS VENEN."
+      },
+      {
+        "index": 111,
+        "id": "NATIONAL_DEX_RHYHORN",
+        "en": "SPIKES",
+        "pt_br": "ESPINHOS"
+      },
+      {
+        "index": 112,
+        "id": "NATIONAL_DEX_RHYDON",
+        "en": "DRILL",
+        "pt_br": "BROCA"
+      },
+      {
+        "index": 113,
+        "id": "NATIONAL_DEX_CHANSEY",
+        "en": "EGG",
+        "pt_br": "OVO"
+      },
+      {
+        "index": 114,
+        "id": "NATIONAL_DEX_TANGELA",
+        "en": "VINE",
+        "pt_br": "VINHA"
+      },
+      {
+        "index": 115,
+        "id": "NATIONAL_DEX_KANGASKHAN",
+        "en": "PARENT",
+        "pt_br": "PAI"
+      },
+      {
+        "index": 116,
+        "id": "NATIONAL_DEX_HORSEA",
+        "en": "DRAGON",
+        "pt_br": "DRAGÃO"
+      },
+      {
+        "index": 117,
+        "id": "NATIONAL_DEX_SEADRA",
+        "en": "DRAGON",
+        "pt_br": "DRAGÃO"
+      },
+      {
+        "index": 118,
+        "id": "NATIONAL_DEX_GOLDEEN",
+        "en": "GOLDFISH",
+        "pt_br": "PEIXE DOUR."
+      },
+      {
+        "index": 119,
+        "id": "NATIONAL_DEX_SEAKING",
+        "en": "GOLDFISH",
+        "pt_br": "PEIXE DOUR."
+      },
+      {
+        "index": 120,
+        "id": "NATIONAL_DEX_STARYU",
+        "en": "STAR SHAPE",
+        "pt_br": "ESTRELA"
+      },
+      {
+        "index": 121,
+        "id": "NATIONAL_DEX_STARMIE",
+        "en": "MYSTERIOUS",
+        "pt_br": "MISTERIOSO"
+      },
+      {
+        "index": 122,
+        "id": "NATIONAL_DEX_MR_MIME",
+        "en": "BARRIER",
+        "pt_br": "BARREIRA"
+      },
+      {
+        "index": 123,
+        "id": "NATIONAL_DEX_SCYTHER",
+        "en": "MANTIS",
+        "pt_br": "LOUVA-DEUS"
+      },
+      {
+        "index": 124,
+        "id": "NATIONAL_DEX_JYNX",
+        "en": "HUMAN SHAPE",
+        "pt_br": "HUMANOIDE"
+      },
+      {
+        "index": 125,
+        "id": "NATIONAL_DEX_ELECTABUZZ",
+        "en": "ELECTRIC",
+        "pt_br": "ELÉTRICO"
+      },
+      {
+        "index": 126,
+        "id": "NATIONAL_DEX_MAGMAR",
+        "en": "SPITFIRE",
+        "pt_br": "CUSPE FOGO"
+      },
+      {
+        "index": 127,
+        "id": "NATIONAL_DEX_PINSIR",
+        "en": "STAG BEETLE",
+        "pt_br": "BESOURO"
+      },
+      {
+        "index": 128,
+        "id": "NATIONAL_DEX_TAUROS",
+        "en": "WILD BULL",
+        "pt_br": "TOURO SELV."
+      },
+      {
+        "index": 129,
+        "id": "NATIONAL_DEX_MAGIKARP",
+        "en": "FISH",
+        "pt_br": "PEIXE"
+      },
+      {
+        "index": 130,
+        "id": "NATIONAL_DEX_GYARADOS",
+        "en": "ATROCIOUS",
+        "pt_br": "ATROZ"
+      },
+      {
+        "index": 131,
+        "id": "NATIONAL_DEX_LAPRAS",
+        "en": "TRANSPORT",
+        "pt_br": "TRANSPORTE"
+      },
+      {
+        "index": 132,
+        "id": "NATIONAL_DEX_DITTO",
+        "en": "TRANSFORM",
+        "pt_br": "TRANSF."
+      },
+      {
+        "index": 133,
+        "id": "NATIONAL_DEX_EEVEE",
+        "en": "EVOLUTION",
+        "pt_br": "EVOLUÇÃO"
+      },
+      {
+        "index": 134,
+        "id": "NATIONAL_DEX_VAPOREON",
+        "en": "BUBBLE JET",
+        "pt_br": "JATO BOLHA"
+      },
+      {
+        "index": 135,
+        "id": "NATIONAL_DEX_JOLTEON",
+        "en": "LIGHTNING",
+        "pt_br": "RELÂMPAGO"
+      },
+      {
+        "index": 136,
+        "id": "NATIONAL_DEX_FLAREON",
+        "en": "FLAME",
+        "pt_br": "CHAMA"
+      },
+      {
+        "index": 137,
+        "id": "NATIONAL_DEX_PORYGON",
+        "en": "VIRTUAL",
+        "pt_br": "VIRTUAL"
+      },
+      {
+        "index": 138,
+        "id": "NATIONAL_DEX_OMANYTE",
+        "en": "SPIRAL",
+        "pt_br": "ESPIRAL"
+      },
+      {
+        "index": 139,
+        "id": "NATIONAL_DEX_OMASTAR",
+        "en": "SPIRAL",
+        "pt_br": "ESPIRAL"
+      },
+      {
+        "index": 140,
+        "id": "NATIONAL_DEX_KABUTO",
+        "en": "SHELLFISH",
+        "pt_br": "MARISCO"
+      },
+      {
+        "index": 141,
+        "id": "NATIONAL_DEX_KABUTOPS",
+        "en": "SHELLFISH",
+        "pt_br": "MARISCO"
+      },
+      {
+        "index": 142,
+        "id": "NATIONAL_DEX_AERODACTYL",
+        "en": "FOSSIL",
+        "pt_br": "FÓSSIL"
+      },
+      {
+        "index": 143,
+        "id": "NATIONAL_DEX_SNORLAX",
+        "en": "SLEEPING",
+        "pt_br": "DORMINHOCO"
+      },
+      {
+        "index": 144,
+        "id": "NATIONAL_DEX_ARTICUNO",
+        "en": "FREEZE",
+        "pt_br": "CONGELANTE"
+      },
+      {
+        "index": 145,
+        "id": "NATIONAL_DEX_ZAPDOS",
+        "en": "ELECTRIC",
+        "pt_br": "ELÉTRICO"
+      },
+      {
+        "index": 146,
+        "id": "NATIONAL_DEX_MOLTRES",
+        "en": "FLAME",
+        "pt_br": "CHAMA"
+      },
+      {
+        "index": 147,
+        "id": "NATIONAL_DEX_DRATINI",
+        "en": "DRAGON",
+        "pt_br": "DRAGÃO"
+      },
+      {
+        "index": 148,
+        "id": "NATIONAL_DEX_DRAGONAIR",
+        "en": "DRAGON",
+        "pt_br": "DRAGÃO"
+      },
+      {
+        "index": 149,
+        "id": "NATIONAL_DEX_DRAGONITE",
+        "en": "DRAGON",
+        "pt_br": "DRAGÃO"
+      },
+      {
+        "index": 150,
+        "id": "NATIONAL_DEX_MEWTWO",
+        "en": "GENETIC",
+        "pt_br": "GENÉTICO"
+      },
+      {
+        "index": 151,
+        "id": "NATIONAL_DEX_MEW",
+        "en": "NEW SPECIES",
+        "pt_br": "NOVA ESP."
+      },
+      {
+        "index": 152,
+        "id": "NATIONAL_DEX_CHIKORITA",
+        "en": "LEAF",
+        "pt_br": "FOLHA"
+      },
+      {
+        "index": 153,
+        "id": "NATIONAL_DEX_BAYLEEF",
+        "en": "LEAF",
+        "pt_br": "FOLHA"
+      },
+      {
+        "index": 154,
+        "id": "NATIONAL_DEX_MEGANIUM",
+        "en": "HERB",
+        "pt_br": "ERVA"
+      },
+      {
+        "index": 155,
+        "id": "NATIONAL_DEX_CYNDAQUIL",
+        "en": "FIRE MOUSE",
+        "pt_br": "RATO FOGO"
+      },
+      {
+        "index": 156,
+        "id": "NATIONAL_DEX_QUILAVA",
+        "en": "VOLCANO",
+        "pt_br": "VULCÃO"
+      },
+      {
+        "index": 157,
+        "id": "NATIONAL_DEX_TYPHLOSION",
+        "en": "VOLCANO",
+        "pt_br": "VULCÃO"
+      },
+      {
+        "index": 158,
+        "id": "NATIONAL_DEX_TOTODILE",
+        "en": "BIG JAW",
+        "pt_br": "MANDÍBULA"
+      },
+      {
+        "index": 159,
+        "id": "NATIONAL_DEX_CROCONAW",
+        "en": "BIG JAW",
+        "pt_br": "MANDÍBULA"
+      },
+      {
+        "index": 160,
+        "id": "NATIONAL_DEX_FERALIGATR",
+        "en": "BIG JAW",
+        "pt_br": "MANDÍBULA"
+      },
+      {
+        "index": 161,
+        "id": "NATIONAL_DEX_SENTRET",
+        "en": "SCOUT",
+        "pt_br": "BATEDOR"
+      },
+      {
+        "index": 162,
+        "id": "NATIONAL_DEX_FURRET",
+        "en": "LONG BODY",
+        "pt_br": "CORPO LONGO"
+      },
+      {
+        "index": 163,
+        "id": "NATIONAL_DEX_HOOTHOOT",
+        "en": "OWL",
+        "pt_br": "CORUJA"
+      },
+      {
+        "index": 164,
+        "id": "NATIONAL_DEX_NOCTOWL",
+        "en": "OWL",
+        "pt_br": "CORUJA"
+      },
+      {
+        "index": 165,
+        "id": "NATIONAL_DEX_LEDYBA",
+        "en": "FIVE STAR",
+        "pt_br": "5 ESTRELAS"
+      },
+      {
+        "index": 166,
+        "id": "NATIONAL_DEX_LEDIAN",
+        "en": "FIVE STAR",
+        "pt_br": "5 ESTRELAS"
+      },
+      {
+        "index": 167,
+        "id": "NATIONAL_DEX_SPINARAK",
+        "en": "STRING SPIT",
+        "pt_br": "FIANDEIRO"
+      },
+      {
+        "index": 168,
+        "id": "NATIONAL_DEX_ARIADOS",
+        "en": "LONG LEG",
+        "pt_br": "PERNA LONGA"
+      },
+      {
+        "index": 169,
+        "id": "NATIONAL_DEX_CROBAT",
+        "en": "BAT",
+        "pt_br": "MORCEGO"
+      },
+      {
+        "index": 170,
+        "id": "NATIONAL_DEX_CHINCHOU",
+        "en": "ANGLER",
+        "pt_br": "PESCADOR"
+      },
+      {
+        "index": 171,
+        "id": "NATIONAL_DEX_LANTURN",
+        "en": "LIGHT",
+        "pt_br": "LUZ"
+      },
+      {
+        "index": 172,
+        "id": "NATIONAL_DEX_PICHU",
+        "en": "TINY MOUSE",
+        "pt_br": "RATINHO"
+      },
+      {
+        "index": 173,
+        "id": "NATIONAL_DEX_CLEFFA",
+        "en": "STAR SHAPE",
+        "pt_br": "ESTRELA"
+      },
+      {
+        "index": 174,
+        "id": "NATIONAL_DEX_IGGLYBUFF",
+        "en": "BALLOON",
+        "pt_br": "BALÃO"
+      },
+      {
+        "index": 175,
+        "id": "NATIONAL_DEX_TOGEPI",
+        "en": "SPIKE BALL",
+        "pt_br": "BOLA ESPIN."
+      },
+      {
+        "index": 176,
+        "id": "NATIONAL_DEX_TOGETIC",
+        "en": "HAPPINESS",
+        "pt_br": "FELICIDADE"
+      },
+      {
+        "index": 177,
+        "id": "NATIONAL_DEX_NATU",
+        "en": "TINY BIRD",
+        "pt_br": "PASSARINHO"
+      },
+      {
+        "index": 178,
+        "id": "NATIONAL_DEX_XATU",
+        "en": "MYSTIC",
+        "pt_br": "MÍSTICO"
+      },
+      {
+        "index": 179,
+        "id": "NATIONAL_DEX_MAREEP",
+        "en": "WOOL",
+        "pt_br": "LÃ"
+      },
+      {
+        "index": 180,
+        "id": "NATIONAL_DEX_FLAAFFY",
+        "en": "WOOL",
+        "pt_br": "LÃ"
+      },
+      {
+        "index": 181,
+        "id": "NATIONAL_DEX_AMPHAROS",
+        "en": "LIGHT",
+        "pt_br": "LUZ"
+      },
+      {
+        "index": 182,
+        "id": "NATIONAL_DEX_BELLOSSOM",
+        "en": "FLOWER",
+        "pt_br": "FLOR"
+      },
+      {
+        "index": 183,
+        "id": "NATIONAL_DEX_MARILL",
+        "en": "AQUA MOUSE",
+        "pt_br": "RATO ÁGUA"
+      },
+      {
+        "index": 184,
+        "id": "NATIONAL_DEX_AZUMARILL",
+        "en": "AQUA RABBIT",
+        "pt_br": "COELHO ÁGUA"
+      },
+      {
+        "index": 185,
+        "id": "NATIONAL_DEX_SUDOWOODO",
+        "en": "IMITATION",
+        "pt_br": "IMITAÇÃO"
+      },
+      {
+        "index": 186,
+        "id": "NATIONAL_DEX_POLITOED",
+        "en": "FROG",
+        "pt_br": "SAPO"
+      },
+      {
+        "index": 187,
+        "id": "NATIONAL_DEX_HOPPIP",
+        "en": "COTTONWEED",
+        "pt_br": "ALGODÃO"
+      },
+      {
+        "index": 188,
+        "id": "NATIONAL_DEX_SKIPLOOM",
+        "en": "COTTONWEED",
+        "pt_br": "ALGODÃO"
+      },
+      {
+        "index": 189,
+        "id": "NATIONAL_DEX_JUMPLUFF",
+        "en": "COTTONWEED",
+        "pt_br": "ALGODÃO"
+      },
+      {
+        "index": 190,
+        "id": "NATIONAL_DEX_AIPOM",
+        "en": "LONG TAIL",
+        "pt_br": "CAUDA LONGA"
+      },
+      {
+        "index": 191,
+        "id": "NATIONAL_DEX_SUNKERN",
+        "en": "SEED",
+        "pt_br": "SEMENTE"
+      },
+      {
+        "index": 192,
+        "id": "NATIONAL_DEX_SUNFLORA",
+        "en": "SUN",
+        "pt_br": "SOL"
+      },
+      {
+        "index": 193,
+        "id": "NATIONAL_DEX_YANMA",
+        "en": "CLEAR WING",
+        "pt_br": "ASA LIMPA"
+      },
+      {
+        "index": 194,
+        "id": "NATIONAL_DEX_WOOPER",
+        "en": "WATER FISH",
+        "pt_br": "PEIXE ÁGUA"
+      },
+      {
+        "index": 195,
+        "id": "NATIONAL_DEX_QUAGSIRE",
+        "en": "WATER FISH",
+        "pt_br": "PEIXE ÁGUA"
+      },
+      {
+        "index": 196,
+        "id": "NATIONAL_DEX_ESPEON",
+        "en": "SUN",
+        "pt_br": "SOL"
+      },
+      {
+        "index": 197,
+        "id": "NATIONAL_DEX_UMBREON",
+        "en": "MOONLIGHT",
+        "pt_br": "LUAR"
+      },
+      {
+        "index": 198,
+        "id": "NATIONAL_DEX_MURKROW",
+        "en": "DARKNESS",
+        "pt_br": "ESCURIDÃO"
+      },
+      {
+        "index": 199,
+        "id": "NATIONAL_DEX_SLOWKING",
+        "en": "ROYAL",
+        "pt_br": "REAL"
+      },
+      {
+        "index": 200,
+        "id": "NATIONAL_DEX_MISDREAVUS",
+        "en": "SCREECH",
+        "pt_br": "GUINCHO"
+      },
+      {
+        "index": 201,
+        "id": "NATIONAL_DEX_UNOWN",
+        "en": "SYMBOL",
+        "pt_br": "SÍMBOLO"
+      },
+      {
+        "index": 202,
+        "id": "NATIONAL_DEX_WOBBUFFET",
+        "en": "PATIENT",
+        "pt_br": "PACIENTE"
+      },
+      {
+        "index": 203,
+        "id": "NATIONAL_DEX_GIRAFARIG",
+        "en": "LONG NECK",
+        "pt_br": "PESCOÇUDO"
+      },
+      {
+        "index": 204,
+        "id": "NATIONAL_DEX_PINECO",
+        "en": "BAGWORM",
+        "pt_br": "BICHO-CESTO"
+      },
+      {
+        "index": 205,
+        "id": "NATIONAL_DEX_FORRETRESS",
+        "en": "BAGWORM",
+        "pt_br": "BICHO-CESTO"
+      },
+      {
+        "index": 206,
+        "id": "NATIONAL_DEX_DUNSPARCE",
+        "en": "LAND SNAKE",
+        "pt_br": "COBRA TERRA"
+      },
+      {
+        "index": 207,
+        "id": "NATIONAL_DEX_GLIGAR",
+        "en": "FLYSCORPION",
+        "pt_br": "ESCORP. VOA"
+      },
+      {
+        "index": 208,
+        "id": "NATIONAL_DEX_STEELIX",
+        "en": "IRON SNAKE",
+        "pt_br": "COBRA FERRO"
+      },
+      {
+        "index": 209,
+        "id": "NATIONAL_DEX_SNUBBULL",
+        "en": "FAIRY",
+        "pt_br": "FADA"
+      },
+      {
+        "index": 210,
+        "id": "NATIONAL_DEX_GRANBULL",
+        "en": "FAIRY",
+        "pt_br": "FADA"
+      },
+      {
+        "index": 211,
+        "id": "NATIONAL_DEX_QWILFISH",
+        "en": "BALLOON",
+        "pt_br": "BALÃO"
+      },
+      {
+        "index": 212,
+        "id": "NATIONAL_DEX_SCIZOR",
+        "en": "PINCER",
+        "pt_br": "PINÇA"
+      },
+      {
+        "index": 213,
+        "id": "NATIONAL_DEX_SHUCKLE",
+        "en": "MOLD",
+        "pt_br": "MOFO"
+      },
+      {
+        "index": 214,
+        "id": "NATIONAL_DEX_HERACROSS",
+        "en": "SINGLE HORN",
+        "pt_br": "UNICÓRNIO"
+      },
+      {
+        "index": 215,
+        "id": "NATIONAL_DEX_SNEASEL",
+        "en": "SHARP CLAW",
+        "pt_br": "GARRA AFIAD"
+      },
+      {
+        "index": 216,
+        "id": "NATIONAL_DEX_TEDDIURSA",
+        "en": "LITTLE BEAR",
+        "pt_br": "URSINHO"
+      },
+      {
+        "index": 217,
+        "id": "NATIONAL_DEX_URSARING",
+        "en": "HIBERNATOR",
+        "pt_br": "HIBERNADOR"
+      },
+      {
+        "index": 218,
+        "id": "NATIONAL_DEX_SLUGMA",
+        "en": "LAVA",
+        "pt_br": "LAVA"
+      },
+      {
+        "index": 219,
+        "id": "NATIONAL_DEX_MAGCARGO",
+        "en": "LAVA",
+        "pt_br": "LAVA"
+      },
+      {
+        "index": 220,
+        "id": "NATIONAL_DEX_SWINUB",
+        "en": "PIG",
+        "pt_br": "PORCO"
+      },
+      {
+        "index": 221,
+        "id": "NATIONAL_DEX_PILOSWINE",
+        "en": "SWINE",
+        "pt_br": "SUÍNO"
+      },
+      {
+        "index": 222,
+        "id": "NATIONAL_DEX_CORSOLA",
+        "en": "CORAL",
+        "pt_br": "CORAL"
+      },
+      {
+        "index": 223,
+        "id": "NATIONAL_DEX_REMORAID",
+        "en": "JET",
+        "pt_br": "JATO"
+      },
+      {
+        "index": 224,
+        "id": "NATIONAL_DEX_OCTILLERY",
+        "en": "JET",
+        "pt_br": "JATO"
+      },
+      {
+        "index": 225,
+        "id": "NATIONAL_DEX_DELIBIRD",
+        "en": "DELIVERY",
+        "pt_br": "ENTREGA"
+      },
+      {
+        "index": 226,
+        "id": "NATIONAL_DEX_MANTINE",
+        "en": "KITE",
+        "pt_br": "PIPA"
+      },
+      {
+        "index": 227,
+        "id": "NATIONAL_DEX_SKARMORY",
+        "en": "ARMOR BIRD",
+        "pt_br": "AVE ARMAD."
+      },
+      {
+        "index": 228,
+        "id": "NATIONAL_DEX_HOUNDOUR",
+        "en": "DARK",
+        "pt_br": "SOMBRIO"
+      },
+      {
+        "index": 229,
+        "id": "NATIONAL_DEX_HOUNDOOM",
+        "en": "DARK",
+        "pt_br": "SOMBRIO"
+      },
+      {
+        "index": 230,
+        "id": "NATIONAL_DEX_KINGDRA",
+        "en": "DRAGON",
+        "pt_br": "DRAGÃO"
+      },
+      {
+        "index": 231,
+        "id": "NATIONAL_DEX_PHANPY",
+        "en": "LONG NOSE",
+        "pt_br": "NARIGUDO"
+      },
+      {
+        "index": 232,
+        "id": "NATIONAL_DEX_DONPHAN",
+        "en": "ARMOR",
+        "pt_br": "ARMADURA"
+      },
+      {
+        "index": 233,
+        "id": "NATIONAL_DEX_PORYGON2",
+        "en": "VIRTUAL",
+        "pt_br": "VIRTUAL"
+      },
+      {
+        "index": 234,
+        "id": "NATIONAL_DEX_STANTLER",
+        "en": "BIG HORN",
+        "pt_br": "CHIFRÃO"
+      },
+      {
+        "index": 235,
+        "id": "NATIONAL_DEX_SMEARGLE",
+        "en": "PAINTER",
+        "pt_br": "PINTOR"
+      },
+      {
+        "index": 236,
+        "id": "NATIONAL_DEX_TYROGUE",
+        "en": "SCUFFLE",
+        "pt_br": "BRIGA"
+      },
+      {
+        "index": 237,
+        "id": "NATIONAL_DEX_HITMONTOP",
+        "en": "HANDSTAND",
+        "pt_br": "PLANT. BAN."
+      },
+      {
+        "index": 238,
+        "id": "NATIONAL_DEX_SMOOCHUM",
+        "en": "KISS",
+        "pt_br": "BEIJO"
+      },
+      {
+        "index": 239,
+        "id": "NATIONAL_DEX_ELEKID",
+        "en": "ELECTRIC",
+        "pt_br": "ELÉTRICO"
+      },
+      {
+        "index": 240,
+        "id": "NATIONAL_DEX_MAGBY",
+        "en": "LIVE COAL",
+        "pt_br": "BRASA VIVA"
+      },
+      {
+        "index": 241,
+        "id": "NATIONAL_DEX_MILTANK",
+        "en": "MILK COW",
+        "pt_br": "VACA LEITE"
+      },
+      {
+        "index": 242,
+        "id": "NATIONAL_DEX_BLISSEY",
+        "en": "HAPPINESS",
+        "pt_br": "FELICIDADE"
+      },
+      {
+        "index": 243,
+        "id": "NATIONAL_DEX_RAIKOU",
+        "en": "THUNDER",
+        "pt_br": "TROVÃO"
+      },
+      {
+        "index": 244,
+        "id": "NATIONAL_DEX_ENTEI",
+        "en": "VOLCANO",
+        "pt_br": "VULCÃO"
+      },
+      {
+        "index": 245,
+        "id": "NATIONAL_DEX_SUICUNE",
+        "en": "AURORA",
+        "pt_br": "AURORA"
+      },
+      {
+        "index": 246,
+        "id": "NATIONAL_DEX_LARVITAR",
+        "en": "ROCK SKIN",
+        "pt_br": "PELE ROCHA"
+      },
+      {
+        "index": 247,
+        "id": "NATIONAL_DEX_PUPITAR",
+        "en": "HARD SHELL",
+        "pt_br": "CASCO DURO"
+      },
+      {
+        "index": 248,
+        "id": "NATIONAL_DEX_TYRANITAR",
+        "en": "ARMOR",
+        "pt_br": "ARMADURA"
+      },
+      {
+        "index": 249,
+        "id": "NATIONAL_DEX_LUGIA",
+        "en": "DIVING",
+        "pt_br": "MERGULHO"
+      },
+      {
+        "index": 250,
+        "id": "NATIONAL_DEX_HO_OH",
+        "en": "RAINBOW",
+        "pt_br": "ARCO-ÍRIS"
+      },
+      {
+        "index": 251,
+        "id": "NATIONAL_DEX_CELEBI",
+        "en": "TIME TRAVEL",
+        "pt_br": "VIAJ. TEMPO"
+      },
+      {
+        "index": 252,
+        "id": "NATIONAL_DEX_TREECKO",
+        "en": "WOOD GECKO",
+        "pt_br": "LAGARTIXA"
+      },
+      {
+        "index": 253,
+        "id": "NATIONAL_DEX_GROVYLE",
+        "en": "WOOD GECKO",
+        "pt_br": "LAGARTIXA"
+      },
+      {
+        "index": 254,
+        "id": "NATIONAL_DEX_SCEPTILE",
+        "en": "FOREST",
+        "pt_br": "FLORESTA"
+      },
+      {
+        "index": 255,
+        "id": "NATIONAL_DEX_TORCHIC",
+        "en": "CHICK",
+        "pt_br": "PINTINHO"
+      },
+      {
+        "index": 256,
+        "id": "NATIONAL_DEX_COMBUSKEN",
+        "en": "YOUNG FOWL",
+        "pt_br": "FRANGUINHO"
+      },
+      {
+        "index": 257,
+        "id": "NATIONAL_DEX_BLAZIKEN",
+        "en": "BLAZE",
+        "pt_br": "CHAMA"
+      },
+      {
+        "index": 258,
+        "id": "NATIONAL_DEX_MUDKIP",
+        "en": "MUD FISH",
+        "pt_br": "PEIXE LAMA"
+      },
+      {
+        "index": 259,
+        "id": "NATIONAL_DEX_MARSHTOMP",
+        "en": "MUD FISH",
+        "pt_br": "PEIXE LAMA"
+      },
+      {
+        "index": 260,
+        "id": "NATIONAL_DEX_SWAMPERT",
+        "en": "MUD FISH",
+        "pt_br": "PEIXE LAMA"
+      },
+      {
+        "index": 261,
+        "id": "NATIONAL_DEX_POOCHYENA",
+        "en": "BITE",
+        "pt_br": "MORDIDA"
+      },
+      {
+        "index": 262,
+        "id": "NATIONAL_DEX_MIGHTYENA",
+        "en": "BITE",
+        "pt_br": "MORDIDA"
+      },
+      {
+        "index": 263,
+        "id": "NATIONAL_DEX_ZIGZAGOON",
+        "en": "TINYRACCOON",
+        "pt_br": "GUAXINIM"
+      },
+      {
+        "index": 264,
+        "id": "NATIONAL_DEX_LINOONE",
+        "en": "RUSHING",
+        "pt_br": "APRESSADO"
+      },
+      {
+        "index": 265,
+        "id": "NATIONAL_DEX_WURMPLE",
+        "en": "WORM",
+        "pt_br": "MINHOCA"
+      },
+      {
+        "index": 266,
+        "id": "NATIONAL_DEX_SILCOON",
+        "en": "COCOON",
+        "pt_br": "CASULO"
+      },
+      {
+        "index": 267,
+        "id": "NATIONAL_DEX_BEAUTIFLY",
+        "en": "BUTTERFLY",
+        "pt_br": "BORBOLETA"
+      },
+      {
+        "index": 268,
+        "id": "NATIONAL_DEX_CASCOON",
+        "en": "COCOON",
+        "pt_br": "CASULO"
+      },
+      {
+        "index": 269,
+        "id": "NATIONAL_DEX_DUSTOX",
+        "en": "POISON MOTH",
+        "pt_br": "MARIP. VEN."
+      },
+      {
+        "index": 270,
+        "id": "NATIONAL_DEX_LOTAD",
+        "en": "WATER WEED",
+        "pt_br": "PLANTA ÁG."
+      },
+      {
+        "index": 271,
+        "id": "NATIONAL_DEX_LOMBRE",
+        "en": "JOLLY",
+        "pt_br": "ALEGRE"
+      },
+      {
+        "index": 272,
+        "id": "NATIONAL_DEX_LUDICOLO",
+        "en": "CAREFREE",
+        "pt_br": "DESPREOCUP."
+      },
+      {
+        "index": 273,
+        "id": "NATIONAL_DEX_SEEDOT",
+        "en": "ACORN",
+        "pt_br": "BOLOTA"
+      },
+      {
+        "index": 274,
+        "id": "NATIONAL_DEX_NUZLEAF",
+        "en": "WILY",
+        "pt_br": "ASTUTO"
+      },
+      {
+        "index": 275,
+        "id": "NATIONAL_DEX_SHIFTRY",
+        "en": "WICKED",
+        "pt_br": "PERVERSO"
+      },
+      {
+        "index": 276,
+        "id": "NATIONAL_DEX_TAILLOW",
+        "en": "TINYSWALLOW",
+        "pt_br": "ANDORINH."
+      },
+      {
+        "index": 277,
+        "id": "NATIONAL_DEX_SWELLOW",
+        "en": "SWALLOW",
+        "pt_br": "ANDORINHA"
+      },
+      {
+        "index": 278,
+        "id": "NATIONAL_DEX_WINGULL",
+        "en": "SEAGULL",
+        "pt_br": "GAIVOTA"
+      },
+      {
+        "index": 279,
+        "id": "NATIONAL_DEX_PELIPPER",
+        "en": "WATER BIRD",
+        "pt_br": "AVE AQUÁT."
+      },
+      {
+        "index": 280,
+        "id": "NATIONAL_DEX_RALTS",
+        "en": "FEELING",
+        "pt_br": "SENTIMENTO"
+      },
+      {
+        "index": 281,
+        "id": "NATIONAL_DEX_KIRLIA",
+        "en": "EMOTION",
+        "pt_br": "EMOÇÃO"
+      },
+      {
+        "index": 282,
+        "id": "NATIONAL_DEX_GARDEVOIR",
+        "en": "EMBRACE",
+        "pt_br": "ABRAÇO"
+      },
+      {
+        "index": 283,
+        "id": "NATIONAL_DEX_SURSKIT",
+        "en": "POND SKATER",
+        "pt_br": "PATINADOR"
+      },
+      {
+        "index": 284,
+        "id": "NATIONAL_DEX_MASQUERAIN",
+        "en": "EYEBALL",
+        "pt_br": "OLHO"
+      },
+      {
+        "index": 285,
+        "id": "NATIONAL_DEX_SHROOMISH",
+        "en": "MUSHROOM",
+        "pt_br": "COGUMELO"
+      },
+      {
+        "index": 286,
+        "id": "NATIONAL_DEX_BRELOOM",
+        "en": "MUSHROOM",
+        "pt_br": "COGUMELO"
+      },
+      {
+        "index": 287,
+        "id": "NATIONAL_DEX_SLAKOTH",
+        "en": "SLACKER",
+        "pt_br": "FOLGADO"
+      },
+      {
+        "index": 288,
+        "id": "NATIONAL_DEX_VIGOROTH",
+        "en": "WILD MONKEY",
+        "pt_br": "MACACO SELV"
+      },
+      {
+        "index": 289,
+        "id": "NATIONAL_DEX_SLAKING",
+        "en": "LAZY",
+        "pt_br": "PREGUIÇOSO"
+      },
+      {
+        "index": 290,
+        "id": "NATIONAL_DEX_NINCADA",
+        "en": "TRAINEE",
+        "pt_br": "APRENDIZ"
+      },
+      {
+        "index": 291,
+        "id": "NATIONAL_DEX_NINJASK",
+        "en": "NINJA",
+        "pt_br": "NINJA"
+      },
+      {
+        "index": 292,
+        "id": "NATIONAL_DEX_SHEDINJA",
+        "en": "SHED",
+        "pt_br": "CASCA"
+      },
+      {
+        "index": 293,
+        "id": "NATIONAL_DEX_WHISMUR",
+        "en": "WHISPER",
+        "pt_br": "SUSSURRO"
+      },
+      {
+        "index": 294,
+        "id": "NATIONAL_DEX_LOUDRED",
+        "en": "BIG VOICE",
+        "pt_br": "VOZ ALTA"
+      },
+      {
+        "index": 295,
+        "id": "NATIONAL_DEX_EXPLOUD",
+        "en": "LOUD NOISE",
+        "pt_br": "BARULHO"
+      },
+      {
+        "index": 296,
+        "id": "NATIONAL_DEX_MAKUHITA",
+        "en": "GUTS",
+        "pt_br": "CORAGEM"
+      },
+      {
+        "index": 297,
+        "id": "NATIONAL_DEX_HARIYAMA",
+        "en": "ARM THRUST",
+        "pt_br": "EMPURRÃO"
+      },
+      {
+        "index": 298,
+        "id": "NATIONAL_DEX_AZURILL",
+        "en": "POLKA DOT",
+        "pt_br": "BOLINHAS"
+      },
+      {
+        "index": 299,
+        "id": "NATIONAL_DEX_NOSEPASS",
+        "en": "COMPASS",
+        "pt_br": "BÚSSOLA"
+      },
+      {
+        "index": 300,
+        "id": "NATIONAL_DEX_SKITTY",
+        "en": "KITTEN",
+        "pt_br": "GATINHO"
+      },
+      {
+        "index": 301,
+        "id": "NATIONAL_DEX_DELCATTY",
+        "en": "PRIM",
+        "pt_br": "ELEGÂNCIA"
+      },
+      {
+        "index": 302,
+        "id": "NATIONAL_DEX_SABLEYE",
+        "en": "DARKNESS",
+        "pt_br": "ESCURIDÃO"
+      },
+      {
+        "index": 303,
+        "id": "NATIONAL_DEX_MAWILE",
+        "en": "DECEIVER",
+        "pt_br": "ENGANO"
+      },
+      {
+        "index": 304,
+        "id": "NATIONAL_DEX_ARON",
+        "en": "IRON ARMOR",
+        "pt_br": "ARMAD. FER."
+      },
+      {
+        "index": 305,
+        "id": "NATIONAL_DEX_LAIRON",
+        "en": "IRON ARMOR",
+        "pt_br": "ARMAD. FER."
+      },
+      {
+        "index": 306,
+        "id": "NATIONAL_DEX_AGGRON",
+        "en": "IRON ARMOR",
+        "pt_br": "ARMAD. FER."
+      },
+      {
+        "index": 307,
+        "id": "NATIONAL_DEX_MEDITITE",
+        "en": "MEDITATE",
+        "pt_br": "MEDITAÇÃO"
+      },
+      {
+        "index": 308,
+        "id": "NATIONAL_DEX_MEDICHAM",
+        "en": "MEDITATE",
+        "pt_br": "MEDITAÇÃO"
+      },
+      {
+        "index": 309,
+        "id": "NATIONAL_DEX_ELECTRIKE",
+        "en": "LIGHTNING",
+        "pt_br": "RELÂMPAGO"
+      },
+      {
+        "index": 310,
+        "id": "NATIONAL_DEX_MANECTRIC",
+        "en": "DISCHARGE",
+        "pt_br": "DESCARGA"
+      },
+      {
+        "index": 311,
+        "id": "NATIONAL_DEX_PLUSLE",
+        "en": "CHEERING",
+        "pt_br": "TORCIDA"
+      },
+      {
+        "index": 312,
+        "id": "NATIONAL_DEX_MINUN",
+        "en": "CHEERING",
+        "pt_br": "TORCIDA"
+      },
+      {
+        "index": 313,
+        "id": "NATIONAL_DEX_VOLBEAT",
+        "en": "FIREFLY",
+        "pt_br": "VAGA-LUME"
+      },
+      {
+        "index": 314,
+        "id": "NATIONAL_DEX_ILLUMISE",
+        "en": "FIREFLY",
+        "pt_br": "VAGA-LUME"
+      },
+      {
+        "index": 315,
+        "id": "NATIONAL_DEX_ROSELIA",
+        "en": "THORN",
+        "pt_br": "ESPINHO"
+      },
+      {
+        "index": 316,
+        "id": "NATIONAL_DEX_GULPIN",
+        "en": "STOMACH",
+        "pt_br": "ESTÔMAGO"
+      },
+      {
+        "index": 317,
+        "id": "NATIONAL_DEX_SWALOT",
+        "en": "POISON BAG",
+        "pt_br": "BOLSA VEN."
+      },
+      {
+        "index": 318,
+        "id": "NATIONAL_DEX_CARVANHA",
+        "en": "SAVAGE",
+        "pt_br": "SELVAGEM"
+      },
+      {
+        "index": 319,
+        "id": "NATIONAL_DEX_SHARPEDO",
+        "en": "BRUTAL",
+        "pt_br": "BRUTAL"
+      },
+      {
+        "index": 320,
+        "id": "NATIONAL_DEX_WAILMER",
+        "en": "BALL WHALE",
+        "pt_br": "BALEIA BOLA"
+      },
+      {
+        "index": 321,
+        "id": "NATIONAL_DEX_WAILORD",
+        "en": "FLOAT WHALE",
+        "pt_br": "BALEIA BOIA"
+      },
+      {
+        "index": 322,
+        "id": "NATIONAL_DEX_NUMEL",
+        "en": "NUMB",
+        "pt_br": "DORMENTE"
+      },
+      {
+        "index": 323,
+        "id": "NATIONAL_DEX_CAMERUPT",
+        "en": "ERUPTION",
+        "pt_br": "ERUPÇÃO"
+      },
+      {
+        "index": 324,
+        "id": "NATIONAL_DEX_TORKOAL",
+        "en": "COAL",
+        "pt_br": "CARVÃO"
+      },
+      {
+        "index": 325,
+        "id": "NATIONAL_DEX_SPOINK",
+        "en": "BOUNCE",
+        "pt_br": "PULO"
+      },
+      {
+        "index": 326,
+        "id": "NATIONAL_DEX_GRUMPIG",
+        "en": "MANIPULATE",
+        "pt_br": "MANIPULADOR"
+      },
+      {
+        "index": 327,
+        "id": "NATIONAL_DEX_SPINDA",
+        "en": "SPOT PANDA",
+        "pt_br": "PANDA MANC."
+      },
+      {
+        "index": 328,
+        "id": "NATIONAL_DEX_TRAPINCH",
+        "en": "ANT PIT",
+        "pt_br": "FORMIGA"
+      },
+      {
+        "index": 329,
+        "id": "NATIONAL_DEX_VIBRAVA",
+        "en": "VIBRATION",
+        "pt_br": "VIBRAÇÃO"
+      },
+      {
+        "index": 330,
+        "id": "NATIONAL_DEX_FLYGON",
+        "en": "MYSTIC",
+        "pt_br": "MÍSTICO"
+      },
+      {
+        "index": 331,
+        "id": "NATIONAL_DEX_CACNEA",
+        "en": "CACTUS",
+        "pt_br": "CACTO"
+      },
+      {
+        "index": 332,
+        "id": "NATIONAL_DEX_CACTURNE",
+        "en": "SCARECROW",
+        "pt_br": "ESPANTALHO"
+      },
+      {
+        "index": 333,
+        "id": "NATIONAL_DEX_SWABLU",
+        "en": "COTTON BIRD",
+        "pt_br": "AVE ALGODÃO"
+      },
+      {
+        "index": 334,
+        "id": "NATIONAL_DEX_ALTARIA",
+        "en": "HUMMING",
+        "pt_br": "ZUMBIDO"
+      },
+      {
+        "index": 335,
+        "id": "NATIONAL_DEX_ZANGOOSE",
+        "en": "CAT FERRET",
+        "pt_br": "FURÃO GATO"
+      },
+      {
+        "index": 336,
+        "id": "NATIONAL_DEX_SEVIPER",
+        "en": "FANG SNAKE",
+        "pt_br": "COBRA PRESA"
+      },
+      {
+        "index": 337,
+        "id": "NATIONAL_DEX_LUNATONE",
+        "en": "METEORITE",
+        "pt_br": "METEORITO"
+      },
+      {
+        "index": 338,
+        "id": "NATIONAL_DEX_SOLROCK",
+        "en": "METEORITE",
+        "pt_br": "METEORITO"
+      },
+      {
+        "index": 339,
+        "id": "NATIONAL_DEX_BARBOACH",
+        "en": "WHISKERS",
+        "pt_br": "BIGODES"
+      },
+      {
+        "index": 340,
+        "id": "NATIONAL_DEX_WHISCASH",
+        "en": "WHISKERS",
+        "pt_br": "BIGODES"
+      },
+      {
+        "index": 341,
+        "id": "NATIONAL_DEX_CORPHISH",
+        "en": "RUFFIAN",
+        "pt_br": "RUFIÃO"
+      },
+      {
+        "index": 342,
+        "id": "NATIONAL_DEX_CRAWDAUNT",
+        "en": "ROGUE",
+        "pt_br": "LADINO"
+      },
+      {
+        "index": 343,
+        "id": "NATIONAL_DEX_BALTOY",
+        "en": "CLAY DOLL",
+        "pt_br": "BONECA BAR."
+      },
+      {
+        "index": 344,
+        "id": "NATIONAL_DEX_CLAYDOL",
+        "en": "CLAY DOLL",
+        "pt_br": "BONECA BAR."
+      },
+      {
+        "index": 345,
+        "id": "NATIONAL_DEX_LILEEP",
+        "en": "SEA LILY",
+        "pt_br": "LÍRIO MAR."
+      },
+      {
+        "index": 346,
+        "id": "NATIONAL_DEX_CRADILY",
+        "en": "BARNACLE",
+        "pt_br": "CRACA"
+      },
+      {
+        "index": 347,
+        "id": "NATIONAL_DEX_ANORITH",
+        "en": "OLD SHRIMP",
+        "pt_br": "CAMARÃO ANT"
+      },
+      {
+        "index": 348,
+        "id": "NATIONAL_DEX_ARMALDO",
+        "en": "PLATE",
+        "pt_br": "PLACA"
+      },
+      {
+        "index": 349,
+        "id": "NATIONAL_DEX_FEEBAS",
+        "en": "FISH",
+        "pt_br": "PEIXE"
+      },
+      {
+        "index": 350,
+        "id": "NATIONAL_DEX_MILOTIC",
+        "en": "TENDER",
+        "pt_br": "CARINHOSO"
+      },
+      {
+        "index": 351,
+        "id": "NATIONAL_DEX_CASTFORM",
+        "en": "WEATHER",
+        "pt_br": "CLIMA"
+      },
+      {
+        "index": 352,
+        "id": "NATIONAL_DEX_KECLEON",
+        "en": "COLOR SWAP",
+        "pt_br": "MUDA-COR"
+      },
+      {
+        "index": 353,
+        "id": "NATIONAL_DEX_SHUPPET",
+        "en": "PUPPET",
+        "pt_br": "FANTOCHE"
+      },
+      {
+        "index": 354,
+        "id": "NATIONAL_DEX_BANETTE",
+        "en": "MARIONETTE",
+        "pt_br": "MARIONETE"
+      },
+      {
+        "index": 355,
+        "id": "NATIONAL_DEX_DUSKULL",
+        "en": "REQUIEM",
+        "pt_br": "RÉQUIEM"
+      },
+      {
+        "index": 356,
+        "id": "NATIONAL_DEX_DUSCLOPS",
+        "en": "BECKON",
+        "pt_br": "ACENO"
+      },
+      {
+        "index": 357,
+        "id": "NATIONAL_DEX_TROPIUS",
+        "en": "FRUIT",
+        "pt_br": "FRUTA"
+      },
+      {
+        "index": 358,
+        "id": "NATIONAL_DEX_CHIMECHO",
+        "en": "WIND CHIME",
+        "pt_br": "SINO VENTO"
+      },
+      {
+        "index": 359,
+        "id": "NATIONAL_DEX_ABSOL",
+        "en": "DISASTER",
+        "pt_br": "DESASTRE"
+      },
+      {
+        "index": 360,
+        "id": "NATIONAL_DEX_WYNAUT",
+        "en": "BRIGHT",
+        "pt_br": "BRILHANTE"
+      },
+      {
+        "index": 361,
+        "id": "NATIONAL_DEX_SNORUNT",
+        "en": "SNOW HAT",
+        "pt_br": "CHAPÉU NEVE"
+      },
+      {
+        "index": 362,
+        "id": "NATIONAL_DEX_GLALIE",
+        "en": "FACE",
+        "pt_br": "ROSTO"
+      },
+      {
+        "index": 363,
+        "id": "NATIONAL_DEX_SPHEAL",
+        "en": "CLAP",
+        "pt_br": "PALMA"
+      },
+      {
+        "index": 364,
+        "id": "NATIONAL_DEX_SEALEO",
+        "en": "BALL ROLL",
+        "pt_br": "ROLA BOLA"
+      },
+      {
+        "index": 365,
+        "id": "NATIONAL_DEX_WALREIN",
+        "en": "ICE BREAK",
+        "pt_br": "QUEBRA GELO"
+      },
+      {
+        "index": 366,
+        "id": "NATIONAL_DEX_CLAMPERL",
+        "en": "BIVALVE",
+        "pt_br": "BIVALVE"
+      },
+      {
+        "index": 367,
+        "id": "NATIONAL_DEX_HUNTAIL",
+        "en": "DEEP SEA",
+        "pt_br": "MAR PROFUN."
+      },
+      {
+        "index": 368,
+        "id": "NATIONAL_DEX_GOREBYSS",
+        "en": "SOUTH SEA",
+        "pt_br": "MAR DO SUL"
+      },
+      {
+        "index": 369,
+        "id": "NATIONAL_DEX_RELICANTH",
+        "en": "LONGEVITY",
+        "pt_br": "LONGEVIDADE"
+      },
+      {
+        "index": 370,
+        "id": "NATIONAL_DEX_LUVDISC",
+        "en": "RENDEZVOUS",
+        "pt_br": "ENCONTRO"
+      },
+      {
+        "index": 371,
+        "id": "NATIONAL_DEX_BAGON",
+        "en": "ROCK HEAD",
+        "pt_br": "CAB. PEDRA"
+      },
+      {
+        "index": 372,
+        "id": "NATIONAL_DEX_SHELGON",
+        "en": "ENDURANCE",
+        "pt_br": "RESISTÊNCIA"
+      },
+      {
+        "index": 373,
+        "id": "NATIONAL_DEX_SALAMENCE",
+        "en": "DRAGON",
+        "pt_br": "DRAGÃO"
+      },
+      {
+        "index": 374,
+        "id": "NATIONAL_DEX_BELDUM",
+        "en": "IRON BALL",
+        "pt_br": "BOLA FERRO"
+      },
+      {
+        "index": 375,
+        "id": "NATIONAL_DEX_METANG",
+        "en": "IRON CLAW",
+        "pt_br": "GARRA FERRO"
+      },
+      {
+        "index": 376,
+        "id": "NATIONAL_DEX_METAGROSS",
+        "en": "IRON LEG",
+        "pt_br": "PERNA FERRO"
+      },
+      {
+        "index": 377,
+        "id": "NATIONAL_DEX_REGIROCK",
+        "en": "ROCK PEAK",
+        "pt_br": "PICO ROCHA"
+      },
+      {
+        "index": 378,
+        "id": "NATIONAL_DEX_REGICE",
+        "en": "ICEBERG",
+        "pt_br": "ICEBERG"
+      },
+      {
+        "index": 379,
+        "id": "NATIONAL_DEX_REGISTEEL",
+        "en": "IRON",
+        "pt_br": "FERRO"
+      },
+      {
+        "index": 380,
+        "id": "NATIONAL_DEX_LATIAS",
+        "en": "EON",
+        "pt_br": "ÉON"
+      },
+      {
+        "index": 381,
+        "id": "NATIONAL_DEX_LATIOS",
+        "en": "EON",
+        "pt_br": "ÉON"
+      },
+      {
+        "index": 382,
+        "id": "NATIONAL_DEX_KYOGRE",
+        "en": "SEA BASIN",
+        "pt_br": "BACIA MAR."
+      },
+      {
+        "index": 383,
+        "id": "NATIONAL_DEX_GROUDON",
+        "en": "CONTINENT",
+        "pt_br": "CONTINENTE"
+      },
+      {
+        "index": 384,
+        "id": "NATIONAL_DEX_RAYQUAZA",
+        "en": "SKY HIGH",
+        "pt_br": "CÉU ALTO"
+      },
+      {
+        "index": 385,
+        "id": "NATIONAL_DEX_JIRACHI",
+        "en": "WISH",
+        "pt_br": "DESEJO"
+      },
+      {
+        "index": 386,
+        "id": "NATIONAL_DEX_DEOXYS",
+        "en": "DNA",
+        "pt_br": "DNA"
+      }
+    ]
+  },
+  "gTrainers": {
+    "max_bytes": 12,
+    "entries": [
+      {
+        "index": 29,
+        "id": "TRAINER_LEADER_TATE_LIZA",
+        "en": "TATE&LIZA",
+        "pt_br": "TATE E LIZA"
+      },
+      {
+        "index": 351,
+        "id": "TRAINER_TEAM_ROCKET_GRUNT",
+        "en": "GRUNT",
+        "pt_br": "RECRUTA"
+      },
+      {
+        "index": 352,
+        "id": "TRAINER_TEAM_ROCKET_GRUNT_2",
+        "en": "GRUNT",
+        "pt_br": "RECRUTA"
+      },
+      {
+        "index": 353,
+        "id": "TRAINER_TEAM_ROCKET_GRUNT_3",
+        "en": "GRUNT",
+        "pt_br": "RECRUTA"
+      },
+      {
+        "index": 354,
+        "id": "TRAINER_TEAM_ROCKET_GRUNT_4",
+        "en": "GRUNT",
+        "pt_br": "RECRUTA"
+      },
+      {
+        "index": 355,
+        "id": "TRAINER_TEAM_ROCKET_GRUNT_5",
+        "en": "GRUNT",
+        "pt_br": "RECRUTA"
+      },
+      {
+        "index": 356,
+        "id": "TRAINER_TEAM_ROCKET_GRUNT_6",
+        "en": "GRUNT",
+        "pt_br": "RECRUTA"
+      },
+      {
+        "index": 357,
+        "id": "TRAINER_TEAM_ROCKET_GRUNT_7",
+        "en": "GRUNT",
+        "pt_br": "RECRUTA"
+      },
+      {
+        "index": 358,
+        "id": "TRAINER_TEAM_ROCKET_GRUNT_8",
+        "en": "GRUNT",
+        "pt_br": "RECRUTA"
+      },
+      {
+        "index": 359,
+        "id": "TRAINER_TEAM_ROCKET_GRUNT_9",
+        "en": "GRUNT",
+        "pt_br": "RECRUTA"
+      },
+      {
+        "index": 360,
+        "id": "TRAINER_TEAM_ROCKET_GRUNT_10",
+        "en": "GRUNT",
+        "pt_br": "RECRUTA"
+      },
+      {
+        "index": 361,
+        "id": "TRAINER_TEAM_ROCKET_GRUNT_11",
+        "en": "GRUNT",
+        "pt_br": "RECRUTA"
+      },
+      {
+        "index": 362,
+        "id": "TRAINER_TEAM_ROCKET_GRUNT_12",
+        "en": "GRUNT",
+        "pt_br": "RECRUTA"
+      },
+      {
+        "index": 363,
+        "id": "TRAINER_TEAM_ROCKET_GRUNT_13",
+        "en": "GRUNT",
+        "pt_br": "RECRUTA"
+      },
+      {
+        "index": 364,
+        "id": "TRAINER_TEAM_ROCKET_GRUNT_14",
+        "en": "GRUNT",
+        "pt_br": "RECRUTA"
+      },
+      {
+        "index": 365,
+        "id": "TRAINER_TEAM_ROCKET_GRUNT_15",
+        "en": "GRUNT",
+        "pt_br": "RECRUTA"
+      },
+      {
+        "index": 366,
+        "id": "TRAINER_TEAM_ROCKET_GRUNT_16",
+        "en": "GRUNT",
+        "pt_br": "RECRUTA"
+      },
+      {
+        "index": 367,
+        "id": "TRAINER_TEAM_ROCKET_GRUNT_17",
+        "en": "GRUNT",
+        "pt_br": "RECRUTA"
+      },
+      {
+        "index": 368,
+        "id": "TRAINER_TEAM_ROCKET_GRUNT_18",
+        "en": "GRUNT",
+        "pt_br": "RECRUTA"
+      },
+      {
+        "index": 369,
+        "id": "TRAINER_TEAM_ROCKET_GRUNT_19",
+        "en": "GRUNT",
+        "pt_br": "RECRUTA"
+      },
+      {
+        "index": 370,
+        "id": "TRAINER_TEAM_ROCKET_GRUNT_20",
+        "en": "GRUNT",
+        "pt_br": "RECRUTA"
+      },
+      {
+        "index": 371,
+        "id": "TRAINER_TEAM_ROCKET_GRUNT_21",
+        "en": "GRUNT",
+        "pt_br": "RECRUTA"
+      },
+      {
+        "index": 372,
+        "id": "TRAINER_TEAM_ROCKET_GRUNT_22",
+        "en": "GRUNT",
+        "pt_br": "RECRUTA"
+      },
+      {
+        "index": 373,
+        "id": "TRAINER_TEAM_ROCKET_GRUNT_23",
+        "en": "GRUNT",
+        "pt_br": "RECRUTA"
+      },
+      {
+        "index": 374,
+        "id": "TRAINER_TEAM_ROCKET_GRUNT_24",
+        "en": "GRUNT",
+        "pt_br": "RECRUTA"
+      },
+      {
+        "index": 375,
+        "id": "TRAINER_TEAM_ROCKET_GRUNT_25",
+        "en": "GRUNT",
+        "pt_br": "RECRUTA"
+      },
+      {
+        "index": 376,
+        "id": "TRAINER_TEAM_ROCKET_GRUNT_26",
+        "en": "GRUNT",
+        "pt_br": "RECRUTA"
+      },
+      {
+        "index": 377,
+        "id": "TRAINER_TEAM_ROCKET_GRUNT_27",
+        "en": "GRUNT",
+        "pt_br": "RECRUTA"
+      },
+      {
+        "index": 378,
+        "id": "TRAINER_TEAM_ROCKET_GRUNT_28",
+        "en": "GRUNT",
+        "pt_br": "RECRUTA"
+      },
+      {
+        "index": 379,
+        "id": "TRAINER_TEAM_ROCKET_GRUNT_29",
+        "en": "GRUNT",
+        "pt_br": "RECRUTA"
+      },
+      {
+        "index": 380,
+        "id": "TRAINER_TEAM_ROCKET_GRUNT_30",
+        "en": "GRUNT",
+        "pt_br": "RECRUTA"
+      },
+      {
+        "index": 381,
+        "id": "TRAINER_TEAM_ROCKET_GRUNT_31",
+        "en": "GRUNT",
+        "pt_br": "RECRUTA"
+      },
+      {
+        "index": 382,
+        "id": "TRAINER_TEAM_ROCKET_GRUNT_32",
+        "en": "GRUNT",
+        "pt_br": "RECRUTA"
+      },
+      {
+        "index": 383,
+        "id": "TRAINER_TEAM_ROCKET_GRUNT_33",
+        "en": "GRUNT",
+        "pt_br": "RECRUTA"
+      },
+      {
+        "index": 384,
+        "id": "TRAINER_TEAM_ROCKET_GRUNT_34",
+        "en": "GRUNT",
+        "pt_br": "RECRUTA"
+      },
+      {
+        "index": 385,
+        "id": "TRAINER_TEAM_ROCKET_GRUNT_35",
+        "en": "GRUNT",
+        "pt_br": "RECRUTA"
+      },
+      {
+        "index": 386,
+        "id": "TRAINER_TEAM_ROCKET_GRUNT_36",
+        "en": "GRUNT",
+        "pt_br": "RECRUTA"
+      },
+      {
+        "index": 387,
+        "id": "TRAINER_TEAM_ROCKET_GRUNT_37",
+        "en": "GRUNT",
+        "pt_br": "RECRUTA"
+      },
+      {
+        "index": 388,
+        "id": "TRAINER_TEAM_ROCKET_GRUNT_38",
+        "en": "GRUNT",
+        "pt_br": "RECRUTA"
+      },
+      {
+        "index": 389,
+        "id": "TRAINER_TEAM_ROCKET_GRUNT_39",
+        "en": "GRUNT",
+        "pt_br": "RECRUTA"
+      },
+      {
+        "index": 390,
+        "id": "TRAINER_TEAM_ROCKET_GRUNT_40",
+        "en": "GRUNT",
+        "pt_br": "RECRUTA"
+      },
+      {
+        "index": 391,
+        "id": "TRAINER_TEAM_ROCKET_GRUNT_41",
+        "en": "GRUNT",
+        "pt_br": "RECRUTA"
+      },
+      {
+        "index": 416,
+        "id": "TRAINER_LEADER_LT_SURGE",
+        "en": "LT. SURGE",
+        "pt_br": "TEN. SURGE"
+      },
+      {
+        "index": 484,
+        "id": "TRAINER_TWINS_ELI_ANNE",
+        "en": "ELI & ANNE",
+        "pt_br": "ELI E ANNE"
+      },
+      {
+        "index": 485,
+        "id": "TRAINER_COOL_COUPLE_RAY_TYRA",
+        "en": "RAY & TYRA",
+        "pt_br": "RAY E TYRA"
+      },
+      {
+        "index": 486,
+        "id": "TRAINER_YOUNG_COUPLE_GIA_JES",
+        "en": "GIA & JES",
+        "pt_br": "GIA E JES"
+      },
+      {
+        "index": 487,
+        "id": "TRAINER_TWINS_KIRI_JAN",
+        "en": "KIRI & JAN",
+        "pt_br": "KIRI E JAN"
+      },
+      {
+        "index": 488,
+        "id": "TRAINER_CRUSH_KIN_RON_MYA",
+        "en": "RON & MYA",
+        "pt_br": "RON E MYA"
+      },
+      {
+        "index": 489,
+        "id": "TRAINER_YOUNG_COUPLE_LEA_JED",
+        "en": "LEA & JED",
+        "pt_br": "LEA E JED"
+      },
+      {
+        "index": 490,
+        "id": "TRAINER_SIS_AND_BRO_LIA_LUC",
+        "en": "LIA & LUC",
+        "pt_br": "LIA E LUC"
+      },
+      {
+        "index": 491,
+        "id": "TRAINER_SIS_AND_BRO_LIL_IAN",
+        "en": "LIL & IAN",
+        "pt_br": "LIL E IAN"
+      },
+      {
+        "index": 511,
+        "id": "TRAINER_PKMN_PROF_PROF_OAK",
+        "en": "PROF. OAK",
+        "pt_br": "PROF.CARV."
+      },
+      {
+        "index": 516,
+        "id": "TRAINER_TEAM_ROCKET_GRUNT_42",
+        "en": "GRUNT",
+        "pt_br": "RECRUTA"
+      },
+      {
+        "index": 533,
+        "id": "TRAINER_TWINS_ELI_ANNE_2",
+        "en": "ELI & ANNE",
+        "pt_br": "ELI E ANNE"
+      },
+      {
+        "index": 537,
+        "id": "TRAINER_TEAM_ROCKET_GRUNT_43",
+        "en": "GRUNT",
+        "pt_br": "RECRUTA"
+      },
+      {
+        "index": 538,
+        "id": "TRAINER_TEAM_ROCKET_GRUNT_44",
+        "en": "GRUNT",
+        "pt_br": "RECRUTA"
+      },
+      {
+        "index": 539,
+        "id": "TRAINER_TEAM_ROCKET_GRUNT_45",
+        "en": "GRUNT",
+        "pt_br": "RECRUTA"
+      },
+      {
+        "index": 540,
+        "id": "TRAINER_TEAM_ROCKET_GRUNT_46",
+        "en": "GRUNT",
+        "pt_br": "RECRUTA"
+      },
+      {
+        "index": 541,
+        "id": "TRAINER_TEAM_ROCKET_GRUNT_47",
+        "en": "GRUNT",
+        "pt_br": "RECRUTA"
+      },
+      {
+        "index": 542,
+        "id": "TRAINER_TEAM_ROCKET_GRUNT_48",
+        "en": "GRUNT",
+        "pt_br": "RECRUTA"
+      },
+      {
+        "index": 557,
+        "id": "TRAINER_CRUSH_KIN_MIK_KIA",
+        "en": "MIK & KIA",
+        "pt_br": "MIK E KIA"
+      },
+      {
+        "index": 560,
+        "id": "TRAINER_TWINS_JOY_MEG",
+        "en": "JOY & MEG",
+        "pt_br": "JOY E MEG"
+      },
+      {
+        "index": 567,
+        "id": "TRAINER_TEAM_ROCKET_GRUNT_49",
+        "en": "GRUNT",
+        "pt_br": "RECRUTA"
+      },
+      {
+        "index": 568,
+        "id": "TRAINER_TEAM_ROCKET_GRUNT_50",
+        "en": "GRUNT",
+        "pt_br": "RECRUTA"
+      },
+      {
+        "index": 569,
+        "id": "TRAINER_TEAM_ROCKET_GRUNT_51",
+        "en": "GRUNT",
+        "pt_br": "RECRUTA"
+      },
+      {
+        "index": 576,
+        "id": "TRAINER_SIS_AND_BRO_AVA_GEB",
+        "en": "AVA & GEB",
+        "pt_br": "AVA E GEB"
+      },
+      {
+        "index": 580,
+        "id": "TRAINER_TWINS_MIU_MIA",
+        "en": "MIU & MIA",
+        "pt_br": "MIU E MIA"
+      },
+      {
+        "index": 589,
+        "id": "TRAINER_YOUNG_COUPLE_EVE_JON",
+        "en": "EVE & JON",
+        "pt_br": "EVE E JON"
+      },
+      {
+        "index": 601,
+        "id": "TRAINER_COOL_COUPLE_LEX_NYA",
+        "en": "LEX & NYA",
+        "pt_br": "LEX E NYA"
+      },
+      {
+        "index": 672,
+        "id": "TRAINER_CRUSH_KIN_RON_MYA_2",
+        "en": "RON & MYA",
+        "pt_br": "RON E MYA"
+      },
+      {
+        "index": 673,
+        "id": "TRAINER_CRUSH_KIN_RON_MYA_3",
+        "en": "RON & MYA",
+        "pt_br": "RON E MYA"
+      },
+      {
+        "index": 674,
+        "id": "TRAINER_CRUSH_KIN_RON_MYA_4",
+        "en": "RON & MYA",
+        "pt_br": "RON E MYA"
+      },
+      {
+        "index": 688,
+        "id": "TRAINER_SIS_AND_BRO_LIL_IAN_2",
+        "en": "LIL & IAN",
+        "pt_br": "LIL E IAN"
+      },
+      {
+        "index": 689,
+        "id": "TRAINER_SIS_AND_BRO_LIL_IAN_3",
+        "en": "LIL & IAN",
+        "pt_br": "LIL E IAN"
+      },
+      {
+        "index": 699,
+        "id": "TRAINER_CRUSH_KIN_MIK_KIA_2",
+        "en": "MIK & KIA",
+        "pt_br": "MIK E KIA"
+      },
+      {
+        "index": 700,
+        "id": "TRAINER_CRUSH_KIN_MIK_KIA_3",
+        "en": "MIK & KIA",
+        "pt_br": "MIK E KIA"
+      },
+      {
+        "index": 702,
+        "id": "TRAINER_TWINS_JOY_MEG_2",
+        "en": "JOY & MEG",
+        "pt_br": "JOY E MEG"
+      },
+      {
+        "index": 706,
+        "id": "TRAINER_YOUNG_COUPLE_GIA_JES_2",
+        "en": "GIA & JES",
+        "pt_br": "GIA E JES"
+      },
+      {
+        "index": 707,
+        "id": "TRAINER_YOUNG_COUPLE_GIA_JES_3",
+        "en": "GIA & JES",
+        "pt_br": "GIA E JES"
+      },
+      {
+        "index": 728,
+        "id": "TRAINER_COOL_COUPLE_LEX_NYA_2",
+        "en": "LEX & NYA",
+        "pt_br": "LEX E NYA"
+      }
+    ]
+  },
+  "gSpeciesNames": {
+    "max_bytes": 11,
+    "entries": []
+  },
+  "gBerries": {
+    "max_bytes": 7,
+    "entries": []
+  }
+}

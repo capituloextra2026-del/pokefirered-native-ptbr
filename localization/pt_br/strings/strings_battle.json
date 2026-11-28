@@ -1,0 +1,4434 @@
+[
+  {
+    "key": "c:src/battle_main.c:sNoneDescription",
+    "file": "src/battle_main.c",
+    "en_len": 20,
+    "en": "No special ability.",
+    "pt_br": "Nenhuma habilidade especial.",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_main.c:sStenchDescription",
+    "file": "src/battle_main.c",
+    "en_len": 26,
+    "en": "Helps repel wild POKéMON.",
+    "pt_br": "Ajuda a repelir o POKÉMON selvagem.",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_main.c:sDrizzleDescription",
+    "file": "src/battle_main.c",
+    "en_len": 24,
+    "en": "Summons rain in battle.",
+    "pt_br": "Invoca chuva na batalha.",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_main.c:sSpeedBoostDescription",
+    "file": "src/battle_main.c",
+    "en_len": 24,
+    "en": "Gradually boosts SPEED.",
+    "pt_br": "Aumenta gradualmente a VELOCIDADE.",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_main.c:sBattleArmorDescription",
+    "file": "src/battle_main.c",
+    "en_len": 22,
+    "en": "Blocks critical hits.",
+    "pt_br": "Bloqueia acertos críticos.",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_main.c:sSturdyDescription",
+    "file": "src/battle_main.c",
+    "en_len": 26,
+    "en": "Negates 1-hit KO attacks.",
+    "pt_br": "Nega ataques de KO de 1 golpe.",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_main.c:sDampDescription",
+    "file": "src/battle_main.c",
+    "en_len": 27,
+    "en": "Prevents self-destruction.",
+    "pt_br": "Evita a autodestruição.",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_main.c:sLimberDescription",
+    "file": "src/battle_main.c",
+    "en_len": 20,
+    "en": "Prevents paralysis.",
+    "pt_br": "Previne a paralisia.",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_main.c:sSandVeilDescription",
+    "file": "src/battle_main.c",
+    "en_len": 28,
+    "en": "Ups evasion in a sandstorm.",
+    "pt_br": "Aumenta a evasão em uma tempestade de areia.",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_main.c:sStaticDescription",
+    "file": "src/battle_main.c",
+    "en_len": 22,
+    "en": "Paralyzes on contact.",
+    "pt_br": "Paralisa ao contato.",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_main.c:sVoltAbsorbDescription",
+    "file": "src/battle_main.c",
+    "en_len": 27,
+    "en": "Turns electricity into HP.",
+    "pt_br": "Transforma eletricidade em HP.",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_main.c:sWaterAbsorbDescription",
+    "file": "src/battle_main.c",
+    "en_len": 23,
+    "en": "Changes water into HP.",
+    "pt_br": "Transforma água em HP.",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_main.c:sObliviousDescription",
+    "file": "src/battle_main.c",
+    "en_len": 21,
+    "en": "Prevents attraction.",
+    "pt_br": "Impede a atração.",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_main.c:sCloudNineDescription",
+    "file": "src/battle_main.c",
+    "en_len": 25,
+    "en": "Negates weather effects.",
+    "pt_br": "Nega os efeitos climáticos.",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_main.c:sCompoundEyesDescription",
+    "file": "src/battle_main.c",
+    "en_len": 17,
+    "en": "Raises accuracy.",
+    "pt_br": "Aumenta a precisão.",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_main.c:sInsomniaDescription",
+    "file": "src/battle_main.c",
+    "en_len": 16,
+    "en": "Prevents sleep.",
+    "pt_br": "Impede o sono.",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_main.c:sColorChangeDescription",
+    "file": "src/battle_main.c",
+    "en_len": 28,
+    "en": "Changes type to foe's move.",
+    "pt_br": "Muda o tipo para o movimento do inimigo.",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_main.c:sImmunityDescription",
+    "file": "src/battle_main.c",
+    "en_len": 20,
+    "en": "Prevents poisoning.",
+    "pt_br": "Previne intoxicações.",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_main.c:sFlashFireDescription",
+    "file": "src/battle_main.c",
+    "en_len": 26,
+    "en": "Powers up if hit by fire.",
+    "pt_br": "Liga se for atingido por fogo.",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_main.c:sShieldDustDescription",
+    "file": "src/battle_main.c",
+    "en_len": 24,
+    "en": "Prevents added effects.",
+    "pt_br": "Evita efeitos adicionais.",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_main.c:sOwnTempoDescription",
+    "file": "src/battle_main.c",
+    "en_len": 20,
+    "en": "Prevents confusion.",
+    "pt_br": "Evita confusão.",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_main.c:sSuctionCupsDescription",
+    "file": "src/battle_main.c",
+    "en_len": 25,
+    "en": "Firmly anchors the body.",
+    "pt_br": "Ancora firmemente o corpo.",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_main.c:sIntimidateDescription",
+    "file": "src/battle_main.c",
+    "en_len": 25,
+    "en": "Lowers the foe's ATTACK.",
+    "pt_br": "Reduz o ATAQUE do inimigo.",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_main.c:sShadowTagDescription",
+    "file": "src/battle_main.c",
+    "en_len": 27,
+    "en": "Prevents the foe's escape.",
+    "pt_br": "Impede a fuga do inimigo.",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_main.c:sRoughSkinDescription",
+    "file": "src/battle_main.c",
+    "en_len": 16,
+    "en": "Hurts to touch.",
+    "pt_br": "Dói tocar.",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_main.c:sWonderGuardDescription",
+    "file": "src/battle_main.c",
+    "en_len": 24,
+    "en": "“Super effective” hits.",
+    "pt_br": "Golpes “supereficazes”.",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_main.c:sLevitateDescription",
+    "file": "src/battle_main.c",
+    "en_len": 27,
+    "en": "Not hit by GROUND attacks.",
+    "pt_br": "Não é atingido por ataques terrestres.",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_main.c:sEffectSporeDescription",
+    "file": "src/battle_main.c",
+    "en_len": 26,
+    "en": "Leaves spores on contact.",
+    "pt_br": "Deixa esporos em contato.",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_main.c:sSynchronizeDescription",
+    "file": "src/battle_main.c",
+    "en_len": 27,
+    "en": "Passes on status problems.",
+    "pt_br": "Passa problemas de status.",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_main.c:sClearBodyDescription",
+    "file": "src/battle_main.c",
+    "en_len": 28,
+    "en": "Prevents ability reduction.",
+    "pt_br": "Impede a redução de habilidade.",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_main.c:sNaturalCureDescription",
+    "file": "src/battle_main.c",
+    "en_len": 26,
+    "en": "Heals upon switching out.",
+    "pt_br": "Cura ao desligar.",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_main.c:sLightningRodDescription",
+    "file": "src/battle_main.c",
+    "en_len": 24,
+    "en": "Draws electrical moves.",
+    "pt_br": "Desenha movimentos elétricos.",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_main.c:sSereneGraceDescription",
+    "file": "src/battle_main.c",
+    "en_len": 24,
+    "en": "Promotes added effects.",
+    "pt_br": "Promove efeitos adicionais.",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_main.c:sSwiftSwimDescription",
+    "file": "src/battle_main.c",
+    "en_len": 22,
+    "en": "Raises SPEED in rain.",
+    "pt_br": "Aumenta a VELOCIDADE na chuva.",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_main.c:sChlorophyllDescription",
+    "file": "src/battle_main.c",
+    "en_len": 26,
+    "en": "Raises SPEED in sunshine.",
+    "pt_br": "Aumenta a VELOCIDADE sob a luz do sol.",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_main.c:sIlluminateDescription",
+    "file": "src/battle_main.c",
+    "en_len": 26,
+    "en": "Encounter rate increases.",
+    "pt_br": "A taxa de encontro aumenta.",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_main.c:sTraceDescription",
+    "file": "src/battle_main.c",
+    "en_len": 24,
+    "en": "Copies special ability.",
+    "pt_br": "Copia habilidade especial.",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_main.c:sHugePowerDescription",
+    "file": "src/battle_main.c",
+    "en_len": 15,
+    "en": "Raises ATTACK.",
+    "pt_br": "Aumenta o ATAQUE.",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_main.c:sPoisonPointDescription",
+    "file": "src/battle_main.c",
+    "en_len": 24,
+    "en": "Poisons foe on contact.",
+    "pt_br": "Envenena o inimigo ao entrar em contato.",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_main.c:sInnerFocusDescription",
+    "file": "src/battle_main.c",
+    "en_len": 20,
+    "en": "Prevents flinching.",
+    "pt_br": "Evita vacilações.",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_main.c:sMagmaArmorDescription",
+    "file": "src/battle_main.c",
+    "en_len": 19,
+    "en": "Prevents freezing.",
+    "pt_br": "Evita o congelamento.",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_main.c:sWaterVeilDescription",
+    "file": "src/battle_main.c",
+    "en_len": 16,
+    "en": "Prevents burns.",
+    "pt_br": "Previne queimaduras.",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_main.c:sMagnetPullDescription",
+    "file": "src/battle_main.c",
+    "en_len": 26,
+    "en": "Traps STEEL-type POKéMON.",
+    "pt_br": "Armadilhas tipo STEEL POKÉMON.",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_main.c:sSoundproofDescription",
+    "file": "src/battle_main.c",
+    "en_len": 26,
+    "en": "Avoids sound-based moves.",
+    "pt_br": "Evita movimentos baseados em som.",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_main.c:sRainDishDescription",
+    "file": "src/battle_main.c",
+    "en_len": 28,
+    "en": "Slight HP recovery in rain.",
+    "pt_br": "Ligeira recuperação do HP na chuva.",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_main.c:sSandStreamDescription",
+    "file": "src/battle_main.c",
+    "en_len": 21,
+    "en": "Summons a sandstorm.",
+    "pt_br": "Invoca uma tempestade de areia.",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_main.c:sPressureDescription",
+    "file": "src/battle_main.c",
+    "en_len": 23,
+    "en": "Raises foe's PP usage.",
+    "pt_br": "Aumenta o uso do PP do inimigo.",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_main.c:sThickFatDescription",
+    "file": "src/battle_main.c",
+    "en_len": 26,
+    "en": "Heat-and-cold protection.",
+    "pt_br": "Proteção contra calor e frio.",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_main.c:sEarlyBirdDescription",
+    "file": "src/battle_main.c",
+    "en_len": 28,
+    "en": "Awakens quickly from sleep.",
+    "pt_br": "Desperta rapidamente do sono.",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_main.c:sFlameBodyDescription",
+    "file": "src/battle_main.c",
+    "en_len": 26,
+    "en": "Burns the foe on contact.",
+    "pt_br": "Queima o inimigo ao contato.",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_main.c:sRunAwayDescription",
+    "file": "src/battle_main.c",
+    "en_len": 23,
+    "en": "Makes escaping easier.",
+    "pt_br": "Torna a fuga mais fácil.",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_main.c:sKeenEyeDescription",
+    "file": "src/battle_main.c",
+    "en_len": 27,
+    "en": "Prevents loss of accuracy.",
+    "pt_br": "Evita perda de precisão.",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_main.c:sHyperCutterDescription",
+    "file": "src/battle_main.c",
+    "en_len": 27,
+    "en": "Prevents ATTACK reduction.",
+    "pt_br": "Impede a redução do ATAQUE.",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_main.c:sPickupDescription",
+    "file": "src/battle_main.c",
+    "en_len": 19,
+    "en": "May pick up items.",
+    "pt_br": "Pode pegar itens.",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_main.c:sTruantDescription",
+    "file": "src/battle_main.c",
+    "en_len": 28,
+    "en": "Moves only every two turns.",
+    "pt_br": "Move-se apenas a cada dois turnos.",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_main.c:sHustleDescription",
+    "file": "src/battle_main.c",
+    "en_len": 27,
+    "en": "Trades accuracy for power.",
+    "pt_br": "Troca precisão por poder.",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_main.c:sCuteCharmDescription",
+    "file": "src/battle_main.c",
+    "en_len": 23,
+    "en": "Infatuates on contact.",
+    "pt_br": "Apaixona-se pelo contato.",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_main.c:sPlusDescription",
+    "file": "src/battle_main.c",
+    "en_len": 22,
+    "en": "Powers up with MINUS.",
+    "pt_br": "Energiza com MENOS.",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_main.c:sMinusDescription",
+    "file": "src/battle_main.c",
+    "en_len": 21,
+    "en": "Powers up with PLUS.",
+    "pt_br": "Energiza-se com PLUS.",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_main.c:sForecastDescription",
+    "file": "src/battle_main.c",
+    "en_len": 26,
+    "en": "Changes with the weather.",
+    "pt_br": "Muda com o clima.",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_main.c:sStickyHoldDescription",
+    "file": "src/battle_main.c",
+    "en_len": 21,
+    "en": "Prevents item theft.",
+    "pt_br": "Evita roubo de itens.",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_main.c:sShedSkinDescription",
+    "file": "src/battle_main.c",
+    "en_len": 28,
+    "en": "Heals the body by shedding.",
+    "pt_br": "Cura o corpo eliminando.",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_main.c:sGutsDescription",
+    "file": "src/battle_main.c",
+    "en_len": 25,
+    "en": "Ups ATTACK if suffering.",
+    "pt_br": "Aumenta o ATAQUE se estiver sofrendo.",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_main.c:sMarvelScaleDescription",
+    "file": "src/battle_main.c",
+    "en_len": 26,
+    "en": "Ups DEFENSE if suffering.",
+    "pt_br": "Aumenta a DEFESA se estiver sofrendo.",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_main.c:sLiquidOozeDescription",
+    "file": "src/battle_main.c",
+    "en_len": 24,
+    "en": "Draining causes injury.",
+    "pt_br": "A drenagem causa lesões.",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_main.c:sOvergrowDescription",
+    "file": "src/battle_main.c",
+    "en_len": 28,
+    "en": "Ups GRASS moves in a pinch.",
+    "pt_br": "Ups GRASS se move em apuros.",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_main.c:sBlazeDescription",
+    "file": "src/battle_main.c",
+    "en_len": 27,
+    "en": "Ups FIRE moves in a pinch.",
+    "pt_br": "Ups FIRE se move em apuros.",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_main.c:sTorrentDescription",
+    "file": "src/battle_main.c",
+    "en_len": 28,
+    "en": "Ups WATER moves in a pinch.",
+    "pt_br": "Ups A ÁGUA se move rapidamente.",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_main.c:sSwarmDescription",
+    "file": "src/battle_main.c",
+    "en_len": 26,
+    "en": "Ups BUG moves in a pinch.",
+    "pt_br": "Ups BUG se move em apuros.",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_main.c:sRockHeadDescription",
+    "file": "src/battle_main.c",
+    "en_len": 24,
+    "en": "Prevents recoil damage.",
+    "pt_br": "Evita danos de recuo.",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_main.c:sDroughtDescription",
+    "file": "src/battle_main.c",
+    "en_len": 28,
+    "en": "Summons sunlight in battle.",
+    "pt_br": "Invoca a luz solar na batalha.",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_main.c:sArenaTrapDescription",
+    "file": "src/battle_main.c",
+    "en_len": 18,
+    "en": "Prevents fleeing.",
+    "pt_br": "Impede a fuga.",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_main.c:sVitalSpiritDescription",
+    "file": "src/battle_main.c",
+    "en_len": 16,
+    "en": "Prevents sleep.",
+    "pt_br": "Impede o sono.",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_main.c:sWhiteSmokeDescription",
+    "file": "src/battle_main.c",
+    "en_len": 28,
+    "en": "Prevents ability reduction.",
+    "pt_br": "Impede a redução de habilidade.",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_main.c:sPurePowerDescription",
+    "file": "src/battle_main.c",
+    "en_len": 15,
+    "en": "Raises ATTACK.",
+    "pt_br": "Aumenta o ATAQUE.",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_main.c:sShellArmorDescription",
+    "file": "src/battle_main.c",
+    "en_len": 22,
+    "en": "Blocks critical hits.",
+    "pt_br": "Bloqueia acertos críticos.",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_main.c:sCacophonyDescription",
+    "file": "src/battle_main.c",
+    "en_len": 26,
+    "en": "Avoids sound-based moves.",
+    "pt_br": "Evita movimentos baseados em som.",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_main.c:sAirLockDescription",
+    "file": "src/battle_main.c",
+    "en_len": 25,
+    "en": "Negates weather effects.",
+    "pt_br": "Nega os efeitos climáticos.",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_Trainer1RecallPkmn1",
+    "file": "src/battle_message.c",
+    "en_len": 19,
+    "en": "{B_TRAINER1_NAME}: {B_OPPONENT_MON1_NAME}, come back!",
+    "pt_br": "{B_TRAINER1_NAME}: {B_OPPONENT_MON1_NAME}, volte!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_Trainer1RecallPkmn2",
+    "file": "src/battle_message.c",
+    "en_len": 19,
+    "en": "{B_TRAINER1_NAME}: {B_OPPONENT_MON2_NAME}, come back!",
+    "pt_br": "{B_TRAINER1_NAME}: {B_OPPONENT_MON2_NAME}, volte!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_Trainer1RecallBoth",
+    "file": "src/battle_message.c",
+    "en_len": 26,
+    "en": "{B_TRAINER1_NAME}: {B_OPPONENT_MON1_NAME} and\\n{B_OPPONENT_MON2_NAME}, come back!",
+    "pt_br": "{B_TRAINER1_NAME}: {B_OPPONENT_MON1_NAME} e {B_OPPONENT_MON2_NAME},\\nvoltem!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnGainedEXP",
+    "file": "src/battle_message.c",
+    "en_len": 29,
+    "en": "{B_BUFF1} gained{B_BUFF2}\\n{B_BUFF3} EXP. Points!\\p",
+    "pt_br": "{B_BUFF1} ganhou pontos {B_BUFF2}\\n{B_BUFF3} EXP.!\\p",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_ABoosted",
+    "file": "src/battle_message.c",
+    "en_len": 11,
+    "en": " a boosted",
+    "pt_br": "um impulsionado",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnGrewToLv",
+    "file": "src/battle_message.c",
+    "en_len": 22,
+    "en": "{B_BUFF1} grew to\\nLV. {B_BUFF2}!{WAIT_SE}\\p",
+    "pt_br": "{B_BUFF1} cresceu para LV.\\n{B_BUFF2}!{WAIT_SE}\\p",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnLearnedMove",
+    "file": "src/battle_message.c",
+    "en_len": 18,
+    "en": "{B_BUFF1} learned\\n{B_BUFF2}!{WAIT_SE}\\p",
+    "pt_br": "{B_BUFF1} aprendeu {B_BUFF2}!{WAIT_SE}\\p",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_TryToLearnMove1",
+    "file": "src/battle_message.c",
+    "en_len": 27,
+    "en": "{B_BUFF1} is trying to\\nlearn {B_BUFF2}.\\p",
+    "pt_br": "{B_BUFF1} está tentando aprender\\n{B_BUFF2}.\\p",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_TryToLearnMove2",
+    "file": "src/battle_message.c",
+    "en_len": 43,
+    "en": "But, {B_BUFF1} can't learn\\nmore than four moves.\\p",
+    "pt_br": "Porém, {B_BUFF1} não consegue\\naprender mais do que quatro\\lmovimentos.\\p",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_TryToLearnMove3",
+    "file": "src/battle_message.c",
+    "en_len": 35,
+    "en": "Delete a move to make\\nroom for {B_BUFF2}?",
+    "pt_br": "Excluir uma mudança para abrir\\nespaço para {B_BUFF2}?",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnForgotMove",
+    "file": "src/battle_message.c",
+    "en_len": 15,
+    "en": "{B_BUFF1} forgot\\n{B_BUFF2}.\\p",
+    "pt_br": "{B_BUFF1} esqueceu {B_BUFF2}.\\p",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_StopLearningMove",
+    "file": "src/battle_message.c",
+    "en_len": 21,
+    "en": "{RAW FC 08 20}Stop learning\\n{B_BUFF2}?",
+    "pt_br": "{RAW FC 08 20}Parar de aprender {B_BUFF2}?",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_DidNotLearnMove",
+    "file": "src/battle_message.c",
+    "en_len": 22,
+    "en": "{B_BUFF1} did not learn\\n{B_BUFF2}.\\p",
+    "pt_br": "{B_BUFF1} não aprendeu {B_BUFF2}.\\p",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_UseNextPkmn",
+    "file": "src/battle_message.c",
+    "en_len": 18,
+    "en": "Use next POKéMON?",
+    "pt_br": "Usar o próximo POKÉMON?",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_AttackMissed",
+    "file": "src/battle_message.c",
+    "en_len": 20,
+    "en": "{B_ATK_NAME_WITH_PREFIX}'s\\nattack missed!",
+    "pt_br": "O ataque de {B_ATK_NAME_WITH_PREFIX} errou!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnProtectedItself",
+    "file": "src/battle_message.c",
+    "en_len": 21,
+    "en": "{B_DEF_NAME_WITH_PREFIX}\\nprotected itself!",
+    "pt_br": "{B_DEF_NAME_WITH_PREFIX} se protegeu!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_AvoidedDamage",
+    "file": "src/battle_message.c",
+    "en_len": 27,
+    "en": "{B_DEF_NAME_WITH_PREFIX} avoided\\ndamage with {B_DEF_ABILITY}!",
+    "pt_br": "{B_DEF_NAME_WITH_PREFIX} evitou danos com {B_DEF_ABILITY}!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnMakesGroundMiss",
+    "file": "src/battle_message.c",
+    "en_len": 36,
+    "en": "{B_DEF_NAME_WITH_PREFIX} makes GROUND\\nmoves miss with {B_DEF_ABILITY}!",
+    "pt_br": "{B_DEF_NAME_WITH_PREFIX} faz movimentos de TERRENO\\nerrar com {B_DEF_ABILITY}!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnAvoidedAttack",
+    "file": "src/battle_message.c",
+    "en_len": 23,
+    "en": "{B_DEF_NAME_WITH_PREFIX} avoided\\nthe attack!",
+    "pt_br": "{B_DEF_NAME_WITH_PREFIX} evitou o ataque!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_ItDoesntAffect",
+    "file": "src/battle_message.c",
+    "en_len": 22,
+    "en": "It doesn't affect\\n{B_DEF_NAME_WITH_PREFIX}…",
+    "pt_br": "Isso não afeta {B_DEF_NAME_WITH_PREFIX}…",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_AttackerFainted",
+    "file": "src/battle_message.c",
+    "en_len": 13,
+    "en": "{B_ATK_NAME_WITH_PREFIX}\\nfainted!\\p",
+    "pt_br": "{B_ATK_NAME_WITH_PREFIX} desmaiou!\\p",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_TargetFainted",
+    "file": "src/battle_message.c",
+    "en_len": 13,
+    "en": "{B_DEF_NAME_WITH_PREFIX}\\nfainted!\\p",
+    "pt_br": "{B_DEF_NAME_WITH_PREFIX} desmaiou!\\p",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PlayerGotMoney",
+    "file": "src/battle_message.c",
+    "en_len": 25,
+    "en": "{B_PLAYER_NAME} got ¥{B_BUFF1}\\nfor winning!\\p",
+    "pt_br": "{B_PLAYER_NAME} ganhou ¥ {B_BUFF1} pela\\nvitória!\\p",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PlayerWhiteout",
+    "file": "src/battle_message.c",
+    "en_len": 30,
+    "en": "{B_PLAYER_NAME} is out of\\nusable POKéMON!\\p",
+    "pt_br": "{B_PLAYER_NAME} está sem POKÉMON\\nutilizável!\\p",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PlayerPanicked",
+    "file": "src/battle_message.c",
+    "en_len": 51,
+    "en": "{B_PLAYER_NAME} panicked and lost ¥{B_BUFF1}…\\p… … … …\\p{B_PLAYER_NAME} whited out!{PAUSE_UNTIL_PRESS}",
+    "pt_br": "{B_PLAYER_NAME} entrou em pânico e perdeu\\n¥{B_BUFF1}…\\p… … … …\\p{B_PLAYER_NAME} esbranquiçado!{PAUSE_UNTIL_PRESS}",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PlayerWhiteoutAgainstTrainer",
+    "file": "src/battle_message.c",
+    "en_len": 58,
+    "en": "{B_PLAYER_NAME} is out of\\nusable POKéMON!\\pPlayer lost against\\n{B_TRAINER1_CLASS} {B_TRAINER1_NAME}!{PAUSE_UNTIL_PRESS}",
+    "pt_br": "{B_PLAYER_NAME} está sem POKÉMON\\nutilizável!\\pJogador perdeu contra {B_TRAINER1_CLASS}\\n{B_TRAINER1_NAME}!{PAUSE_UNTIL_PRESS}",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PlayerPaidAsPrizeMoney",
+    "file": "src/battle_message.c",
+    "en_len": 57,
+    "en": "{B_PLAYER_NAME} paid ¥{B_BUFF1} as the prize\\nmoney…\\p… … … …\\p{B_PLAYER_NAME} whited out!{PAUSE_UNTIL_PRESS}",
+    "pt_br": "{B_PLAYER_NAME} pagou ¥ {B_BUFF1} como\\nprêmio em dinheiro…\\p… … … …\\p{B_PLAYER_NAME} esbranquiçado!{PAUSE_UNTIL_PRESS}",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PlayerWhiteout2",
+    "file": "src/battle_message.c",
+    "en_len": 17,
+    "en": "{B_PLAYER_NAME} whited out!{PAUSE_UNTIL_PRESS}",
+    "pt_br": "{B_PLAYER_NAME} esbranquiçado!{PAUSE_UNTIL_PRESS}",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PreventsEscape",
+    "file": "src/battle_message.c",
+    "en_len": 29,
+    "en": "{B_SCR_ACTIVE_NAME_WITH_PREFIX} prevents\\nescape with {B_SCR_ACTIVE_ABILITY}!\\p",
+    "pt_br": "{B_SCR_ACTIVE_NAME_WITH_PREFIX} evita fuga com {B_SCR_ACTIVE_ABILITY}!\\p",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_CantEscape2",
+    "file": "src/battle_message.c",
+    "en_len": 15,
+    "en": "Can't escape!\\p",
+    "pt_br": "Não posso escapar!\\p",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_AttackerCantEscape",
+    "file": "src/battle_message.c",
+    "en_len": 17,
+    "en": "{B_ATK_NAME_WITH_PREFIX} can't escape!",
+    "pt_br": "{B_ATK_NAME_WITH_PREFIX} não pode escapar!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_HitXTimes",
+    "file": "src/battle_message.c",
+    "en_len": 16,
+    "en": "Hit {B_BUFF1} time(s)!",
+    "pt_br": "Acerte o(s) tempo(s) {B_BUFF1}!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnFellAsleep",
+    "file": "src/battle_message.c",
+    "en_len": 16,
+    "en": "{B_EFF_NAME_WITH_PREFIX}\\nfell asleep!",
+    "pt_br": "{B_EFF_NAME_WITH_PREFIX} adormeceu!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnMadeSleep",
+    "file": "src/battle_message.c",
+    "en_len": 23,
+    "en": "{B_SCR_ACTIVE_NAME_WITH_PREFIX}'s {B_SCR_ACTIVE_ABILITY}\\nmade {B_EFF_NAME_WITH_PREFIX} sleep!",
+    "pt_br": "O {B_SCR_ACTIVE_ABILITY} do {B_SCR_ACTIVE_NAME_WITH_PREFIX} fez o {B_EFF_NAME_WITH_PREFIX}\\ndormir!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnAlreadyAsleep",
+    "file": "src/battle_message.c",
+    "en_len": 22,
+    "en": "{B_DEF_NAME_WITH_PREFIX} is\\nalready asleep!",
+    "pt_br": "{B_DEF_NAME_WITH_PREFIX} já está dormindo!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnAlreadyAsleep2",
+    "file": "src/battle_message.c",
+    "en_len": 22,
+    "en": "{B_ATK_NAME_WITH_PREFIX} is\\nalready asleep!",
+    "pt_br": "{B_ATK_NAME_WITH_PREFIX} já está dormindo!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnWasntAffected",
+    "file": "src/battle_message.c",
+    "en_len": 20,
+    "en": "{B_DEF_NAME_WITH_PREFIX}\\nwasn't affected!",
+    "pt_br": "{B_DEF_NAME_WITH_PREFIX} não foi afetado!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnWasPoisoned",
+    "file": "src/battle_message.c",
+    "en_len": 17,
+    "en": "{B_EFF_NAME_WITH_PREFIX}\\nwas poisoned!",
+    "pt_br": "{B_EFF_NAME_WITH_PREFIX} foi envenenado!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnPoisonedBy",
+    "file": "src/battle_message.c",
+    "en_len": 21,
+    "en": "{B_SCR_ACTIVE_NAME_WITH_PREFIX}'s {B_SCR_ACTIVE_ABILITY}\\npoisoned {B_EFF_NAME_WITH_PREFIX}!",
+    "pt_br": "O {B_SCR_ACTIVE_ABILITY} de {B_SCR_ACTIVE_NAME_WITH_PREFIX} envenenou\\n{B_EFF_NAME_WITH_PREFIX}!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnHurtByPoison",
+    "file": "src/battle_message.c",
+    "en_len": 22,
+    "en": "{B_ATK_NAME_WITH_PREFIX} is hurt\\nby poison!",
+    "pt_br": "{B_ATK_NAME_WITH_PREFIX} foi ferido por veneno!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnAlreadyPoisoned",
+    "file": "src/battle_message.c",
+    "en_len": 24,
+    "en": "{B_DEF_NAME_WITH_PREFIX} is already\\npoisoned.",
+    "pt_br": "{B_DEF_NAME_WITH_PREFIX} já está envenenado.",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnBadlyPoisoned",
+    "file": "src/battle_message.c",
+    "en_len": 22,
+    "en": "{B_EFF_NAME_WITH_PREFIX} is badly\\npoisoned!",
+    "pt_br": "{B_EFF_NAME_WITH_PREFIX} está gravemente\\nenvenenado!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnEnergyDrained",
+    "file": "src/battle_message.c",
+    "en_len": 27,
+    "en": "{B_DEF_NAME_WITH_PREFIX} had its\\nenergy drained!",
+    "pt_br": "{B_DEF_NAME_WITH_PREFIX} teve sua energia\\nesgotada!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnWasBurned",
+    "file": "src/battle_message.c",
+    "en_len": 15,
+    "en": "{B_EFF_NAME_WITH_PREFIX} was burned!",
+    "pt_br": "{B_EFF_NAME_WITH_PREFIX} foi queimado!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnBurnedBy",
+    "file": "src/battle_message.c",
+    "en_len": 19,
+    "en": "{B_SCR_ACTIVE_NAME_WITH_PREFIX}'s {B_SCR_ACTIVE_ABILITY}\\nburned {B_EFF_NAME_WITH_PREFIX}!",
+    "pt_br": "O {B_SCR_ACTIVE_ABILITY} do {B_SCR_ACTIVE_NAME_WITH_PREFIX} queimou o\\n{B_EFF_NAME_WITH_PREFIX}!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnHurtByBurn",
+    "file": "src/battle_message.c",
+    "en_len": 24,
+    "en": "{B_ATK_NAME_WITH_PREFIX} is hurt\\nby its burn!",
+    "pt_br": "{B_ATK_NAME_WITH_PREFIX} está ferido pela\\nqueimadura!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnAlreadyHasBurn",
+    "file": "src/battle_message.c",
+    "en_len": 23,
+    "en": "{B_DEF_NAME_WITH_PREFIX} already\\nhas a burn.",
+    "pt_br": "{B_DEF_NAME_WITH_PREFIX} já está queimado.",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnWasFrozen",
+    "file": "src/battle_message.c",
+    "en_len": 21,
+    "en": "{B_EFF_NAME_WITH_PREFIX} was\\nfrozen solid!",
+    "pt_br": "{B_EFF_NAME_WITH_PREFIX} estava congelado!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnFrozenBy",
+    "file": "src/battle_message.c",
+    "en_len": 24,
+    "en": "{B_SCR_ACTIVE_NAME_WITH_PREFIX}'s {B_SCR_ACTIVE_ABILITY}\\nfroze {B_EFF_NAME_WITH_PREFIX} solid!",
+    "pt_br": "O {B_SCR_ACTIVE_ABILITY} do {B_SCR_ACTIVE_NAME_WITH_PREFIX} congelou o\\n{B_EFF_NAME_WITH_PREFIX}!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnIsFrozen",
+    "file": "src/battle_message.c",
+    "en_len": 20,
+    "en": "{B_ATK_NAME_WITH_PREFIX} is\\nfrozen solid!",
+    "pt_br": "{B_ATK_NAME_WITH_PREFIX} está congelado!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnWasDefrosted",
+    "file": "src/battle_message.c",
+    "en_len": 18,
+    "en": "{B_DEF_NAME_WITH_PREFIX} was\\ndefrosted!",
+    "pt_br": "{B_DEF_NAME_WITH_PREFIX} foi descongelado!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnWasDefrosted2",
+    "file": "src/battle_message.c",
+    "en_len": 18,
+    "en": "{B_ATK_NAME_WITH_PREFIX} was\\ndefrosted!",
+    "pt_br": "{B_ATK_NAME_WITH_PREFIX} foi descongelado!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnWasDefrostedBy",
+    "file": "src/battle_message.c",
+    "en_len": 24,
+    "en": "{B_ATK_NAME_WITH_PREFIX} was\\ndefrosted by {B_CURRENT_MOVE}!",
+    "pt_br": "{B_ATK_NAME_WITH_PREFIX} foi descongelado por\\n{B_CURRENT_MOVE}!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnWasParalyzed",
+    "file": "src/battle_message.c",
+    "en_len": 43,
+    "en": "{B_EFF_NAME_WITH_PREFIX} is paralyzed!\\nIt may be unable to move!",
+    "pt_br": "{B_EFF_NAME_WITH_PREFIX} está paralisado! Pode ser\\nque não consiga se mover!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnWasParalyzedBy",
+    "file": "src/battle_message.c",
+    "en_len": 48,
+    "en": "{B_SCR_ACTIVE_NAME_WITH_PREFIX}'s {B_SCR_ACTIVE_ABILITY}\\nparalyzed {B_EFF_NAME_WITH_PREFIX}!\\lIt may be unable to move!",
+    "pt_br": "O {B_SCR_ACTIVE_ABILITY} do {B_SCR_ACTIVE_NAME_WITH_PREFIX} paralisou o\\n{B_EFF_NAME_WITH_PREFIX}! Pode ser que não consiga\\lse mover!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnIsParalyzed",
+    "file": "src/battle_message.c",
+    "en_len": 32,
+    "en": "{B_ATK_NAME_WITH_PREFIX} is paralyzed!\\nIt can't move!",
+    "pt_br": "{B_ATK_NAME_WITH_PREFIX} está paralisado! Não pode\\nse mover!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnIsAlreadyParalyzed",
+    "file": "src/battle_message.c",
+    "en_len": 25,
+    "en": "{B_DEF_NAME_WITH_PREFIX} is\\nalready paralyzed!",
+    "pt_br": "{B_DEF_NAME_WITH_PREFIX} já está paralisado!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnHealedParalysis",
+    "file": "src/battle_message.c",
+    "en_len": 28,
+    "en": "{B_DEF_NAME_WITH_PREFIX} was\\nhealed of paralysis!",
+    "pt_br": "{B_DEF_NAME_WITH_PREFIX} foi curado da paralisia!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnDreamEaten",
+    "file": "src/battle_message.c",
+    "en_len": 22,
+    "en": "{B_DEF_NAME_WITH_PREFIX}'s\\ndream was eaten!",
+    "pt_br": "O sonho de {B_DEF_NAME_WITH_PREFIX} foi comido!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_StatsWontIncrease",
+    "file": "src/battle_message.c",
+    "en_len": 25,
+    "en": "{B_ATK_NAME_WITH_PREFIX}'s {B_BUFF1}\\nwon't go higher!",
+    "pt_br": "O {B_BUFF1} do {B_ATK_NAME_WITH_PREFIX} não irá mais\\nalto!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_StatsWontDecrease",
+    "file": "src/battle_message.c",
+    "en_len": 24,
+    "en": "{B_DEF_NAME_WITH_PREFIX}'s {B_BUFF1}\\nwon't go lower!",
+    "pt_br": "O {B_BUFF1} do {B_DEF_NAME_WITH_PREFIX} não vai cair!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_TeamStoppedWorking",
+    "file": "src/battle_message.c",
+    "en_len": 32,
+    "en": "Your team's {B_BUFF1}\\nstopped working!",
+    "pt_br": "O {B_BUFF1} da sua equipe parou de\\nfuncionar!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_FoeStoppedWorking",
+    "file": "src/battle_message.c",
+    "en_len": 30,
+    "en": "The foe's {B_BUFF1}\\nstopped working!",
+    "pt_br": "O {B_BUFF1} do inimigo parou de\\nfuncionar!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnIsConfused",
+    "file": "src/battle_message.c",
+    "en_len": 16,
+    "en": "{B_ATK_NAME_WITH_PREFIX} is\\nconfused!",
+    "pt_br": "{B_ATK_NAME_WITH_PREFIX} está confuso!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnHealedConfusion",
+    "file": "src/battle_message.c",
+    "en_len": 29,
+    "en": "{B_ATK_NAME_WITH_PREFIX} snapped\\nout of confusion!",
+    "pt_br": "{B_ATK_NAME_WITH_PREFIX} saiu da confusão!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnWasConfused",
+    "file": "src/battle_message.c",
+    "en_len": 20,
+    "en": "{B_EFF_NAME_WITH_PREFIX} became\\nconfused!",
+    "pt_br": "{B_EFF_NAME_WITH_PREFIX} ficou confuso!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnAlreadyConfused",
+    "file": "src/battle_message.c",
+    "en_len": 24,
+    "en": "{B_DEF_NAME_WITH_PREFIX} is\\nalready confused!",
+    "pt_br": "{B_DEF_NAME_WITH_PREFIX} já está confuso!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnFellInLove",
+    "file": "src/battle_message.c",
+    "en_len": 17,
+    "en": "{B_DEF_NAME_WITH_PREFIX}\\nfell in love!",
+    "pt_br": "{B_DEF_NAME_WITH_PREFIX} se apaixonou!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnInLove",
+    "file": "src/battle_message.c",
+    "en_len": 23,
+    "en": "{B_ATK_NAME_WITH_PREFIX} is in love\\nwith {B_SCR_ACTIVE_NAME_WITH_PREFIX}!",
+    "pt_br": "{B_ATK_NAME_WITH_PREFIX} está apaixonado por\\n{B_SCR_ACTIVE_NAME_WITH_PREFIX}!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnImmobilizedByLove",
+    "file": "src/battle_message.c",
+    "en_len": 27,
+    "en": "{B_ATK_NAME_WITH_PREFIX} is\\nimmobilized by love!",
+    "pt_br": "{B_ATK_NAME_WITH_PREFIX} está imobilizado pelo\\namor!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnBlownAway",
+    "file": "src/battle_message.c",
+    "en_len": 19,
+    "en": "{B_DEF_NAME_WITH_PREFIX} was\\nblown away!",
+    "pt_br": "{B_DEF_NAME_WITH_PREFIX} ficou impressionado!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnChangedType",
+    "file": "src/battle_message.c",
+    "en_len": 33,
+    "en": "{B_ATK_NAME_WITH_PREFIX} transformed\\ninto the {B_BUFF1} type!",
+    "pt_br": "{B_ATK_NAME_WITH_PREFIX} transformado no tipo\\n{B_BUFF1}!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnFlinched",
+    "file": "src/battle_message.c",
+    "en_len": 13,
+    "en": "{B_ATK_NAME_WITH_PREFIX} flinched!",
+    "pt_br": "{B_ATK_NAME_WITH_PREFIX} se encolheu!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnRegainedHealth",
+    "file": "src/battle_message.c",
+    "en_len": 20,
+    "en": "{B_DEF_NAME_WITH_PREFIX} regained\\nhealth!",
+    "pt_br": "{B_DEF_NAME_WITH_PREFIX} recuperou a saúde!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnHPFull",
+    "file": "src/battle_message.c",
+    "en_len": 17,
+    "en": "{B_DEF_NAME_WITH_PREFIX}'s\\nHP is full!",
+    "pt_br": "O HP do {B_DEF_NAME_WITH_PREFIX} está cheio!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnRaisedSpDef",
+    "file": "src/battle_message.c",
+    "en_len": 24,
+    "en": "{B_ATK_PREFIX2}'s {B_CURRENT_MOVE}\\nraised SP. DEF!",
+    "pt_br": "{B_CURRENT_MOVE} de {B_ATK_PREFIX2} levantou DEF.\\nESP.!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnRaisedSpDefALittle",
+    "file": "src/battle_message.c",
+    "en_len": 33,
+    "en": "{B_ATK_PREFIX2}'s {B_CURRENT_MOVE}\\nraised SP. DEF a little!",
+    "pt_br": "O {B_CURRENT_MOVE} do {B_ATK_PREFIX2} aumentou um\\npouco o DEF. ESP.!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnRaisedDef",
+    "file": "src/battle_message.c",
+    "en_len": 24,
+    "en": "{B_ATK_PREFIX2}'s {B_CURRENT_MOVE}\\nraised DEFENSE!",
+    "pt_br": "O {B_CURRENT_MOVE} do {B_ATK_PREFIX2} aumentou a\\nDEFESA!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnRaisedDefALittle",
+    "file": "src/battle_message.c",
+    "en_len": 33,
+    "en": "{B_ATK_PREFIX2}'s {B_CURRENT_MOVE}\\nraised DEFENSE a little!",
+    "pt_br": "O {B_CURRENT_MOVE} do {B_ATK_PREFIX2} aumentou um\\npouco a DEFESA!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnCoveredByVeil",
+    "file": "src/battle_message.c",
+    "en_len": 33,
+    "en": "{B_ATK_PREFIX2}'s party is covered\\nby a veil!",
+    "pt_br": "A festa de {B_ATK_PREFIX2} está coberta\\npor um véu!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnUsedSafeguard",
+    "file": "src/battle_message.c",
+    "en_len": 38,
+    "en": "{B_DEF_NAME_WITH_PREFIX}'s party is protected\\nby SAFEGUARD!",
+    "pt_br": "A festa de {B_DEF_NAME_WITH_PREFIX} é protegida\\npela SAFEGUARD!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnSafeguardExpired",
+    "file": "src/battle_message.c",
+    "en_len": 48,
+    "en": "{B_ATK_PREFIX3}'s party is no longer\\nprotected by SAFEGUARD!",
+    "pt_br": "O grupo de {B_ATK_PREFIX3} não está mais\\nprotegido pelo SAFEGUARD!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnWentToSleep",
+    "file": "src/battle_message.c",
+    "en_len": 18,
+    "en": "{B_ATK_NAME_WITH_PREFIX} went\\nto sleep!",
+    "pt_br": "{B_ATK_NAME_WITH_PREFIX} foi dormir!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnSleptHealthy",
+    "file": "src/battle_message.c",
+    "en_len": 29,
+    "en": "{B_ATK_NAME_WITH_PREFIX} slept and\\nbecame healthy!",
+    "pt_br": "{B_ATK_NAME_WITH_PREFIX} dormiu e ficou saudável!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnWhippedWhirlwind",
+    "file": "src/battle_message.c",
+    "en_len": 27,
+    "en": "{B_ATK_NAME_WITH_PREFIX} whipped\\nup a whirlwind!",
+    "pt_br": "{B_ATK_NAME_WITH_PREFIX} provocou um redemoinho!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnTookSunlight",
+    "file": "src/battle_message.c",
+    "en_len": 21,
+    "en": "{B_ATK_NAME_WITH_PREFIX} took\\nin sunlight!",
+    "pt_br": "{B_ATK_NAME_WITH_PREFIX} absorveu a luz do sol!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnLoweredHead",
+    "file": "src/battle_message.c",
+    "en_len": 21,
+    "en": "{B_ATK_NAME_WITH_PREFIX} lowered\\nits head!",
+    "pt_br": "{B_ATK_NAME_WITH_PREFIX} abaixou a cabeça!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnIsGlowing",
+    "file": "src/battle_message.c",
+    "en_len": 15,
+    "en": "{B_ATK_NAME_WITH_PREFIX} is glowing!",
+    "pt_br": "{B_ATK_NAME_WITH_PREFIX} está brilhando!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnFlewHigh",
+    "file": "src/battle_message.c",
+    "en_len": 17,
+    "en": "{B_ATK_NAME_WITH_PREFIX} flew\\nup high!",
+    "pt_br": "{B_ATK_NAME_WITH_PREFIX} voou alto!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnDugHole",
+    "file": "src/battle_message.c",
+    "en_len": 15,
+    "en": "{B_ATK_NAME_WITH_PREFIX} dug a hole!",
+    "pt_br": "{B_ATK_NAME_WITH_PREFIX} cavou um buraco!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnHidUnderwater",
+    "file": "src/battle_message.c",
+    "en_len": 19,
+    "en": "{B_ATK_NAME_WITH_PREFIX} hid\\nunderwater!",
+    "pt_br": "{B_ATK_NAME_WITH_PREFIX} escondido debaixo d’água!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnSprangUp",
+    "file": "src/battle_message.c",
+    "en_len": 14,
+    "en": "{B_ATK_NAME_WITH_PREFIX} sprang up!",
+    "pt_br": "{B_ATK_NAME_WITH_PREFIX} surgiu!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnSqueezedByBind",
+    "file": "src/battle_message.c",
+    "en_len": 30,
+    "en": "{B_DEF_NAME_WITH_PREFIX} was squeezed by\\n{B_ATK_NAME_WITH_PREFIX}'s BIND!",
+    "pt_br": "{B_DEF_NAME_WITH_PREFIX} foi espremido pelo BIND\\nde {B_ATK_NAME_WITH_PREFIX}!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnTrappedInVortex",
+    "file": "src/battle_message.c",
+    "en_len": 30,
+    "en": "{B_DEF_NAME_WITH_PREFIX} was trapped\\nin the vortex!",
+    "pt_br": "{B_DEF_NAME_WITH_PREFIX} ficou preso no vórtice!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnTrappedBySandTomb",
+    "file": "src/battle_message.c",
+    "en_len": 29,
+    "en": "{B_DEF_NAME_WITH_PREFIX} was trapped\\nby SAND TOMB!",
+    "pt_br": "{B_DEF_NAME_WITH_PREFIX} foi preso pelo SAND TOMB!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnWrappedBy",
+    "file": "src/battle_message.c",
+    "en_len": 22,
+    "en": "{B_DEF_NAME_WITH_PREFIX} was WRAPPED by\\n{B_ATK_NAME_WITH_PREFIX}!",
+    "pt_br": "{B_DEF_NAME_WITH_PREFIX} foi EMBALADO por {B_ATK_NAME_WITH_PREFIX}!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnClamped",
+    "file": "src/battle_message.c",
+    "en_len": 15,
+    "en": "{B_ATK_NAME_WITH_PREFIX} CLAMPED\\n{B_DEF_NAME_WITH_PREFIX}!",
+    "pt_br": "{B_ATK_NAME_WITH_PREFIX} FIXADO {B_DEF_NAME_WITH_PREFIX}!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnHurtBy",
+    "file": "src/battle_message.c",
+    "en_len": 18,
+    "en": "{B_ATK_NAME_WITH_PREFIX} is hurt\\nby {B_BUFF1}!",
+    "pt_br": "{B_ATK_NAME_WITH_PREFIX} é ferido por {B_BUFF1}!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnFreedFrom",
+    "file": "src/battle_message.c",
+    "en_len": 22,
+    "en": "{B_ATK_NAME_WITH_PREFIX} was freed\\nfrom {B_BUFF1}!",
+    "pt_br": "{B_ATK_NAME_WITH_PREFIX} foi libertado de {B_BUFF1}!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnCrashed",
+    "file": "src/battle_message.c",
+    "en_len": 27,
+    "en": "{B_ATK_NAME_WITH_PREFIX} kept going\\nand crashed!",
+    "pt_br": "{B_ATK_NAME_WITH_PREFIX} continuou e caiu!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:gBattleText_MistShroud",
+    "file": "src/battle_message.c",
+    "en_len": 28,
+    "en": "{B_ATK_PREFIX2} became\\nshrouded in MIST!",
+    "pt_br": "{B_ATK_PREFIX2} ficou envolto em NÉVOA!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnProtectedByMist",
+    "file": "src/battle_message.c",
+    "en_len": 25,
+    "en": "{B_SCR_ACTIVE_NAME_WITH_PREFIX} is protected\\nby MIST!",
+    "pt_br": "{B_SCR_ACTIVE_NAME_WITH_PREFIX} é protegido por MIST!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:gBattleText_GetPumped",
+    "file": "src/battle_message.c",
+    "en_len": 22,
+    "en": "{B_ATK_NAME_WITH_PREFIX} is getting\\npumped!",
+    "pt_br": "{B_ATK_NAME_WITH_PREFIX} está ficando animado!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnHitWithRecoil",
+    "file": "src/battle_message.c",
+    "en_len": 23,
+    "en": "{B_ATK_NAME_WITH_PREFIX} is hit\\nwith recoil!",
+    "pt_br": "{B_ATK_NAME_WITH_PREFIX} é atingido com recuo!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnProtectedItself2",
+    "file": "src/battle_message.c",
+    "en_len": 21,
+    "en": "{B_ATK_NAME_WITH_PREFIX} protected\\nitself!",
+    "pt_br": "{B_ATK_NAME_WITH_PREFIX} se protegeu!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnBuffetedBySandstorm",
+    "file": "src/battle_message.c",
+    "en_len": 33,
+    "en": "{B_ATK_NAME_WITH_PREFIX} is buffeted\\nby the sandstorm!",
+    "pt_br": "{B_ATK_NAME_WITH_PREFIX} é atingido pela\\ntempestade de areia!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnPeltedByHail",
+    "file": "src/battle_message.c",
+    "en_len": 22,
+    "en": "{B_ATK_NAME_WITH_PREFIX} is pelted\\nby HAIL!",
+    "pt_br": "{B_ATK_NAME_WITH_PREFIX} é atingido por HAIL!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnsXWoreOff",
+    "file": "src/battle_message.c",
+    "en_len": 18,
+    "en": "{B_ATK_PREFIX1}'s {B_BUFF1}\\nwore off!",
+    "pt_br": "O {B_BUFF1} do {B_ATK_PREFIX1} passou!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnSeeded",
+    "file": "src/battle_message.c",
+    "en_len": 15,
+    "en": "{B_DEF_NAME_WITH_PREFIX} was seeded!",
+    "pt_br": "{B_DEF_NAME_WITH_PREFIX} foi semeado!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnEvadedAttack",
+    "file": "src/battle_message.c",
+    "en_len": 22,
+    "en": "{B_DEF_NAME_WITH_PREFIX} evaded\\nthe attack!",
+    "pt_br": "{B_DEF_NAME_WITH_PREFIX} evitou o ataque!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnSappedByLeechSeed",
+    "file": "src/battle_message.c",
+    "en_len": 37,
+    "en": "{B_ATK_NAME_WITH_PREFIX}'s health is\\nsapped by LEECH SEED!",
+    "pt_br": "A saúde de {B_ATK_NAME_WITH_PREFIX} é minada pela\\nSEMENTE DE LEECH!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnFastAsleep",
+    "file": "src/battle_message.c",
+    "en_len": 19,
+    "en": "{B_ATK_NAME_WITH_PREFIX} is fast\\nasleep.",
+    "pt_br": "{B_ATK_NAME_WITH_PREFIX} está dormindo\\nprofundamente.",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnWokeUp",
+    "file": "src/battle_message.c",
+    "en_len": 12,
+    "en": "{B_ATK_NAME_WITH_PREFIX} woke up!",
+    "pt_br": "{B_ATK_NAME_WITH_PREFIX} acordou!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnUproarKeptAwake",
+    "file": "src/battle_message.c",
+    "en_len": 31,
+    "en": "But {B_SCR_ACTIVE_NAME_WITH_PREFIX}'s UPROAR\\nkept it awake!",
+    "pt_br": "Mas o UPROAR do {B_SCR_ACTIVE_NAME_WITH_PREFIX} o\\nmanteve acordado!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnWokeUpInUproar",
+    "file": "src/battle_message.c",
+    "en_len": 26,
+    "en": "{B_ATK_NAME_WITH_PREFIX} woke up\\nin the UPROAR!",
+    "pt_br": "{B_ATK_NAME_WITH_PREFIX} acordou em alvoroço!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnCausedUproar",
+    "file": "src/battle_message.c",
+    "en_len": 21,
+    "en": "{B_ATK_NAME_WITH_PREFIX} caused\\nan UPROAR!",
+    "pt_br": "{B_ATK_NAME_WITH_PREFIX} causou um alvoroço!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnMakingUproar",
+    "file": "src/battle_message.c",
+    "en_len": 24,
+    "en": "{B_ATK_NAME_WITH_PREFIX} is making\\nan UPROAR!",
+    "pt_br": "{B_ATK_NAME_WITH_PREFIX} está fazendo um UPROAR!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnCalmedDown",
+    "file": "src/battle_message.c",
+    "en_len": 16,
+    "en": "{B_ATK_NAME_WITH_PREFIX} calmed down.",
+    "pt_br": "{B_ATK_NAME_WITH_PREFIX} se acalmou.",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnCantSleepInUproar",
+    "file": "src/battle_message.c",
+    "en_len": 33,
+    "en": "But {B_DEF_NAME_WITH_PREFIX} can't\\nsleep in an UPROAR!",
+    "pt_br": "Mas {B_DEF_NAME_WITH_PREFIX} não consegue dormir\\nem meio a um UPROAR!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnStockpiled",
+    "file": "src/battle_message.c",
+    "en_len": 18,
+    "en": "{B_ATK_NAME_WITH_PREFIX} STOCKPILED\\n{B_BUFF1}!",
+    "pt_br": "{B_ATK_NAME_WITH_PREFIX} ESTOQUE {B_BUFF1}!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnCantStockpile",
+    "file": "src/battle_message.c",
+    "en_len": 29,
+    "en": "{B_ATK_NAME_WITH_PREFIX} can't\\nSTOCKPILE any more!",
+    "pt_br": "{B_ATK_NAME_WITH_PREFIX} não pode mais ESTOQUE!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnCantSleepInUproar2",
+    "file": "src/battle_message.c",
+    "en_len": 33,
+    "en": "But {B_DEF_NAME_WITH_PREFIX} can't\\nsleep in an UPROAR!",
+    "pt_br": "Mas {B_DEF_NAME_WITH_PREFIX} não consegue dormir\\nem meio a um UPROAR!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_UproarKeptPkmnAwake",
+    "file": "src/battle_message.c",
+    "en_len": 30,
+    "en": "But the UPROAR kept\\n{B_DEF_NAME_WITH_PREFIX} awake!",
+    "pt_br": "Mas o UPROAR manteve {B_DEF_NAME_WITH_PREFIX}\\nacordado!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnStayedAwakeUsing",
+    "file": "src/battle_message.c",
+    "en_len": 30,
+    "en": "{B_DEF_NAME_WITH_PREFIX} stayed awake\\nusing its {B_DEF_ABILITY}!",
+    "pt_br": "{B_DEF_NAME_WITH_PREFIX} ficou acordado usando seu\\n{B_DEF_ABILITY}!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnStoringEnergy",
+    "file": "src/battle_message.c",
+    "en_len": 22,
+    "en": "{B_ATK_NAME_WITH_PREFIX} is storing\\nenergy!",
+    "pt_br": "{B_ATK_NAME_WITH_PREFIX} está armazenando energia!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnUnleashedEnergy",
+    "file": "src/battle_message.c",
+    "en_len": 21,
+    "en": "{B_ATK_NAME_WITH_PREFIX} unleashed\\nenergy!",
+    "pt_br": "{B_ATK_NAME_WITH_PREFIX} liberou energia!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnFatigueConfusion",
+    "file": "src/battle_message.c",
+    "en_len": 35,
+    "en": "{B_ATK_NAME_WITH_PREFIX} became\\nconfused due to fatigue!",
+    "pt_br": "{B_ATK_NAME_WITH_PREFIX} ficou confuso devido ao\\ncansaço!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnPickedUpItem",
+    "file": "src/battle_message.c",
+    "en_len": 19,
+    "en": "{B_PLAYER_NAME} picked up\\n¥{B_BUFF1}!\\p",
+    "pt_br": "{B_PLAYER_NAME} pegou ¥{B_BUFF1}!\\p",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnUnaffected",
+    "file": "src/battle_message.c",
+    "en_len": 18,
+    "en": "{B_DEF_NAME_WITH_PREFIX} is\\nunaffected!",
+    "pt_br": "{B_DEF_NAME_WITH_PREFIX} não é afetado!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnTransformedInto",
+    "file": "src/battle_message.c",
+    "en_len": 24,
+    "en": "{B_ATK_NAME_WITH_PREFIX} transformed\\ninto {B_BUFF1}!",
+    "pt_br": "{B_ATK_NAME_WITH_PREFIX} transformado em {B_BUFF1}!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnMadeSubstitute",
+    "file": "src/battle_message.c",
+    "en_len": 22,
+    "en": "{B_ATK_NAME_WITH_PREFIX} made\\na SUBSTITUTE!",
+    "pt_br": "{B_ATK_NAME_WITH_PREFIX} fez um SUBSTITUTO!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnHasSubstitute",
+    "file": "src/battle_message.c",
+    "en_len": 29,
+    "en": "{B_ATK_NAME_WITH_PREFIX} already\\nhas a SUBSTITUTE!",
+    "pt_br": "{B_ATK_NAME_WITH_PREFIX} já tem SUBSTITUTO!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_SubstituteDamaged",
+    "file": "src/battle_message.c",
+    "en_len": 36,
+    "en": "The SUBSTITUTE took damage\\nfor {B_DEF_NAME_WITH_PREFIX}!\\p",
+    "pt_br": "O SUBSTITUTO sofreu dano por\\n{B_DEF_NAME_WITH_PREFIX}!\\p",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnSubstituteFaded",
+    "file": "src/battle_message.c",
+    "en_len": 24,
+    "en": "{B_DEF_NAME_WITH_PREFIX}'s\\nSUBSTITUTE faded!\\p",
+    "pt_br": "O SUBSTITUTO do {B_DEF_NAME_WITH_PREFIX}\\ndesapareceu!\\p",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnMustRecharge",
+    "file": "src/battle_message.c",
+    "en_len": 18,
+    "en": "{B_ATK_NAME_WITH_PREFIX} must\\nrecharge!",
+    "pt_br": "{B_ATK_NAME_WITH_PREFIX} deve recarregar!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnRageBuilding",
+    "file": "src/battle_message.c",
+    "en_len": 23,
+    "en": "{B_DEF_NAME_WITH_PREFIX}'s RAGE\\nis building!",
+    "pt_br": "O RAGE do {B_DEF_NAME_WITH_PREFIX} está\\ncrescendo!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnMoveWasDisabled",
+    "file": "src/battle_message.c",
+    "en_len": 22,
+    "en": "{B_DEF_NAME_WITH_PREFIX}'s {B_BUFF1}\\nwas disabled!",
+    "pt_br": "O {B_BUFF1} do {B_DEF_NAME_WITH_PREFIX} foi\\ndesativado!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnMoveDisabledNoMore",
+    "file": "src/battle_message.c",
+    "en_len": 24,
+    "en": "{B_ATK_NAME_WITH_PREFIX} is disabled\\nno more!",
+    "pt_br": "{B_ATK_NAME_WITH_PREFIX} não está mais desativado!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnGotEncore",
+    "file": "src/battle_message.c",
+    "en_len": 18,
+    "en": "{B_DEF_NAME_WITH_PREFIX} got\\nan ENCORE!",
+    "pt_br": "{B_DEF_NAME_WITH_PREFIX} ganhou um BIS!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnEncoreEnded",
+    "file": "src/battle_message.c",
+    "en_len": 19,
+    "en": "{B_ATK_NAME_WITH_PREFIX}'s ENCORE\\nended!",
+    "pt_br": "O ENCORE do {B_ATK_NAME_WITH_PREFIX} terminou!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnTookAim",
+    "file": "src/battle_message.c",
+    "en_len": 19,
+    "en": "{B_ATK_NAME_WITH_PREFIX} took aim\\nat {B_DEF_NAME_WITH_PREFIX}!",
+    "pt_br": "{B_ATK_NAME_WITH_PREFIX} mirou em {B_DEF_NAME_WITH_PREFIX}!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnSketchedMove",
+    "file": "src/battle_message.c",
+    "en_len": 16,
+    "en": "{B_ATK_NAME_WITH_PREFIX} SKETCHED\\n{B_BUFF1}!",
+    "pt_br": "{B_ATK_NAME_WITH_PREFIX} ESBOÇOU {B_BUFF1}!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnTryingToTakeFoe",
+    "file": "src/battle_message.c",
+    "en_len": 38,
+    "en": "{B_ATK_NAME_WITH_PREFIX} is trying\\nto take its foe with it!",
+    "pt_br": "{B_ATK_NAME_WITH_PREFIX} está tentando levar seu\\ninimigo consigo!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnTookFoe",
+    "file": "src/battle_message.c",
+    "en_len": 20,
+    "en": "{B_DEF_NAME_WITH_PREFIX} took\\n{B_ATK_NAME_WITH_PREFIX} with it!",
+    "pt_br": "{B_DEF_NAME_WITH_PREFIX} levou {B_ATK_NAME_WITH_PREFIX} com ele!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnReducedPP",
+    "file": "src/battle_message.c",
+    "en_len": 23,
+    "en": "Reduced {B_DEF_NAME_WITH_PREFIX}'s\\n{B_BUFF1} by {B_BUFF2}!",
+    "pt_br": "{B_BUFF1} do {B_DEF_NAME_WITH_PREFIX} reduzido em\\n{B_BUFF2}!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnStoleItem",
+    "file": "src/battle_message.c",
+    "en_len": 18,
+    "en": "{B_ATK_NAME_WITH_PREFIX} stole\\n{B_DEF_NAME_WITH_PREFIX}'s {B_LAST_ITEM}!",
+    "pt_br": "{B_ATK_NAME_WITH_PREFIX} roubou {B_LAST_ITEM} de {B_DEF_NAME_WITH_PREFIX}!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_TargetCantEscapeNow",
+    "file": "src/battle_message.c",
+    "en_len": 21,
+    "en": "{B_DEF_NAME_WITH_PREFIX} can't\\nescape now!",
+    "pt_br": "{B_DEF_NAME_WITH_PREFIX} não pode escapar agora!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnFellIntoNightmare",
+    "file": "src/battle_message.c",
+    "en_len": 26,
+    "en": "{B_DEF_NAME_WITH_PREFIX} fell into\\na NIGHTMARE!",
+    "pt_br": "{B_DEF_NAME_WITH_PREFIX} caiu em um PESADELO!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnLockedInNightmare",
+    "file": "src/battle_message.c",
+    "en_len": 29,
+    "en": "{B_ATK_NAME_WITH_PREFIX} is locked\\nin a NIGHTMARE!",
+    "pt_br": "{B_ATK_NAME_WITH_PREFIX} está preso em um\\nPESADELO!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnLaidCurse",
+    "file": "src/battle_message.c",
+    "en_len": 42,
+    "en": "{B_ATK_NAME_WITH_PREFIX} cut its own HP and\\nlaid a CURSE on {B_DEF_NAME_WITH_PREFIX}!",
+    "pt_br": "{B_ATK_NAME_WITH_PREFIX} cortou seu próprio HP e\\nlançou uma MALDIÇÃO em {B_DEF_NAME_WITH_PREFIX}!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnAfflictedByCurse",
+    "file": "src/battle_message.c",
+    "en_len": 30,
+    "en": "{B_ATK_NAME_WITH_PREFIX} is afflicted\\nby the CURSE!",
+    "pt_br": "{B_ATK_NAME_WITH_PREFIX} é afetado pela MALDIÇÃO!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_SpikesScattered",
+    "file": "src/battle_message.c",
+    "en_len": 54,
+    "en": "SPIKES were scattered all around\\nthe opponent's side!",
+    "pt_br": "SPIKES foram espalhados por todo\\no lado do adversário!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnHurtBySpikes",
+    "file": "src/battle_message.c",
+    "en_len": 22,
+    "en": "{B_SCR_ACTIVE_NAME_WITH_PREFIX} is hurt\\nby SPIKES!",
+    "pt_br": "{B_SCR_ACTIVE_NAME_WITH_PREFIX} é ferido por SPIKES!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnIdentified",
+    "file": "src/battle_message.c",
+    "en_len": 18,
+    "en": "{B_ATK_NAME_WITH_PREFIX} identified\\n{B_DEF_NAME_WITH_PREFIX}!",
+    "pt_br": "{B_ATK_NAME_WITH_PREFIX} identificou {B_DEF_NAME_WITH_PREFIX}!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnPerishCountFell",
+    "file": "src/battle_message.c",
+    "en_len": 30,
+    "en": "{B_ATK_NAME_WITH_PREFIX}'s PERISH count\\nfell to {B_BUFF1}!",
+    "pt_br": "A contagem de PERISH de {B_ATK_NAME_WITH_PREFIX}\\ncaiu para {B_BUFF1}!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnBracedItself",
+    "file": "src/battle_message.c",
+    "en_len": 18,
+    "en": "{B_ATK_NAME_WITH_PREFIX} braced\\nitself!",
+    "pt_br": "{B_ATK_NAME_WITH_PREFIX} se preparou!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnEnduredHit",
+    "file": "src/battle_message.c",
+    "en_len": 20,
+    "en": "{B_DEF_NAME_WITH_PREFIX} ENDURED\\nthe hit!",
+    "pt_br": "{B_DEF_NAME_WITH_PREFIX} SUPORTOU o golpe!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_MagnitudeStrength",
+    "file": "src/battle_message.c",
+    "en_len": 14,
+    "en": "MAGNITUDE {B_BUFF1}!",
+    "pt_br": "MAGNITUDE {B_BUFF1}!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnCutHPMaxedAttack",
+    "file": "src/battle_message.c",
+    "en_len": 40,
+    "en": "{B_ATK_NAME_WITH_PREFIX} cut its own HP\\nand maximized ATTACK!",
+    "pt_br": "{B_ATK_NAME_WITH_PREFIX} cortou seu próprio HP e\\nmaximizou o ATAQUE!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnCopiedStatChanges",
+    "file": "src/battle_message.c",
+    "en_len": 29,
+    "en": "{B_ATK_NAME_WITH_PREFIX} copied\\n{B_DEF_NAME_WITH_PREFIX}'s stat changes!",
+    "pt_br": "{B_ATK_NAME_WITH_PREFIX} copiou as alterações de\\nestatísticas de {B_DEF_NAME_WITH_PREFIX}!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnGotFree",
+    "file": "src/battle_message.c",
+    "en_len": 24,
+    "en": "{B_ATK_NAME_WITH_PREFIX} got free of\\n{B_DEF_NAME_WITH_PREFIX}'s {B_BUFF1}!",
+    "pt_br": "{B_ATK_NAME_WITH_PREFIX} se livrou do {B_BUFF1} de\\n{B_DEF_NAME_WITH_PREFIX}!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnShedLeechSeed",
+    "file": "src/battle_message.c",
+    "en_len": 20,
+    "en": "{B_ATK_NAME_WITH_PREFIX} shed\\nLEECH SEED!",
+    "pt_br": "{B_ATK_NAME_WITH_PREFIX} derramou SEMENTE DE\\nSANGUÍSSIMA!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnBlewAwaySpikes",
+    "file": "src/battle_message.c",
+    "en_len": 21,
+    "en": "{B_ATK_NAME_WITH_PREFIX} blew away\\nSPIKES!",
+    "pt_br": "{B_ATK_NAME_WITH_PREFIX} explodiu SPIKES!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnFledFromBattle",
+    "file": "src/battle_message.c",
+    "en_len": 21,
+    "en": "{B_ATK_NAME_WITH_PREFIX} fled from\\nbattle!",
+    "pt_br": "{B_ATK_NAME_WITH_PREFIX} fugiu da batalha!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnForesawAttack",
+    "file": "src/battle_message.c",
+    "en_len": 22,
+    "en": "{B_ATK_NAME_WITH_PREFIX} foresaw\\nan attack!",
+    "pt_br": "{B_ATK_NAME_WITH_PREFIX} previu um ataque!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnTookAttack",
+    "file": "src/battle_message.c",
+    "en_len": 23,
+    "en": "{B_DEF_NAME_WITH_PREFIX} took the\\n{B_BUFF1} attack!",
+    "pt_br": "{B_DEF_NAME_WITH_PREFIX} recebeu o ataque {B_BUFF1}!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnChoseXAsDestiny",
+    "file": "src/battle_message.c",
+    "en_len": 28,
+    "en": "{B_ATK_NAME_WITH_PREFIX} chose\\n{B_CURRENT_MOVE} as its destiny!",
+    "pt_br": "{B_ATK_NAME_WITH_PREFIX} escolheu {B_CURRENT_MOVE} como\\ndestino!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnAttack",
+    "file": "src/battle_message.c",
+    "en_len": 13,
+    "en": "{B_BUFF1}'s attack!",
+    "pt_br": "O ataque de {B_BUFF1}!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnCenterAttention",
+    "file": "src/battle_message.c",
+    "en_len": 35,
+    "en": "{B_ATK_NAME_WITH_PREFIX} became the\\ncenter of attention!",
+    "pt_br": "{B_ATK_NAME_WITH_PREFIX} se tornou o centro das\\natenções!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnChargingPower",
+    "file": "src/battle_message.c",
+    "en_len": 25,
+    "en": "{B_ATK_NAME_WITH_PREFIX} began\\ncharging power!",
+    "pt_br": "{B_ATK_NAME_WITH_PREFIX} começou a carregar\\nenergia!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_NaturePowerTurnedInto",
+    "file": "src/battle_message.c",
+    "en_len": 29,
+    "en": "NATURE POWER turned into\\n{B_CURRENT_MOVE}!",
+    "pt_br": "O PODER DA NATUREZA se\\ntransformou em {B_CURRENT_MOVE}!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnStatusNormal",
+    "file": "src/battle_message.c",
+    "en_len": 32,
+    "en": "{B_ATK_NAME_WITH_PREFIX}'s status\\nreturned to normal!",
+    "pt_br": "O status do {B_ATK_NAME_WITH_PREFIX} voltou ao\\nnormal!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnSubjectedToTorment",
+    "file": "src/battle_message.c",
+    "en_len": 29,
+    "en": "{B_DEF_NAME_WITH_PREFIX} was subjected\\nto TORMENT!",
+    "pt_br": "{B_DEF_NAME_WITH_PREFIX} foi submetido a TORMENTO!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnTighteningFocus",
+    "file": "src/battle_message.c",
+    "en_len": 28,
+    "en": "{B_ATK_NAME_WITH_PREFIX} is tightening\\nits focus!",
+    "pt_br": "{B_ATK_NAME_WITH_PREFIX} está aumentando seu foco!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnFellForTaunt",
+    "file": "src/battle_message.c",
+    "en_len": 23,
+    "en": "{B_DEF_NAME_WITH_PREFIX} fell for\\nthe TAUNT!",
+    "pt_br": "{B_DEF_NAME_WITH_PREFIX} caiu no TAUNT!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnReadyToHelp",
+    "file": "src/battle_message.c",
+    "en_len": 24,
+    "en": "{B_ATK_NAME_WITH_PREFIX} is ready to\\nhelp {B_DEF_NAME_WITH_PREFIX}!",
+    "pt_br": "{B_ATK_NAME_WITH_PREFIX} está pronto para ajudar\\n{B_DEF_NAME_WITH_PREFIX}!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnSwitchedItems",
+    "file": "src/battle_message.c",
+    "en_len": 37,
+    "en": "{B_ATK_NAME_WITH_PREFIX} switched\\nitems with its opponent!",
+    "pt_br": "{B_ATK_NAME_WITH_PREFIX} trocou itens com seu\\noponente!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnObtainedX",
+    "file": "src/battle_message.c",
+    "en_len": 16,
+    "en": "{B_ATK_NAME_WITH_PREFIX} obtained\\n{B_BUFF1}.",
+    "pt_br": "{B_ATK_NAME_WITH_PREFIX} obteve {B_BUFF1}.",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnObtainedX2",
+    "file": "src/battle_message.c",
+    "en_len": 16,
+    "en": "{B_DEF_NAME_WITH_PREFIX} obtained\\n{B_BUFF2}.",
+    "pt_br": "{B_DEF_NAME_WITH_PREFIX} obteve {B_BUFF2}.",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnObtainedXYObtainedZ",
+    "file": "src/battle_message.c",
+    "en_len": 32,
+    "en": "{B_ATK_NAME_WITH_PREFIX} obtained\\n{B_BUFF1}.\\p{B_DEF_NAME_WITH_PREFIX} obtained\\n{B_BUFF2}.",
+    "pt_br": "{B_ATK_NAME_WITH_PREFIX} obteve {B_BUFF1}.\\p{B_DEF_NAME_WITH_PREFIX} obteve {B_BUFF2}.",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnCopiedFoe",
+    "file": "src/battle_message.c",
+    "en_len": 19,
+    "en": "{B_ATK_NAME_WITH_PREFIX} copied\\n{B_DEF_NAME_WITH_PREFIX}'s {B_DEF_ABILITY}!",
+    "pt_br": "{B_ATK_NAME_WITH_PREFIX} copiou {B_DEF_ABILITY} de {B_DEF_NAME_WITH_PREFIX}!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnMadeWish",
+    "file": "src/battle_message.c",
+    "en_len": 16,
+    "en": "{B_ATK_NAME_WITH_PREFIX} made a WISH!",
+    "pt_br": "{B_ATK_NAME_WITH_PREFIX} fez um DESEJO!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnWishCameTrue",
+    "file": "src/battle_message.c",
+    "en_len": 21,
+    "en": "{B_BUFF1}'s WISH\\ncame true!",
+    "pt_br": "O DESEJO do {B_BUFF1} se tornou\\nrealidade!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnPlantedRoots",
+    "file": "src/battle_message.c",
+    "en_len": 22,
+    "en": "{B_ATK_NAME_WITH_PREFIX} planted its roots!",
+    "pt_br": "{B_ATK_NAME_WITH_PREFIX} plantou suas raízes!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnAbsorbedNutrients",
+    "file": "src/battle_message.c",
+    "en_len": 38,
+    "en": "{B_ATK_NAME_WITH_PREFIX} absorbed\\nnutrients with its roots!",
+    "pt_br": "{B_ATK_NAME_WITH_PREFIX} absorveu nutrientes com\\nsuas raízes!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnAnchoredItself",
+    "file": "src/battle_message.c",
+    "en_len": 35,
+    "en": "{B_DEF_NAME_WITH_PREFIX} anchored\\nitself with its roots!",
+    "pt_br": "{B_DEF_NAME_WITH_PREFIX} ancorou-se nas suas\\nraízes!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnWasMadeDrowsy",
+    "file": "src/battle_message.c",
+    "en_len": 19,
+    "en": "{B_ATK_NAME_WITH_PREFIX} made\\n{B_DEF_NAME_WITH_PREFIX} drowsy!",
+    "pt_br": "{B_ATK_NAME_WITH_PREFIX} deixou {B_DEF_NAME_WITH_PREFIX} sonolento!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnKnockedOff",
+    "file": "src/battle_message.c",
+    "en_len": 24,
+    "en": "{B_ATK_NAME_WITH_PREFIX} knocked off\\n{B_DEF_NAME_WITH_PREFIX}'s {B_LAST_ITEM}!",
+    "pt_br": "{B_ATK_NAME_WITH_PREFIX} derrubou {B_LAST_ITEM} de\\n{B_DEF_NAME_WITH_PREFIX}!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnSwappedAbilities",
+    "file": "src/battle_message.c",
+    "en_len": 40,
+    "en": "{B_ATK_NAME_WITH_PREFIX} swapped abilities\\nwith its opponent!",
+    "pt_br": "{B_ATK_NAME_WITH_PREFIX} trocou habilidades com\\nseu oponente!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnSealedOpponentMove",
+    "file": "src/battle_message.c",
+    "en_len": 34,
+    "en": "{B_ATK_NAME_WITH_PREFIX} sealed the\\nopponent's move(s)!",
+    "pt_br": "{B_ATK_NAME_WITH_PREFIX} selou o(s) movimento(s) do\\noponente!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnWantsGrudge",
+    "file": "src/battle_message.c",
+    "en_len": 40,
+    "en": "{B_ATK_NAME_WITH_PREFIX} wants the\\nopponent to bear a GRUDGE!",
+    "pt_br": "{B_ATK_NAME_WITH_PREFIX} quer que o oponente\\nguarde rancor!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnLostPPGrudge",
+    "file": "src/battle_message.c",
+    "en_len": 43,
+    "en": "{B_ATK_NAME_WITH_PREFIX}'s {B_BUFF1} lost\\nall its PP due to the GRUDGE!",
+    "pt_br": "O {B_BUFF1} do {B_ATK_NAME_WITH_PREFIX} perdeu todo\\no seu PP devido ao GRUDGE!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnShroudedItself",
+    "file": "src/battle_message.c",
+    "en_len": 26,
+    "en": "{B_ATK_NAME_WITH_PREFIX} shrouded\\nitself in {B_CURRENT_MOVE}!",
+    "pt_br": "{B_ATK_NAME_WITH_PREFIX} envolveu-se em {B_CURRENT_MOVE}!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnMoveBounced",
+    "file": "src/battle_message.c",
+    "en_len": 40,
+    "en": "{B_ATK_NAME_WITH_PREFIX}'s {B_CURRENT_MOVE}\\nwas bounced back by MAGIC COAT!",
+    "pt_br": "O {B_CURRENT_MOVE} do {B_ATK_NAME_WITH_PREFIX} foi\\nrecuperado pelo MAGIC COAT!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnWaitsForTarget",
+    "file": "src/battle_message.c",
+    "en_len": 37,
+    "en": "{B_ATK_NAME_WITH_PREFIX} waits for its foe\\nto make a move!",
+    "pt_br": "{B_ATK_NAME_WITH_PREFIX} espera que seu inimigo\\nfaça um movimento!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnSnatchedMove",
+    "file": "src/battle_message.c",
+    "en_len": 23,
+    "en": "{B_DEF_NAME_WITH_PREFIX} SNATCHED\\n{B_SCR_ACTIVE_NAME_WITH_PREFIX}'s move!",
+    "pt_br": "{B_DEF_NAME_WITH_PREFIX} PEGOU o movimento de\\n{B_SCR_ACTIVE_NAME_WITH_PREFIX}!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_ElectricityWeakened",
+    "file": "src/battle_message.c",
+    "en_len": 34,
+    "en": "Electricity's power was\\nweakened!",
+    "pt_br": "O poder da eletricidade foi\\nenfraquecido!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_FireWeakened",
+    "file": "src/battle_message.c",
+    "en_len": 27,
+    "en": "Fire's power was\\nweakened!",
+    "pt_br": "O poder do fogo foi\\nenfraquecido!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_XFoundOneY",
+    "file": "src/battle_message.c",
+    "en_len": 17,
+    "en": "{B_ATK_NAME_WITH_PREFIX} found\\none {B_LAST_ITEM}!",
+    "pt_br": "{B_ATK_NAME_WITH_PREFIX} encontrou um {B_LAST_ITEM}!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_SoothingAroma",
+    "file": "src/battle_message.c",
+    "en_len": 42,
+    "en": "A soothing aroma wafted\\nthrough the area!",
+    "pt_br": "Um aroma suave flutuou pela\\nárea!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_ItemsCantBeUsedNow",
+    "file": "src/battle_message.c",
+    "en_len": 28,
+    "en": "Items can't be used now.{RAW FC 08 40}",
+    "pt_br": "Os itens não podem ser usados\\nagora.{RAW FC 08 40}",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_ForXCommaYZ",
+    "file": "src/battle_message.c",
+    "en_len": 14,
+    "en": "For {B_SCR_ACTIVE_NAME_WITH_PREFIX},\\n{B_LAST_ITEM} {B_BUFF1}",
+    "pt_br": "Para {B_SCR_ACTIVE_NAME_WITH_PREFIX}, {B_LAST_ITEM} {B_BUFF1}",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnUsedXToGetPumped",
+    "file": "src/battle_message.c",
+    "en_len": 22,
+    "en": "{B_SCR_ACTIVE_NAME_WITH_PREFIX} used\\n{B_LAST_ITEM} to hustle!",
+    "pt_br": "{B_SCR_ACTIVE_NAME_WITH_PREFIX} usou {B_LAST_ITEM} para se\\napressar!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnLostFocus",
+    "file": "src/battle_message.c",
+    "en_len": 37,
+    "en": "{B_ATK_NAME_WITH_PREFIX} lost its\\nfocus and couldn't move!",
+    "pt_br": "{B_ATK_NAME_WITH_PREFIX} perdeu o foco e não\\nconseguia se mover!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnWasDraggedOut",
+    "file": "src/battle_message.c",
+    "en_len": 21,
+    "en": "{B_DEF_NAME_WITH_PREFIX} was\\ndragged out!\\p",
+    "pt_br": "{B_DEF_NAME_WITH_PREFIX} foi arrastado!\\p",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_TheWallShattered",
+    "file": "src/battle_message.c",
+    "en_len": 20,
+    "en": "The wall shattered!",
+    "pt_br": "A parede quebrou!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_ButNoEffect",
+    "file": "src/battle_message.c",
+    "en_len": 22,
+    "en": "But it had no effect!",
+    "pt_br": "Mas não surtiu efeito!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnHasNoMovesLeft",
+    "file": "src/battle_message.c",
+    "en_len": 23,
+    "en": "{B_ACTIVE_NAME_WITH_PREFIX} has no\\nmoves left!\\p",
+    "pt_br": "{B_ACTIVE_NAME_WITH_PREFIX} não tem mais movimentos!\\p",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnMoveIsDisabled",
+    "file": "src/battle_message.c",
+    "en_len": 22,
+    "en": "{B_ACTIVE_NAME_WITH_PREFIX}'s {B_CURRENT_MOVE}\\nis disabled!\\p",
+    "pt_br": "O {B_CURRENT_MOVE} do {B_ACTIVE_NAME_WITH_PREFIX} está\\ndesativado!\\p",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnCantUseMoveTorment",
+    "file": "src/battle_message.c",
+    "en_len": 57,
+    "en": "{B_ACTIVE_NAME_WITH_PREFIX} can't use the same\\nmove in a row due to the TORMENT!\\p",
+    "pt_br": "{B_ACTIVE_NAME_WITH_PREFIX} não pode usar o mesmo\\nmovimento seguido devido ao\\lTORMENT!\\p",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnCantUseMoveTaunt",
+    "file": "src/battle_message.c",
+    "en_len": 34,
+    "en": "{B_ACTIVE_NAME_WITH_PREFIX} can't use\\n{B_CURRENT_MOVE} after the TAUNT!\\p",
+    "pt_br": "{B_ACTIVE_NAME_WITH_PREFIX} não pode usar {B_CURRENT_MOVE}\\napós o TAUNT!\\p",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnCantUseMoveSealed",
+    "file": "src/battle_message.c",
+    "en_len": 29,
+    "en": "{B_ACTIVE_NAME_WITH_PREFIX} can't use the\\nsealed {B_CURRENT_MOVE}!\\p",
+    "pt_br": "{B_ACTIVE_NAME_WITH_PREFIX} não pode usar o {B_CURRENT_MOVE}\\nselado!\\p",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnMadeItRain",
+    "file": "src/battle_message.c",
+    "en_len": 22,
+    "en": "{B_SCR_ACTIVE_NAME_WITH_PREFIX}'s {B_SCR_ACTIVE_ABILITY}\\nmade it rain!",
+    "pt_br": "O {B_SCR_ACTIVE_ABILITY} do {B_SCR_ACTIVE_NAME_WITH_PREFIX} fez chover!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnRaisedSpeed",
+    "file": "src/battle_message.c",
+    "en_len": 26,
+    "en": "{B_SCR_ACTIVE_NAME_WITH_PREFIX}'s {B_SCR_ACTIVE_ABILITY}\\nraised its SPEED!",
+    "pt_br": "O {B_SCR_ACTIVE_ABILITY} do {B_SCR_ACTIVE_NAME_WITH_PREFIX} aumentou sua\\nVELOCIDADE!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnProtectedBy",
+    "file": "src/battle_message.c",
+    "en_len": 24,
+    "en": "{B_DEF_NAME_WITH_PREFIX} was protected\\nby {B_DEF_ABILITY}!",
+    "pt_br": "{B_DEF_NAME_WITH_PREFIX} foi protegido por {B_DEF_ABILITY}!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnPreventsUsage",
+    "file": "src/battle_message.c",
+    "en_len": 35,
+    "en": "{B_DEF_NAME_WITH_PREFIX}'s {B_DEF_ABILITY}\\nprevents {B_ATK_NAME_WITH_PREFIX}\\lfrom using {B_CURRENT_MOVE}!",
+    "pt_br": "O {B_DEF_ABILITY} do {B_DEF_NAME_WITH_PREFIX} impede que o\\n{B_ATK_NAME_WITH_PREFIX} use o {B_CURRENT_MOVE}!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnRestoredHPUsing",
+    "file": "src/battle_message.c",
+    "en_len": 29,
+    "en": "{B_DEF_NAME_WITH_PREFIX} restored HP\\nusing its {B_DEF_ABILITY}!",
+    "pt_br": "{B_DEF_NAME_WITH_PREFIX} restaurou HP usando seu\\n{B_DEF_ABILITY}!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnsXMadeYUseless",
+    "file": "src/battle_message.c",
+    "en_len": 25,
+    "en": "{B_DEF_NAME_WITH_PREFIX}'s {B_DEF_ABILITY}\\nmade {B_CURRENT_MOVE} useless!",
+    "pt_br": "O {B_DEF_ABILITY} do {B_DEF_NAME_WITH_PREFIX} tornou o\\n{B_CURRENT_MOVE} inútil!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnChangedTypeWith",
+    "file": "src/battle_message.c",
+    "en_len": 29,
+    "en": "{B_DEF_NAME_WITH_PREFIX}'s {B_DEF_ABILITY}\\nmade it the {B_BUFF1} type!",
+    "pt_br": "O {B_DEF_ABILITY} do {B_DEF_NAME_WITH_PREFIX} tornou-o do\\ntipo {B_BUFF1}!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnPreventsParalysisWith",
+    "file": "src/battle_message.c",
+    "en_len": 28,
+    "en": "{B_EFF_NAME_WITH_PREFIX}'s {B_DEF_ABILITY}\\nprevents paralysis!",
+    "pt_br": "O {B_DEF_ABILITY} do {B_EFF_NAME_WITH_PREFIX} evita a\\nparalisia!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnPreventsRomanceWith",
+    "file": "src/battle_message.c",
+    "en_len": 26,
+    "en": "{B_DEF_NAME_WITH_PREFIX}'s {B_DEF_ABILITY}\\nprevents romance!",
+    "pt_br": "O {B_DEF_ABILITY} do {B_DEF_NAME_WITH_PREFIX} evita o\\nromance!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnPreventsPoisoningWith",
+    "file": "src/battle_message.c",
+    "en_len": 28,
+    "en": "{B_EFF_NAME_WITH_PREFIX}'s {B_DEF_ABILITY}\\nprevents poisoning!",
+    "pt_br": "O {B_DEF_ABILITY} do {B_EFF_NAME_WITH_PREFIX} evita\\nenvenenamento!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnPreventsConfusionWith",
+    "file": "src/battle_message.c",
+    "en_len": 28,
+    "en": "{B_DEF_NAME_WITH_PREFIX}'s {B_DEF_ABILITY}\\nprevents confusion!",
+    "pt_br": "O {B_DEF_ABILITY} do {B_DEF_NAME_WITH_PREFIX} evita\\nconfusão!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnRaisedFirePowerWith",
+    "file": "src/battle_message.c",
+    "en_len": 31,
+    "en": "{B_DEF_NAME_WITH_PREFIX}'s {B_DEF_ABILITY}\\nraised its FIRE power!",
+    "pt_br": "O {B_DEF_ABILITY} do {B_DEF_NAME_WITH_PREFIX} aumentou seu\\npoder de FOGO!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnAnchorsItselfWith",
+    "file": "src/battle_message.c",
+    "en_len": 27,
+    "en": "{B_DEF_NAME_WITH_PREFIX} anchors\\nitself with {B_DEF_ABILITY}!",
+    "pt_br": "{B_DEF_NAME_WITH_PREFIX} se ancora com {B_DEF_ABILITY}!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnCutsAttackWith",
+    "file": "src/battle_message.c",
+    "en_len": 26,
+    "en": "{B_SCR_ACTIVE_NAME_WITH_PREFIX}'s {B_SCR_ACTIVE_ABILITY}\\ncuts {B_DEF_NAME_WITH_PREFIX}'s ATTACK!",
+    "pt_br": "O {B_SCR_ACTIVE_ABILITY} de {B_SCR_ACTIVE_NAME_WITH_PREFIX} corta o\\nATAQUE de {B_DEF_NAME_WITH_PREFIX}!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnPreventsStatLossWith",
+    "file": "src/battle_message.c",
+    "en_len": 28,
+    "en": "{B_SCR_ACTIVE_NAME_WITH_PREFIX}'s {B_SCR_ACTIVE_ABILITY}\\nprevents stat loss!",
+    "pt_br": "O {B_SCR_ACTIVE_ABILITY} do {B_SCR_ACTIVE_NAME_WITH_PREFIX} evita perda\\nde estatísticas!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnHurtsWith",
+    "file": "src/battle_message.c",
+    "en_len": 17,
+    "en": "{B_DEF_NAME_WITH_PREFIX}'s {B_DEF_ABILITY}\\nhurt {B_ATK_NAME_WITH_PREFIX}!",
+    "pt_br": "O {B_DEF_ABILITY} do {B_DEF_NAME_WITH_PREFIX} machucou o\\n{B_ATK_NAME_WITH_PREFIX}!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnTraced",
+    "file": "src/battle_message.c",
+    "en_len": 19,
+    "en": "{B_SCR_ACTIVE_NAME_WITH_PREFIX} TRACED\\n{B_BUFF1}'s {B_BUFF2}!",
+    "pt_br": "{B_SCR_ACTIVE_NAME_WITH_PREFIX} RASTREOU {B_BUFF2} de\\n{B_BUFF1}!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnsXPreventsBurns",
+    "file": "src/battle_message.c",
+    "en_len": 24,
+    "en": "{B_EFF_NAME_WITH_PREFIX}'s {B_EFF_ABILITY}\\nprevents burns!",
+    "pt_br": "O {B_EFF_ABILITY} do {B_EFF_NAME_WITH_PREFIX} evita\\nqueimaduras!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnsXBlocksY",
+    "file": "src/battle_message.c",
+    "en_len": 19,
+    "en": "{B_DEF_NAME_WITH_PREFIX}'s {B_DEF_ABILITY}\\nblocks {B_CURRENT_MOVE}!",
+    "pt_br": "O {B_DEF_ABILITY} do {B_DEF_NAME_WITH_PREFIX} bloqueia o\\n{B_CURRENT_MOVE}!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnsXBlocksY2",
+    "file": "src/battle_message.c",
+    "en_len": 19,
+    "en": "{B_SCR_ACTIVE_NAME_WITH_PREFIX}'s {B_SCR_ACTIVE_ABILITY}\\nblocks {B_CURRENT_MOVE}!",
+    "pt_br": "O {B_SCR_ACTIVE_ABILITY} do {B_SCR_ACTIVE_NAME_WITH_PREFIX} bloqueia o\\n{B_CURRENT_MOVE}!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnsXRestoredHPALittle2",
+    "file": "src/battle_message.c",
+    "en_len": 34,
+    "en": "{B_ATK_NAME_WITH_PREFIX}'s {B_ATK_ABILITY}\\nrestored its HP a little!",
+    "pt_br": "O {B_ATK_ABILITY} do {B_ATK_NAME_WITH_PREFIX} restaurou um\\npouco o seu HP!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnsXWhippedUpSandstorm",
+    "file": "src/battle_message.c",
+    "en_len": 32,
+    "en": "{B_SCR_ACTIVE_NAME_WITH_PREFIX}'s {B_SCR_ACTIVE_ABILITY}\\nwhipped up a sandstorm!",
+    "pt_br": "O {B_SCR_ACTIVE_ABILITY} do {B_SCR_ACTIVE_NAME_WITH_PREFIX} provocou uma\\ntempestade de areia!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnsXIntensifiedSun",
+    "file": "src/battle_message.c",
+    "en_len": 36,
+    "en": "{B_SCR_ACTIVE_NAME_WITH_PREFIX}'s {B_SCR_ACTIVE_ABILITY}\\nintensified the sun's rays!",
+    "pt_br": "O {B_SCR_ACTIVE_ABILITY} do {B_SCR_ACTIVE_NAME_WITH_PREFIX} intensificou\\nos raios solares!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnsXPreventsYLoss",
+    "file": "src/battle_message.c",
+    "en_len": 26,
+    "en": "{B_SCR_ACTIVE_NAME_WITH_PREFIX}'s {B_SCR_ACTIVE_ABILITY}\\nprevents {B_BUFF1} loss!",
+    "pt_br": "O {B_SCR_ACTIVE_ABILITY} do {B_SCR_ACTIVE_NAME_WITH_PREFIX} evita a\\nperda do {B_BUFF1}!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnsXInfatuatedY",
+    "file": "src/battle_message.c",
+    "en_len": 23,
+    "en": "{B_DEF_NAME_WITH_PREFIX}'s {B_DEF_ABILITY}\\ninfatuated {B_ATK_NAME_WITH_PREFIX}!",
+    "pt_br": "O {B_DEF_ABILITY} de {B_DEF_NAME_WITH_PREFIX} apaixonou\\n{B_ATK_NAME_WITH_PREFIX}!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnsXMadeYIneffective",
+    "file": "src/battle_message.c",
+    "en_len": 29,
+    "en": "{B_DEF_NAME_WITH_PREFIX}'s {B_DEF_ABILITY}\\nmade {B_CURRENT_MOVE} ineffective!",
+    "pt_br": "O {B_DEF_ABILITY} do {B_DEF_NAME_WITH_PREFIX} tornou o\\n{B_CURRENT_MOVE} ineficaz!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnsXCuredYProblem",
+    "file": "src/battle_message.c",
+    "en_len": 30,
+    "en": "{B_SCR_ACTIVE_NAME_WITH_PREFIX}'s {B_SCR_ACTIVE_ABILITY}\\ncured its {B_BUFF1} problem!",
+    "pt_br": "O {B_SCR_ACTIVE_ABILITY} do {B_SCR_ACTIVE_NAME_WITH_PREFIX} curou seu\\nproblema {B_BUFF1}!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_ItSuckedLiquidOoze",
+    "file": "src/battle_message.c",
+    "en_len": 30,
+    "en": "It sucked up the\\nLIQUID OOZE!",
+    "pt_br": "Ele sugou a LAMA LÍQUIDA!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnTransformed",
+    "file": "src/battle_message.c",
+    "en_len": 16,
+    "en": "{B_SCR_ACTIVE_NAME_WITH_PREFIX} transformed!",
+    "pt_br": "{B_SCR_ACTIVE_NAME_WITH_PREFIX} transformado!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnsXTookAttack",
+    "file": "src/battle_message.c",
+    "en_len": 25,
+    "en": "{B_DEF_NAME_WITH_PREFIX}'s {B_DEF_ABILITY}\\ntook the attack!",
+    "pt_br": "O {B_DEF_ABILITY} de {B_DEF_NAME_WITH_PREFIX} assumiu o\\nataque!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:gText_PkmnsXPreventsSwitching",
+    "file": "src/battle_message.c",
+    "en_len": 29,
+    "en": "{B_BUFF1}'s {B_LAST_ABILITY}\\nprevents switching!\\p",
+    "pt_br": "O {B_LAST_ABILITY} do {B_BUFF1} evita a\\ntroca!\\p",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PreventedFromWorking",
+    "file": "src/battle_message.c",
+    "en_len": 40,
+    "en": "{B_DEF_NAME_WITH_PREFIX}'s {B_DEF_ABILITY}\\nprevented {B_SCR_ACTIVE_NAME_WITH_PREFIX}'s\\l{B_BUFF1} from working!",
+    "pt_br": "O {B_DEF_ABILITY} do {B_DEF_NAME_WITH_PREFIX} impediu que\\no {B_BUFF1} do {B_SCR_ACTIVE_NAME_WITH_PREFIX} funcionasse!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnsXMadeItIneffective",
+    "file": "src/battle_message.c",
+    "en_len": 29,
+    "en": "{B_SCR_ACTIVE_NAME_WITH_PREFIX}'s {B_SCR_ACTIVE_ABILITY}\\nmade it ineffective!",
+    "pt_br": "O {B_SCR_ACTIVE_ABILITY} do {B_SCR_ACTIVE_NAME_WITH_PREFIX} tornou-o\\nineficaz!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnsXPreventsFlinching",
+    "file": "src/battle_message.c",
+    "en_len": 28,
+    "en": "{B_EFF_NAME_WITH_PREFIX}'s {B_EFF_ABILITY}\\nprevents flinching!",
+    "pt_br": "O {B_EFF_ABILITY} do {B_EFF_NAME_WITH_PREFIX} evita\\nvacilar!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnsXPreventsYsZ",
+    "file": "src/battle_message.c",
+    "en_len": 39,
+    "en": "{B_ATK_NAME_WITH_PREFIX}'s {B_ATK_ABILITY}\\nprevents {B_DEF_NAME_WITH_PREFIX}'s\\l{B_DEF_ABILITY} from working!",
+    "pt_br": "O {B_ATK_ABILITY} do {B_ATK_NAME_WITH_PREFIX} impede que o\\n{B_DEF_ABILITY} do {B_DEF_NAME_WITH_PREFIX} funcione!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnsXCuredItsYProblem",
+    "file": "src/battle_message.c",
+    "en_len": 30,
+    "en": "{B_SCR_ACTIVE_NAME_WITH_PREFIX}'s {B_SCR_ACTIVE_ABILITY}\\ncured its {B_BUFF1} problem!",
+    "pt_br": "O {B_SCR_ACTIVE_ABILITY} do {B_SCR_ACTIVE_NAME_WITH_PREFIX} curou seu\\nproblema {B_BUFF1}!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnsXHadNoEffectOnY",
+    "file": "src/battle_message.c",
+    "en_len": 29,
+    "en": "{B_SCR_ACTIVE_NAME_WITH_PREFIX}'s {B_SCR_ACTIVE_ABILITY}\\nhad no effect on {B_EFF_NAME_WITH_PREFIX}!",
+    "pt_br": "O {B_SCR_ACTIVE_ABILITY} do {B_SCR_ACTIVE_NAME_WITH_PREFIX} não teve\\nefeito no {B_EFF_NAME_WITH_PREFIX}!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_TooScaredToMove",
+    "file": "src/battle_message.c",
+    "en_len": 26,
+    "en": "{B_ATK_NAME_WITH_PREFIX} is too scared to move!",
+    "pt_br": "{B_ATK_NAME_WITH_PREFIX} está com muito medo de se\\nmover!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_GetOutGetOut",
+    "file": "src/battle_message.c",
+    "en_len": 27,
+    "en": "GHOST: Get out…… Get out……",
+    "pt_br": "FANTASMA: Saia…… Saia……",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_StatSharply",
+    "file": "src/battle_message.c",
+    "en_len": 9,
+    "en": "sharply ",
+    "pt_br": "bruscamente",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:gBattleText_Rose",
+    "file": "src/battle_message.c",
+    "en_len": 6,
+    "en": "rose!",
+    "pt_br": "rosa!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_StatHarshly",
+    "file": "src/battle_message.c",
+    "en_len": 9,
+    "en": "harshly ",
+    "pt_br": "duramente",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_StatFell",
+    "file": "src/battle_message.c",
+    "en_len": 6,
+    "en": "fell!",
+    "pt_br": "caiu!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_UsingItemTheStatOfPkmnRose",
+    "file": "src/battle_message.c",
+    "en_len": 26,
+    "en": "Using {B_LAST_ITEM}, the {B_BUFF1}\\nof {B_SCR_ACTIVE_NAME_WITH_PREFIX} {B_BUFF2}",
+    "pt_br": "Usando {B_LAST_ITEM}, o {B_BUFF1} de\\n{B_SCR_ACTIVE_NAME_WITH_PREFIX} {B_BUFF2}",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_StatsWontIncrease2",
+    "file": "src/battle_message.c",
+    "en_len": 32,
+    "en": "{B_ATK_NAME_WITH_PREFIX}'s stats won't\\ngo any higher!",
+    "pt_br": "As estatísticas do {B_ATK_NAME_WITH_PREFIX} não\\nirão aumentar!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_StatsWontDecrease2",
+    "file": "src/battle_message.c",
+    "en_len": 31,
+    "en": "{B_DEF_NAME_WITH_PREFIX}'s stats won't\\ngo any lower!",
+    "pt_br": "As estatísticas do {B_DEF_NAME_WITH_PREFIX} não\\nirão diminuir!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_CriticalHit",
+    "file": "src/battle_message.c",
+    "en_len": 16,
+    "en": "A critical hit!",
+    "pt_br": "Um golpe crítico!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_OneHitKO",
+    "file": "src/battle_message.c",
+    "en_len": 19,
+    "en": "It's a one-hit KO!",
+    "pt_br": "É um nocaute de um golpe!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_AndEllipsis",
+    "file": "src/battle_message.c",
+    "en_len": 6,
+    "en": "And…\\p",
+    "pt_br": "E…\\p",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_HMMovesCantBeForgotten",
+    "file": "src/battle_message.c",
+    "en_len": 34,
+    "en": "HM moves can't be\\nforgotten now.\\p",
+    "pt_br": "Os movimentos HM não podem ser\\nesquecidos agora.\\p",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_NotVeryEffective",
+    "file": "src/battle_message.c",
+    "en_len": 25,
+    "en": "It's not very effective…",
+    "pt_br": "Não é muito eficaz…",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_SuperEffective",
+    "file": "src/battle_message.c",
+    "en_len": 22,
+    "en": "It's super effective!",
+    "pt_br": "É super eficaz!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_GotAwaySafely",
+    "file": "src/battle_message.c",
+    "en_len": 22,
+    "en": "{RAW FC 10 11 00}Got away safely!\\p",
+    "pt_br": "{RAW FC 10 11 00}Saí com segurança!\\p",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnFledUsingIts",
+    "file": "src/battle_message.c",
+    "en_len": 27,
+    "en": "{RAW FC 10 11 00}{B_ATK_NAME_WITH_PREFIX} fled\\nusing its {B_LAST_ITEM}!\\p",
+    "pt_br": "{RAW FC 10 11 00}{B_ATK_NAME_WITH_PREFIX} fugiu usando seu {B_LAST_ITEM}!\\p",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnFledUsing",
+    "file": "src/battle_message.c",
+    "en_len": 23,
+    "en": "{RAW FC 10 11 00}{B_ATK_NAME_WITH_PREFIX} fled\\nusing {B_ATK_ABILITY}!\\p",
+    "pt_br": "{RAW FC 10 11 00}{B_ATK_NAME_WITH_PREFIX} fugiu usando {B_ATK_ABILITY}!\\p",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_WildPkmnFled",
+    "file": "src/battle_message.c",
+    "en_len": 18,
+    "en": "{RAW FC 10 11 00}Wild {B_BUFF1} fled!",
+    "pt_br": "{RAW FC 10 11 00}Wild {B_BUFF1} fugiu!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PlayerDefeatedLinkTrainer",
+    "file": "src/battle_message.c",
+    "en_len": 20,
+    "en": "Player defeated\\n{B_LINK_OPPONENT1_NAME}!",
+    "pt_br": "Jogador derrotou {B_LINK_OPPONENT1_NAME}!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_TwoLinkTrainersDefeated",
+    "file": "src/battle_message.c",
+    "en_len": 23,
+    "en": "Player beat {B_LINK_OPPONENT1_NAME}\\nand {B_LINK_OPPONENT2_NAME}!",
+    "pt_br": "Jogador venceu {B_LINK_OPPONENT1_NAME} e {B_LINK_OPPONENT2_NAME}!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PlayerLostAgainstLinkTrainer",
+    "file": "src/battle_message.c",
+    "en_len": 24,
+    "en": "Player lost against\\n{B_LINK_OPPONENT1_NAME}!",
+    "pt_br": "Jogador perdeu contra {B_LINK_OPPONENT1_NAME}!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PlayerLostToTwo",
+    "file": "src/battle_message.c",
+    "en_len": 26,
+    "en": "Player lost to {B_LINK_OPPONENT1_NAME}\\nand {B_LINK_OPPONENT2_NAME}!",
+    "pt_br": "Jogador perdeu para {B_LINK_OPPONENT1_NAME} e\\n{B_LINK_OPPONENT2_NAME}!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PlayerBattledToDrawLinkTrainer",
+    "file": "src/battle_message.c",
+    "en_len": 37,
+    "en": "Player battled to a draw against\\n{B_LINK_OPPONENT1_NAME}!",
+    "pt_br": "O jogador lutou pelo empate\\ncontra {B_LINK_OPPONENT1_NAME}!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PlayerBattledToDrawVsTwo",
+    "file": "src/battle_message.c",
+    "en_len": 44,
+    "en": "Player battled to a draw against\\n{B_LINK_OPPONENT1_NAME} and {B_LINK_OPPONENT2_NAME}!",
+    "pt_br": "O jogador lutou pelo empate\\ncontra {B_LINK_OPPONENT1_NAME} e {B_LINK_OPPONENT2_NAME}!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_TwoWildFled",
+    "file": "src/battle_message.c",
+    "en_len": 20,
+    "en": "{RAW FC 10 11 00}{B_LINK_OPPONENT1_NAME} and\\n{B_LINK_OPPONENT2_NAME} fled!",
+    "pt_br": "{RAW FC 10 11 00}{B_LINK_OPPONENT1_NAME} e {B_LINK_OPPONENT2_NAME} fugiram!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_NoRunningFromTrainers",
+    "file": "src/battle_message.c",
+    "en_len": 47,
+    "en": "No! There's no running\\nfrom a TRAINER battle!\\p",
+    "pt_br": "Não! Não há como fugir de uma\\nbatalha de TREINADOR!\\p",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_CantEscape",
+    "file": "src/battle_message.c",
+    "en_len": 15,
+    "en": "Can't escape!\\p",
+    "pt_br": "Não posso escapar!\\p",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_ButNothingHappened",
+    "file": "src/battle_message.c",
+    "en_len": 22,
+    "en": "But nothing happened!",
+    "pt_br": "Mas nada aconteceu!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_ButItFailed",
+    "file": "src/battle_message.c",
+    "en_len": 15,
+    "en": "But it failed!",
+    "pt_br": "Mas falhou!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_ItHurtConfusion",
+    "file": "src/battle_message.c",
+    "en_len": 33,
+    "en": "It hurt itself in its\\nconfusion!",
+    "pt_br": "Ele se machucou em sua confusão!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_MirrorMoveFailed",
+    "file": "src/battle_message.c",
+    "en_len": 24,
+    "en": "The MIRROR MOVE failed!",
+    "pt_br": "O MOVIMENTO DO ESPELHO falhou!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_StartedToRain",
+    "file": "src/battle_message.c",
+    "en_len": 20,
+    "en": "It started to rain!",
+    "pt_br": "Começou a chover!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_DownpourStarted",
+    "file": "src/battle_message.c",
+    "en_len": 20,
+    "en": "A downpour started!",
+    "pt_br": "Começou uma chuva torrencial!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_RainContinues",
+    "file": "src/battle_message.c",
+    "en_len": 24,
+    "en": "Rain continues to fall.",
+    "pt_br": "A chuva continua a cair.",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_DownpourContinues",
+    "file": "src/battle_message.c",
+    "en_len": 24,
+    "en": "The downpour continues.",
+    "pt_br": "A chuva continua.",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_RainStopped",
+    "file": "src/battle_message.c",
+    "en_len": 18,
+    "en": "The rain stopped.",
+    "pt_br": "A chuva parou.",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_SandstormBrewed",
+    "file": "src/battle_message.c",
+    "en_len": 20,
+    "en": "A sandstorm brewed!",
+    "pt_br": "Uma tempestade de areia se\\nformou!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_SandstormRages",
+    "file": "src/battle_message.c",
+    "en_len": 21,
+    "en": "The sandstorm rages.",
+    "pt_br": "A tempestade de areia se\\nintensifica.",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_SandstormSubsided",
+    "file": "src/battle_message.c",
+    "en_len": 24,
+    "en": "The sandstorm subsided.",
+    "pt_br": "A tempestade de areia diminuiu.",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_SunlightGotBright",
+    "file": "src/battle_message.c",
+    "en_len": 25,
+    "en": "The sunlight got bright!",
+    "pt_br": "A luz do sol ficou brilhante!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_SunlightStrong",
+    "file": "src/battle_message.c",
+    "en_len": 24,
+    "en": "The sunlight is strong.",
+    "pt_br": "A luz do sol é forte.",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_SunlightFaded",
+    "file": "src/battle_message.c",
+    "en_len": 20,
+    "en": "The sunlight faded.",
+    "pt_br": "A luz do sol desapareceu.",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_StartedHail",
+    "file": "src/battle_message.c",
+    "en_len": 20,
+    "en": "It started to hail!",
+    "pt_br": "Começou a chover granizo!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_HailContinues",
+    "file": "src/battle_message.c",
+    "en_len": 24,
+    "en": "Hail continues to fall.",
+    "pt_br": "O granizo continua a cair.",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_HailStopped",
+    "file": "src/battle_message.c",
+    "en_len": 18,
+    "en": "The hail stopped.",
+    "pt_br": "O granizo parou.",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_FailedToSpitUp",
+    "file": "src/battle_message.c",
+    "en_len": 34,
+    "en": "But it failed to SPIT UP\\na thing!",
+    "pt_br": "Mas não conseguiu cuspir nada!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_FailedToSwallow",
+    "file": "src/battle_message.c",
+    "en_len": 34,
+    "en": "But it failed to SWALLOW\\na thing!",
+    "pt_br": "Mas não conseguiu engolir nada!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_WindBecameHeatWave",
+    "file": "src/battle_message.c",
+    "en_len": 34,
+    "en": "The wind turned into a\\nHEAT WAVE!",
+    "pt_br": "O vento se transformou em ONDA\\nDE CALOR!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_StatChangesGone",
+    "file": "src/battle_message.c",
+    "en_len": 34,
+    "en": "All stat changes were\\neliminated!",
+    "pt_br": "Todas as alterações de\\nestatísticas foram eliminadas!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_CoinsScattered",
+    "file": "src/battle_message.c",
+    "en_len": 28,
+    "en": "Coins scattered everywhere!",
+    "pt_br": "Moedas espalhadas por toda\\nparte!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_TooWeakForSubstitute",
+    "file": "src/battle_message.c",
+    "en_len": 38,
+    "en": "It was too weak to make\\na SUBSTITUTE!",
+    "pt_br": "Estava fraco demais para fazer\\num SUBSTITUTO!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_SharedPain",
+    "file": "src/battle_message.c",
+    "en_len": 32,
+    "en": "The battlers shared\\ntheir pain!",
+    "pt_br": "Os batalhadores compartilharam\\nsua dor!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_BellChimed",
+    "file": "src/battle_message.c",
+    "en_len": 15,
+    "en": "A bell chimed!",
+    "pt_br": "Um sino tocou!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_FaintInThree",
+    "file": "src/battle_message.c",
+    "en_len": 48,
+    "en": "All affected POKéMON will\\nfaint in three turns!",
+    "pt_br": "Todos os POKÉMON afetados\\ndesmaiarão em três turnos!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_NoPPLeft",
+    "file": "src/battle_message.c",
+    "en_len": 35,
+    "en": "There's no PP left for\\nthis move!\\p",
+    "pt_br": "Não sobrou nenhum PP para esta\\nmudança!\\p",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_ButNoPPLeft",
+    "file": "src/battle_message.c",
+    "en_len": 39,
+    "en": "But there was no PP left\\nfor the move!",
+    "pt_br": "Mas não sobrou nenhum PP para a\\nmudança!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnIgnoresAsleep",
+    "file": "src/battle_message.c",
+    "en_len": 32,
+    "en": "{B_ATK_NAME_WITH_PREFIX} ignored\\norders while asleep!",
+    "pt_br": "{B_ATK_NAME_WITH_PREFIX} ignorou ordens enquanto\\ndormia!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnIgnoredOrders",
+    "file": "src/battle_message.c",
+    "en_len": 19,
+    "en": "{B_ATK_NAME_WITH_PREFIX} ignored\\norders!",
+    "pt_br": "{B_ATK_NAME_WITH_PREFIX} ignorou pedidos!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnBeganToNap",
+    "file": "src/battle_message.c",
+    "en_len": 17,
+    "en": "{B_ATK_NAME_WITH_PREFIX} began to nap!",
+    "pt_br": "{B_ATK_NAME_WITH_PREFIX} começou a tirar uma\\nsoneca!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnLoafing",
+    "file": "src/battle_message.c",
+    "en_len": 22,
+    "en": "{B_ATK_NAME_WITH_PREFIX} is\\nloafing around!",
+    "pt_br": "{B_ATK_NAME_WITH_PREFIX} está vagando por aí!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnWontObey",
+    "file": "src/battle_message.c",
+    "en_len": 15,
+    "en": "{B_ATK_NAME_WITH_PREFIX} won't\\nobey!",
+    "pt_br": "{B_ATK_NAME_WITH_PREFIX} não obedecerá!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnTurnedAway",
+    "file": "src/battle_message.c",
+    "en_len": 16,
+    "en": "{B_ATK_NAME_WITH_PREFIX} turned away!",
+    "pt_br": "{B_ATK_NAME_WITH_PREFIX} virou-se!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnPretendNotNotice",
+    "file": "src/battle_message.c",
+    "en_len": 28,
+    "en": "{B_ATK_NAME_WITH_PREFIX} pretended\\nnot to notice!",
+    "pt_br": "{B_ATK_NAME_WITH_PREFIX} fingiu não notar!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_EnemyAboutToSwitchPkmn",
+    "file": "src/battle_message.c",
+    "en_len": 50,
+    "en": "{B_TRAINER1_CLASS} {B_TRAINER1_NAME} is\\nabout to use {B_BUFF2}.\\pWill {B_PLAYER_NAME} change\\nPOKéMON?",
+    "pt_br": "{B_TRAINER1_CLASS} {B_TRAINER1_NAME} está prestes a\\nusar {B_BUFF2}.\\p{B_PLAYER_NAME} mudará POKÉMON?",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnLearnedMove2",
+    "file": "src/battle_message.c",
+    "en_len": 15,
+    "en": "{B_ATK_NAME_WITH_PREFIX} learned\\n{B_BUFF1}!",
+    "pt_br": "{B_ATK_NAME_WITH_PREFIX} aprendeu {B_BUFF1}!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PlayerDefeatedLinkTrainerTrainer1",
+    "file": "src/battle_message.c",
+    "en_len": 24,
+    "en": "Player defeated\\n{B_TRAINER1_CLASS} {B_TRAINER1_NAME}!\\p",
+    "pt_br": "Jogador derrotou {B_TRAINER1_CLASS} {B_TRAINER1_NAME}!\\p",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_ThrewARock",
+    "file": "src/battle_message.c",
+    "en_len": 27,
+    "en": "{B_PLAYER_NAME} threw a ROCK\\nat the {B_OPPONENT_MON1_NAME}!",
+    "pt_br": "{B_PLAYER_NAME} jogou uma pedra no\\n{B_OPPONENT_MON1_NAME}!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_ThrewSomeBait",
+    "file": "src/battle_message.c",
+    "en_len": 30,
+    "en": "{B_PLAYER_NAME} threw some BAIT\\nat the {B_OPPONENT_MON1_NAME}!",
+    "pt_br": "{B_PLAYER_NAME} jogou uma ISCA no\\n{B_OPPONENT_MON1_NAME}!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnWatchingCarefully",
+    "file": "src/battle_message.c",
+    "en_len": 26,
+    "en": "{B_OPPONENT_MON1_NAME} is watching\\ncarefully!",
+    "pt_br": "{B_OPPONENT_MON1_NAME} está observando com\\natenção!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnIsAngry",
+    "file": "src/battle_message.c",
+    "en_len": 13,
+    "en": "{B_OPPONENT_MON1_NAME} is angry!",
+    "pt_br": "{B_OPPONENT_MON1_NAME} está com raiva!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnIsEating",
+    "file": "src/battle_message.c",
+    "en_len": 14,
+    "en": "{B_OPPONENT_MON1_NAME} is eating!",
+    "pt_br": "{B_OPPONENT_MON1_NAME} está comendo!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_OutOfSafariBalls",
+    "file": "src/battle_message.c",
+    "en_len": 55,
+    "en": "{RAW FC 10 42 00}ANNOUNCER: You're out of\\nSAFARI BALLS! Game over!\\p",
+    "pt_br": "{RAW FC 10 42 00}ANNOUNCER: Você está sem BOLAS\\nDE SAFARI! Game Over!\\p",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_WildPkmnAppeared",
+    "file": "src/battle_message.c",
+    "en_len": 19,
+    "en": "Wild {B_OPPONENT_MON1_NAME} appeared!\\p",
+    "pt_br": "Selvagem {B_OPPONENT_MON1_NAME} apareceu!\\p",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_WildPkmnAppeared2",
+    "file": "src/battle_message.c",
+    "en_len": 19,
+    "en": "Wild {B_OPPONENT_MON1_NAME} appeared!\\p",
+    "pt_br": "Selvagem {B_OPPONENT_MON1_NAME} apareceu!\\p",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_WildPkmnAppearedPause",
+    "file": "src/battle_message.c",
+    "en_len": 21,
+    "en": "Wild {B_OPPONENT_MON1_NAME} appeared!{RAW FC 08 7F}",
+    "pt_br": "Selvagem {B_OPPONENT_MON1_NAME}\\napareceu!{RAW FC 08 7F}",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_TwoWildPkmnAppeared",
+    "file": "src/battle_message.c",
+    "en_len": 26,
+    "en": "Wild {B_OPPONENT_MON1_NAME} and\\n{B_OPPONENT_MON2_NAME} appeared!\\p",
+    "pt_br": "Wild {B_OPPONENT_MON1_NAME} e {B_OPPONENT_MON2_NAME}\\napareceram!\\p",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_GhostAppearedCantId",
+    "file": "src/battle_message.c",
+    "en_len": 52,
+    "en": "The GHOST appeared!\\pDarn!\\nThe GHOST can't be ID'd!\\p",
+    "pt_br": "O FANTASMA apareceu!\\pDroga! O FANTASMA não pode ser\\nidentificado!\\p",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_TheGhostAppeared",
+    "file": "src/battle_message.c",
+    "en_len": 21,
+    "en": "The GHOST appeared!\\p",
+    "pt_br": "O FANTASMA apareceu!\\p",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_SilphScopeUnveil",
+    "file": "src/battle_message.c",
+    "en_len": 43,
+    "en": "SILPH SCOPE unveiled the GHOST's\\nidentity!",
+    "pt_br": "SILPH SCOPE revelou a identidade\\ndo GHOST!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_TheGhostWas",
+    "file": "src/battle_message.c",
+    "en_len": 25,
+    "en": "The GHOST was MAROWAK!\\p\\n",
+    "pt_br": "O FANTASMA era MAROWAK!\\p",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_Trainer1WantsToBattle",
+    "file": "src/battle_message.c",
+    "en_len": 29,
+    "en": "{B_TRAINER1_CLASS} {B_TRAINER1_NAME}\\nwould like to battle!\\p",
+    "pt_br": "{B_TRAINER1_CLASS} {B_TRAINER1_NAME} gostaria de lutar!\\p",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_LinkTrainerWantsToBattle",
+    "file": "src/battle_message.c",
+    "en_len": 20,
+    "en": "{B_LINK_OPPONENT1_NAME}\\nwants to battle!",
+    "pt_br": "{B_LINK_OPPONENT1_NAME} quer lutar!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_TwoLinkTrainersWantToBattle",
+    "file": "src/battle_message.c",
+    "en_len": 26,
+    "en": "{B_LINK_OPPONENT1_NAME} and {B_LINK_OPPONENT2_NAME}\\nwant to battle!",
+    "pt_br": "{B_LINK_OPPONENT1_NAME} e {B_LINK_OPPONENT2_NAME} querem lutar!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_Trainer1SentOutPkmn2",
+    "file": "src/battle_message.c",
+    "en_len": 19,
+    "en": "{B_TRAINER1_CLASS} {B_TRAINER1_NAME} sent\\nout {B_BUFF1}!",
+    "pt_br": "{B_TRAINER1_CLASS} {B_TRAINER1_NAME} enviou {B_BUFF1}!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_LinkTrainerSentOutPkmn",
+    "file": "src/battle_message.c",
+    "en_len": 16,
+    "en": "{B_LINK_OPPONENT1_NAME} sent out\\n{B_OPPONENT_MON1_NAME}!",
+    "pt_br": "{B_LINK_OPPONENT1_NAME} enviou {B_OPPONENT_MON1_NAME}!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_LinkTrainerSentOutTwoPkmn",
+    "file": "src/battle_message.c",
+    "en_len": 23,
+    "en": "{B_LINK_OPPONENT1_NAME} sent out\\n{B_OPPONENT_MON1_NAME} and {B_OPPONENT_MON2_NAME}!",
+    "pt_br": "{B_LINK_OPPONENT1_NAME} enviou {B_OPPONENT_MON1_NAME} e {B_OPPONENT_MON2_NAME}!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_TwoLinkTrainersSentOutPkmn",
+    "file": "src/battle_message.c",
+    "en_len": 32,
+    "en": "{B_LINK_OPPONENT1_NAME} sent out {B_LINK_OPPONENT_MON1_NAME}!\\n{B_LINK_OPPONENT2_NAME} sent out {B_LINK_OPPONENT_MON2_NAME}!",
+    "pt_br": "{B_LINK_OPPONENT1_NAME} enviou {B_LINK_OPPONENT_MON1_NAME}! {B_LINK_OPPONENT2_NAME}\\nenviou {B_LINK_OPPONENT_MON2_NAME}!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_LinkTrainerSentOutPkmn2",
+    "file": "src/battle_message.c",
+    "en_len": 16,
+    "en": "{B_LINK_OPPONENT1_NAME} sent out\\n{B_BUFF1}!",
+    "pt_br": "{B_LINK_OPPONENT1_NAME} enviou {B_BUFF1}!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_LinkTrainerMultiSentOutPkmn",
+    "file": "src/battle_message.c",
+    "en_len": 16,
+    "en": "{B_LINK_SCR_TRAINER_NAME} sent out\\n{B_BUFF1}!",
+    "pt_br": "{B_LINK_SCR_TRAINER_NAME} enviou {B_BUFF1}!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_GoPkmn",
+    "file": "src/battle_message.c",
+    "en_len": 8,
+    "en": "Go! {B_PLAYER_MON1_NAME}!",
+    "pt_br": "Vá! {B_PLAYER_MON1_NAME}!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_GoTwoPkmn",
+    "file": "src/battle_message.c",
+    "en_len": 15,
+    "en": "Go! {B_PLAYER_MON1_NAME} and\\n{B_PLAYER_MON2_NAME}!",
+    "pt_br": "Vá! {B_PLAYER_MON1_NAME} e {B_PLAYER_MON2_NAME}!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_GoPkmn2",
+    "file": "src/battle_message.c",
+    "en_len": 8,
+    "en": "Go! {B_BUFF1}!",
+    "pt_br": "Vá! {B_BUFF1}!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_DoItPkmn",
+    "file": "src/battle_message.c",
+    "en_len": 11,
+    "en": "Do it! {B_BUFF1}!",
+    "pt_br": "Faça isso! {B_BUFF1}!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_GoForItPkmn",
+    "file": "src/battle_message.c",
+    "en_len": 15,
+    "en": "Go for it, {B_BUFF1}!",
+    "pt_br": "Vá em frente, {B_BUFF1}!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_YourFoesWeakGetEmPkmn",
+    "file": "src/battle_message.c",
+    "en_len": 30,
+    "en": "Your foe's weak!\\nGet 'em, {B_BUFF1}!",
+    "pt_br": "Seu inimigo é fraco! Pegue-os,\\n{B_BUFF1}!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_LinkPartnerSentOutPkmnGoPkmn",
+    "file": "src/battle_message.c",
+    "en_len": 24,
+    "en": "{B_LINK_PARTNER_NAME} sent out {B_LINK_PLAYER_MON2_NAME}!\\nGo! {B_LINK_PLAYER_MON1_NAME}!",
+    "pt_br": "{B_LINK_PARTNER_NAME} enviou {B_LINK_PLAYER_MON2_NAME}! Ir!\\n{B_LINK_PLAYER_MON1_NAME}!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnThatsEnough",
+    "file": "src/battle_message.c",
+    "en_len": 30,
+    "en": "{B_BUFF1}, that's enough!\\nCome back!",
+    "pt_br": "{B_BUFF1}, isso é o suficiente!\\nVoltar!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnComeBack",
+    "file": "src/battle_message.c",
+    "en_len": 15,
+    "en": "{B_BUFF1}, come back!",
+    "pt_br": "{B_BUFF1}, volte!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnOkComeBack",
+    "file": "src/battle_message.c",
+    "en_len": 19,
+    "en": "{B_BUFF1}, OK!\\nCome back!",
+    "pt_br": "{B_BUFF1}, OK! Voltar!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnGoodComeBack",
+    "file": "src/battle_message.c",
+    "en_len": 21,
+    "en": "{B_BUFF1}, good!\\nCome back!",
+    "pt_br": "{B_BUFF1}, bom! Voltar!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_Trainer1WithdrewPkmn",
+    "file": "src/battle_message.c",
+    "en_len": 19,
+    "en": "{B_TRAINER1_CLASS} {B_TRAINER1_NAME}\\nwithdrew {B_BUFF1}!",
+    "pt_br": "{B_TRAINER1_CLASS} {B_TRAINER1_NAME} retirou {B_BUFF1}!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_LinkTrainer1WithdrewPkmn",
+    "file": "src/battle_message.c",
+    "en_len": 16,
+    "en": "{B_LINK_OPPONENT1_NAME} withdrew\\n{B_BUFF1}!",
+    "pt_br": "{B_LINK_OPPONENT1_NAME} retirou {B_BUFF1}!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_LinkTrainer2WithdrewPkmn",
+    "file": "src/battle_message.c",
+    "en_len": 16,
+    "en": "{B_LINK_SCR_TRAINER_NAME} withdrew\\n{B_BUFF1}!",
+    "pt_br": "{B_LINK_SCR_TRAINER_NAME} retirou {B_BUFF1}!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_WildPkmnPrefix",
+    "file": "src/battle_message.c",
+    "en_len": 6,
+    "en": "Wild ",
+    "pt_br": "Selvagem",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_FoePkmnPrefix",
+    "file": "src/battle_message.c",
+    "en_len": 5,
+    "en": "Foe ",
+    "pt_br": "Inimigo",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_FoePkmnPrefix2",
+    "file": "src/battle_message.c",
+    "en_len": 4,
+    "en": "Foe",
+    "pt_br": "Inimigo",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_AllyPkmnPrefix",
+    "file": "src/battle_message.c",
+    "en_len": 5,
+    "en": "Ally",
+    "pt_br": "Aliado",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_FoePkmnPrefix3",
+    "file": "src/battle_message.c",
+    "en_len": 4,
+    "en": "Foe",
+    "pt_br": "Inimigo",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_AllyPkmnPrefix2",
+    "file": "src/battle_message.c",
+    "en_len": 5,
+    "en": "Ally",
+    "pt_br": "Aliado",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_FoePkmnPrefix4",
+    "file": "src/battle_message.c",
+    "en_len": 4,
+    "en": "Foe",
+    "pt_br": "Inimigo",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_AllyPkmnPrefix3",
+    "file": "src/battle_message.c",
+    "en_len": 5,
+    "en": "Ally",
+    "pt_br": "Aliado",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_AttackerUsedX",
+    "file": "src/battle_message.c",
+    "en_len": 11,
+    "en": "{B_ATK_NAME_WITH_PREFIX} used\\n{B_BUFF2}",
+    "pt_br": "{B_ATK_NAME_WITH_PREFIX} usado {B_BUFF2}",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_HP2",
+    "file": "src/battle_message.c",
+    "en_len": 3,
+    "en": "HP",
+    "pt_br": "HP",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_Attack2",
+    "file": "src/battle_message.c",
+    "en_len": 7,
+    "en": "ATTACK",
+    "pt_br": "ATAQUE",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_Defense2",
+    "file": "src/battle_message.c",
+    "en_len": 8,
+    "en": "DEFENSE",
+    "pt_br": "DEFESA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_Speed",
+    "file": "src/battle_message.c",
+    "en_len": 6,
+    "en": "SPEED",
+    "pt_br": "VELOCIDADE",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_SpAtk2",
+    "file": "src/battle_message.c",
+    "en_len": 8,
+    "en": "SP. ATK",
+    "pt_br": "ATQ. ESP.",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_SpDef2",
+    "file": "src/battle_message.c",
+    "en_len": 8,
+    "en": "SP. DEF",
+    "pt_br": "DEF. ESP.",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_Accuracy",
+    "file": "src/battle_message.c",
+    "en_len": 9,
+    "en": "accuracy",
+    "pt_br": "precisão",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_Evasiveness",
+    "file": "src/battle_message.c",
+    "en_len": 12,
+    "en": "evasiveness",
+    "pt_br": "evasão",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PokeblockWasTooSpicy",
+    "file": "src/battle_message.c",
+    "en_len": 15,
+    "en": "was too spicy!",
+    "pt_br": "estava muito picante!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PokeblockWasTooDry",
+    "file": "src/battle_message.c",
+    "en_len": 13,
+    "en": "was too dry!",
+    "pt_br": "estava muito seco!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PokeblockWasTooSweet",
+    "file": "src/battle_message.c",
+    "en_len": 15,
+    "en": "was too sweet!",
+    "pt_br": "foi muito fofo!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PokeblockWasTooBitter",
+    "file": "src/battle_message.c",
+    "en_len": 16,
+    "en": "was too bitter!",
+    "pt_br": "foi muito amargo!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PokeblockWasTooSour",
+    "file": "src/battle_message.c",
+    "en_len": 14,
+    "en": "was too sour!",
+    "pt_br": "estava muito azedo!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PlayerUsedItem",
+    "file": "src/battle_message.c",
+    "en_len": 12,
+    "en": "{B_PLAYER_NAME} used\\n{B_LAST_ITEM}!",
+    "pt_br": "{B_PLAYER_NAME} usou {B_LAST_ITEM}!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_OldManUsedItem",
+    "file": "src/battle_message.c",
+    "en_len": 21,
+    "en": "The old man used\\n{B_LAST_ITEM}!",
+    "pt_br": "O velho usou {B_LAST_ITEM}!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PokedudeUsedItem",
+    "file": "src/battle_message.c",
+    "en_len": 23,
+    "en": "The POKé DUDE used\\n{B_LAST_ITEM}!",
+    "pt_br": "O POKé DUDE usou {B_LAST_ITEM}!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_Trainer1UsedItem",
+    "file": "src/battle_message.c",
+    "en_len": 15,
+    "en": "{B_TRAINER1_CLASS} {B_TRAINER1_NAME}\\nused {B_LAST_ITEM}!",
+    "pt_br": "{B_TRAINER1_CLASS} {B_TRAINER1_NAME} usou {B_LAST_ITEM}!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_TrainerBlockedBall",
+    "file": "src/battle_message.c",
+    "en_len": 30,
+    "en": "The TRAINER blocked the BALL!",
+    "pt_br": "O TREINADOR bloqueou a BOLA!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_DontBeAThief",
+    "file": "src/battle_message.c",
+    "en_len": 18,
+    "en": "Don't be a thief!",
+    "pt_br": "Não seja um ladrão!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_ItDodgedBall",
+    "file": "src/battle_message.c",
+    "en_len": 57,
+    "en": "It dodged the thrown BALL!\\nThis POKéMON can't be caught!",
+    "pt_br": "Ele se esquivou da BOLA lançada!\\nEste POKÉMON não pode ser\\lcapturado!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_YouMissedPkmn",
+    "file": "src/battle_message.c",
+    "en_len": 24,
+    "en": "You missed the POKéMON!",
+    "pt_br": "Você perdeu o POKÉMON!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnBrokeFree",
+    "file": "src/battle_message.c",
+    "en_len": 32,
+    "en": "Oh, no!\\nThe POKéMON broke free!",
+    "pt_br": "Ah, não! O POKÉMON se libertou!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_ItAppearedCaught",
+    "file": "src/battle_message.c",
+    "en_len": 31,
+    "en": "Aww!\\nIt appeared to be caught!",
+    "pt_br": "Ah! Parecia ter sido pego!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_AarghAlmostHadIt",
+    "file": "src/battle_message.c",
+    "en_len": 22,
+    "en": "Aargh!\\nAlmost had it!",
+    "pt_br": "Argh! Quase consegui!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_ShootSoClose",
+    "file": "src/battle_message.c",
+    "en_len": 29,
+    "en": "Shoot!\\nIt was so close, too!",
+    "pt_br": "Atire! Estava tão perto também!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_GotchaPkmnCaught",
+    "file": "src/battle_message.c",
+    "en_len": 30,
+    "en": "Gotcha!\\n{B_OPPONENT_MON1_NAME} was caught!{WAIT_SE}{RAW FC 0B 42 01}\\p",
+    "pt_br": "Entendi! {B_OPPONENT_MON1_NAME} foi\\npego!{WAIT_SE}{RAW FC 0B 42 01}\\p",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_GiveNicknameCaptured",
+    "file": "src/battle_message.c",
+    "en_len": 36,
+    "en": "Give a nickname to the\\ncaptured {B_OPPONENT_MON1_NAME}?",
+    "pt_br": "Dar um apelido ao {B_OPPONENT_MON1_NAME}\\ncapturado?",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnSentToPC",
+    "file": "src/battle_message.c",
+    "en_len": 22,
+    "en": "{B_OPPONENT_MON1_NAME} was sent to\\n{B_PC_CREATOR_NAME} PC.",
+    "pt_br": "{B_OPPONENT_MON1_NAME} foi enviado para {B_PC_CREATOR_NAME}\\nPC.",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_Someones",
+    "file": "src/battle_message.c",
+    "en_len": 10,
+    "en": "someone's",
+    "pt_br": "de alguém",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_Bills",
+    "file": "src/battle_message.c",
+    "en_len": 7,
+    "en": "BILL's",
+    "pt_br": "BILL's",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnDataAddedToDex",
+    "file": "src/battle_message.c",
+    "en_len": 37,
+    "en": "{B_OPPONENT_MON1_NAME}'s data was\\nadded to the POKéDEX.\\p",
+    "pt_br": "Os dados do {B_OPPONENT_MON1_NAME} foram\\nadicionados ao POKÉDEX.\\p",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_ItIsRaining",
+    "file": "src/battle_message.c",
+    "en_len": 15,
+    "en": "It is raining.",
+    "pt_br": "Está chovendo.",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_SandstormIsRaging",
+    "file": "src/battle_message.c",
+    "en_len": 23,
+    "en": "A sandstorm is raging.",
+    "pt_br": "Uma tempestade de areia está\\nocorrendo.",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_BoxIsFull",
+    "file": "src/battle_message.c",
+    "en_len": 44,
+    "en": "The BOX is full!\\nYou can't catch any more!\\p",
+    "pt_br": "A CAIXA está cheia! Você não\\npode pegar mais!\\p",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_EnigmaBerry",
+    "file": "src/battle_message.c",
+    "en_len": 13,
+    "en": "ENIGMA BERRY",
+    "pt_br": "BAGA ENIGMA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_BerrySuffix",
+    "file": "src/battle_message.c",
+    "en_len": 7,
+    "en": " BERRY",
+    "pt_br": "BAGA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnsItemCuredParalysis",
+    "file": "src/battle_message.c",
+    "en_len": 25,
+    "en": "{B_SCR_ACTIVE_NAME_WITH_PREFIX}'s {B_LAST_ITEM}\\ncured paralysis!",
+    "pt_br": "O {B_LAST_ITEM} do {B_SCR_ACTIVE_NAME_WITH_PREFIX} curou a\\nparalisia!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnsItemCuredPoison",
+    "file": "src/battle_message.c",
+    "en_len": 22,
+    "en": "{B_SCR_ACTIVE_NAME_WITH_PREFIX}'s {B_LAST_ITEM}\\ncured poison!",
+    "pt_br": "Veneno curado {B_LAST_ITEM} de {B_SCR_ACTIVE_NAME_WITH_PREFIX}!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnsItemHealedBurn",
+    "file": "src/battle_message.c",
+    "en_len": 25,
+    "en": "{B_SCR_ACTIVE_NAME_WITH_PREFIX}'s {B_LAST_ITEM}\\nhealed its burn!",
+    "pt_br": "O {B_LAST_ITEM} do {B_SCR_ACTIVE_NAME_WITH_PREFIX} curou sua\\nqueimadura!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnsItemDefrostedIt",
+    "file": "src/battle_message.c",
+    "en_len": 22,
+    "en": "{B_SCR_ACTIVE_NAME_WITH_PREFIX}'s {B_LAST_ITEM}\\ndefrosted it!",
+    "pt_br": "O {B_LAST_ITEM} do {B_SCR_ACTIVE_NAME_WITH_PREFIX} descongelou!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnsItemWokeIt",
+    "file": "src/battle_message.c",
+    "en_len": 32,
+    "en": "{B_SCR_ACTIVE_NAME_WITH_PREFIX}'s {B_LAST_ITEM}\\nwoke it from its sleep!",
+    "pt_br": "O {B_LAST_ITEM} do {B_SCR_ACTIVE_NAME_WITH_PREFIX} o acordou do\\nsono!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnsItemSnappedOut",
+    "file": "src/battle_message.c",
+    "en_len": 37,
+    "en": "{B_SCR_ACTIVE_NAME_WITH_PREFIX}'s {B_LAST_ITEM}\\nsnapped it out of confusion!",
+    "pt_br": "O {B_LAST_ITEM} do {B_SCR_ACTIVE_NAME_WITH_PREFIX} tirou tudo\\nda confusão!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnsItemCuredProblem",
+    "file": "src/battle_message.c",
+    "en_len": 30,
+    "en": "{B_SCR_ACTIVE_NAME_WITH_PREFIX}'s {B_LAST_ITEM}\\ncured its {B_BUFF1} problem!",
+    "pt_br": "O {B_LAST_ITEM} do {B_SCR_ACTIVE_NAME_WITH_PREFIX} curou seu\\nproblema {B_BUFF1}!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnsItemNormalizedStatus",
+    "file": "src/battle_message.c",
+    "en_len": 31,
+    "en": "{B_SCR_ACTIVE_NAME_WITH_PREFIX}'s {B_LAST_ITEM}\\nnormalized its status!",
+    "pt_br": "O {B_LAST_ITEM} do {B_SCR_ACTIVE_NAME_WITH_PREFIX} normalizou\\nseu status!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnsItemRestoredHealth",
+    "file": "src/battle_message.c",
+    "en_len": 25,
+    "en": "{B_SCR_ACTIVE_NAME_WITH_PREFIX}'s {B_LAST_ITEM}\\nrestored health!",
+    "pt_br": "O {B_LAST_ITEM} do {B_SCR_ACTIVE_NAME_WITH_PREFIX} restaurou a\\nsaúde!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnsItemRestoredPP",
+    "file": "src/battle_message.c",
+    "en_len": 26,
+    "en": "{B_SCR_ACTIVE_NAME_WITH_PREFIX}'s {B_LAST_ITEM}\\nrestored {B_BUFF1}'s PP!",
+    "pt_br": "O {B_LAST_ITEM} do {B_SCR_ACTIVE_NAME_WITH_PREFIX} restaurou o\\nPP do {B_BUFF1}!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnsItemRestoredStatus",
+    "file": "src/battle_message.c",
+    "en_len": 29,
+    "en": "{B_SCR_ACTIVE_NAME_WITH_PREFIX}'s {B_LAST_ITEM}\\nrestored its status!",
+    "pt_br": "O {B_LAST_ITEM} do {B_SCR_ACTIVE_NAME_WITH_PREFIX} restaurou\\nseu status!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnsItemRestoredHPALittle",
+    "file": "src/battle_message.c",
+    "en_len": 34,
+    "en": "{B_SCR_ACTIVE_NAME_WITH_PREFIX}'s {B_LAST_ITEM}\\nrestored its HP a little!",
+    "pt_br": "O {B_LAST_ITEM} do {B_SCR_ACTIVE_NAME_WITH_PREFIX} restaurou um\\npouco o seu HP!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_ItemAllowsOnlyYMove",
+    "file": "src/battle_message.c",
+    "en_len": 40,
+    "en": "{B_LAST_ITEM}'s effect allows only\\n{B_CURRENT_MOVE} to be used!\\p",
+    "pt_br": "O efeito do {B_LAST_ITEM} permite que\\napenas o {B_CURRENT_MOVE} seja usado!\\p",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnHungOnWithX",
+    "file": "src/battle_message.c",
+    "en_len": 25,
+    "en": "{B_DEF_NAME_WITH_PREFIX} hung on\\nusing its {B_LAST_ITEM}!",
+    "pt_br": "{B_DEF_NAME_WITH_PREFIX} continuou usando seu\\n{B_LAST_ITEM}!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PlayedFluteCatchyTune",
+    "file": "src/battle_message.c",
+    "en_len": 45,
+    "en": "{B_PLAYER_NAME} played the {B_LAST_ITEM}.\\pNow, that's a catchy tune!",
+    "pt_br": "{B_PLAYER_NAME} jogou o {B_LAST_ITEM}.\\pAgora, essa é uma música\\ncativante!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PlayedThe",
+    "file": "src/battle_message.c",
+    "en_len": 18,
+    "en": "{B_PLAYER_NAME} played the\\n{B_LAST_ITEM}.",
+    "pt_br": "{B_PLAYER_NAME} jogou o {B_LAST_ITEM}.",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnHearingFluteAwoke",
+    "file": "src/battle_message.c",
+    "en_len": 37,
+    "en": "The POKéMON hearing the FLUTE\\nawoke!",
+    "pt_br": "O POKÉMON ao ouvir a FLAUTA\\nacordou!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_YouThrowABallNowRight",
+    "file": "src/battle_message.c",
+    "en_len": 49,
+    "en": "You throw a BALL now, right?\\nI… I'll do my best!",
+    "pt_br": "Você joga uma BOLA agora,\\ncerto? Eu… farei o meu melhor!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:gText_ForPetesSake",
+    "file": "src/battle_message.c",
+    "en_len": 176,
+    "en": "OAK: Oh, for Pete's sake…\\nSo pushy, as always.\\p{B_PLAYER_NAME}.\\pYou've never had a POKéMON battle\\nbefore, have you?\\pA POKéMON battle is when TRAINERS\\npit their POKéMON against each\\lother.\\p",
+    "pt_br": "CARVALHO: Ah, pelo amor de\\nPete… Tão agressivo, como\\lsempre.\\p{B_PLAYER_NAME}.\\pVocê nunca teve uma batalha\\nPOKÉMON antes, não é?\\pUma batalha POKÉMON ocorre\\nquando os TREINADORES colocam\\lseus POKÉMON uns contra os\\loutros.\\p",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:gText_TheTrainerThat",
+    "file": "src/battle_message.c",
+    "en_len": 93,
+    "en": "The TRAINER that makes the other\\nTRAINER's POKéMON faint by lowering\\ltheir HP to “0,” wins.\\p",
+    "pt_br": "O TRAINER que fizer o POKÉMON\\ndo outro TRAINER desmaiar ao\\ldiminuir seu HP para “0” vence.\\p",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:gText_TryBattling",
+    "file": "src/battle_message.c",
+    "en_len": 105,
+    "en": "But rather than talking about it,\\nyou'll learn more from experience.\\pTry battling and see for yourself.\\p",
+    "pt_br": "Mas em vez de falar sobre isso,\\nvocê aprenderá mais com a\\lexperiência.\\pTente lutar e veja por si mesmo.\\p",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:gText_InflictingDamageIsKey",
+    "file": "src/battle_message.c",
+    "en_len": 61,
+    "en": "OAK: Inflicting damage on the foe\\nis the key to any battle.\\p",
+    "pt_br": "CARVALHO: Infligir dano ao\\ninimigo é a chave para qualquer\\lbatalha.\\p",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:gText_LoweringStats",
+    "file": "src/battle_message.c",
+    "en_len": 61,
+    "en": "OAK: Lowering the foe's stats\\nwill put you at an advantage.\\p",
+    "pt_br": "CARVALHO: Reduzir as estatísticas\\ndo inimigo colocará você em\\lvantagem.\\p",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:gText_KeepAnEyeOnHP",
+    "file": "src/battle_message.c",
+    "en_len": 81,
+    "en": "OAK: Keep your eyes on your\\nPOKéMON's HP.\\pIt will faint if the HP drops to\\n“0.”\\p",
+    "pt_br": "CARVALHO: Fique de olho no HP\\ndo seu POKÉMON.\\pEle desmaiará se o HP cair para\\n“0”.\\p",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:gText_OakNoRunningFromATrainer",
+    "file": "src/battle_message.c",
+    "en_len": 65,
+    "en": "OAK: No! There's no running away\\nfrom a TRAINER POKéMON battle!\\p",
+    "pt_br": "CARVALHO: Não! Não há como\\nfugir de uma batalha do TRAINER\\lPOKÉMON!\\p",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:gText_WinEarnsPrizeMoney",
+    "file": "src/battle_message.c",
+    "en_len": 135,
+    "en": "OAK: Hm! Excellent!\\pIf you win, you earn prize money,\\nand your POKéMON will grow!\\pBattle other TRAINERS and make\\nyour POKéMON strong!\\p",
+    "pt_br": "CARVALHO: Hum! Excelente!\\pSe você ganhar, ganhará um\\nprêmio em dinheiro e seu POKÉMON\\lcrescerá!\\pLute contra outros TREINADORES e\\nfortaleça seu POKÉMON!\\p",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:gText_HowDissapointing",
+    "file": "src/battle_message.c",
+    "en_len": 335,
+    "en": "OAK: Hm…\\nHow disappointing…\\pIf you win, you earn prize money,\\nand your POKéMON grow.\\pBut if you lose, {B_PLAYER_NAME}, you end\\nup paying prize money…\\pHowever, since you had no warning\\nthis time, I'll pay for you.\\pBut things won't be this way once\\nyou step outside these doors.\\pThat's why you must strengthen your\\nPOKéMON by battling wild POKéMON.\\p",
+    "pt_br": "CARVALHO: Hm… Que decepcionante…\\pSe você ganhar, você ganha um\\nprêmio em dinheiro e seu POKÉMON\\laumenta.\\pMas se você perder, {B_PLAYER_NAME}, você\\nacaba pagando um prêmio em\\ldinheiro…\\pPorém, como desta vez você não\\nfoi avisado, eu pagarei por você.\\pMas as coisas não serão assim\\nquando você sair destas portas.\\pÉ por isso que você deve\\nfortalecer seu POKÉMON lutando\\lcontra o selvagem POKÉMON.\\p",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:gText_PkmnIsEvolving",
+    "file": "src/battle_message.c",
+    "en_len": 22,
+    "en": "What?\\n{B_COPY_VAR_1} is evolving!",
+    "pt_br": "O quê? {B_COPY_VAR_1} está evoluindo!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:gText_CongratsPkmnEvolved",
+    "file": "src/battle_message.c",
+    "en_len": 45,
+    "en": "Congratulations! Your {B_COPY_VAR_1}\\nevolved into {B_COPY_VAR_2}!{WAIT_SE}\\p",
+    "pt_br": "Parabéns! Seu {B_COPY_VAR_1} evoluiu\\npara {B_COPY_VAR_2}!{WAIT_SE}\\p",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:gText_PkmnStoppedEvolving",
+    "file": "src/battle_message.c",
+    "en_len": 27,
+    "en": "Huh? {B_COPY_VAR_1}\\nstopped evolving!\\p",
+    "pt_br": "Hein? {B_COPY_VAR_1} parou de\\nevoluir!\\p",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:gText_WhatWillPkmnDo",
+    "file": "src/battle_message.c",
+    "en_len": 17,
+    "en": "What will\\n{B_ACTIVE_NAME_WITH_PREFIX} do?",
+    "pt_br": "O que o {B_ACTIVE_NAME_WITH_PREFIX} fará?",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:gText_WhatWillPlayerThrow",
+    "file": "src/battle_message.c",
+    "en_len": 20,
+    "en": "What will {B_PLAYER_NAME}\\nthrow?",
+    "pt_br": "O que o {B_PLAYER_NAME} lançará?",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:gText_WhatWillOldManDo",
+    "file": "src/battle_message.c",
+    "en_len": 26,
+    "en": "What will the\\nold man do?",
+    "pt_br": "O que o velho fará?",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:gText_LinkStandby",
+    "file": "src/battle_message.c",
+    "en_len": 17,
+    "en": "{RAW FC 08 10}Link standby…",
+    "pt_br": "{RAW FC 08 10}Link em espera…",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:gText_MoveInterfacePP",
+    "file": "src/battle_message.c",
+    "en_len": 4,
+    "en": "PP ",
+    "pt_br": "PP",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:gText_MoveInterfaceType",
+    "file": "src/battle_message.c",
+    "en_len": 6,
+    "en": "TYPE/",
+    "pt_br": "TIPO/",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:gText_BattleYesNoChoice",
+    "file": "src/battle_message.c",
+    "en_len": 15,
+    "en": "{RAW FC 05 05}{RAW FC 04 0D 0E 0F}Yes\\nNo",
+    "pt_br": "{RAW FC 05 05}{RAW FC 04 0D 0E 0F}Sim Não",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:gText_BattleSwitchWhich",
+    "file": "src/battle_message.c",
+    "en_len": 22,
+    "en": "{RAW FC 05 05}{RAW FC 04 0D 0E 0F}Switch\\nwhich?",
+    "pt_br": "{RAW FC 05 05}{RAW FC 04 0D 0E 0F}Mudar qual?",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_MaxHP",
+    "file": "src/battle_message.c",
+    "en_len": 13,
+    "en": "{FONT_SMALL}Max{FONT_NORMAL} HP",
+    "pt_br": "{FONT_SMALL}Max{FONT_NORMAL} HP",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_Attack",
+    "file": "src/battle_message.c",
+    "en_len": 8,
+    "en": "ATTACK ",
+    "pt_br": "ATAQUE",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_Defense",
+    "file": "src/battle_message.c",
+    "en_len": 8,
+    "en": "DEFENSE",
+    "pt_br": "DEFESA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_SpAtk",
+    "file": "src/battle_message.c",
+    "en_len": 8,
+    "en": "SP. ATK",
+    "pt_br": "ATQ. ESP.",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_SpDef",
+    "file": "src/battle_message.c",
+    "en_len": 8,
+    "en": "SP. DEF",
+    "pt_br": "DEF. ESP.",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:gText_SafariBalls",
+    "file": "src/battle_message.c",
+    "en_len": 16,
+    "en": "{RAW FC 02 02}SAFARI BALLS",
+    "pt_br": "BOLAS {RAW FC 02 02}SAFARI",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:gText_Sleep",
+    "file": "src/battle_message.c",
+    "en_len": 6,
+    "en": "sleep",
+    "pt_br": "dormir",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:gText_Poison",
+    "file": "src/battle_message.c",
+    "en_len": 7,
+    "en": "poison",
+    "pt_br": "veneno",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:gText_Burn",
+    "file": "src/battle_message.c",
+    "en_len": 5,
+    "en": "burn",
+    "pt_br": "queimar",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:gText_Paralysis",
+    "file": "src/battle_message.c",
+    "en_len": 10,
+    "en": "paralysis",
+    "pt_br": "paralisia",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:gText_Ice",
+    "file": "src/battle_message.c",
+    "en_len": 4,
+    "en": "ice",
+    "pt_br": "gelo",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:gText_Confusion",
+    "file": "src/battle_message.c",
+    "en_len": 10,
+    "en": "confusion",
+    "pt_br": "confusão",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:gText_Love",
+    "file": "src/battle_message.c",
+    "en_len": 5,
+    "en": "love",
+    "pt_br": "amor",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:gText_BattleTowerBan_Is1",
+    "file": "src/battle_message.c",
+    "en_len": 4,
+    "en": " is",
+    "pt_br": "é",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:gText_BattleTowerBan_Is2",
+    "file": "src/battle_message.c",
+    "en_len": 4,
+    "en": " is",
+    "pt_br": "é",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:gText_BadEgg",
+    "file": "src/battle_message.c",
+    "en_len": 8,
+    "en": "Bad EGG",
+    "pt_br": "OVO ruim",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_SpaceIs",
+    "file": "src/battle_message.c",
+    "en_len": 4,
+    "en": " is",
+    "pt_br": "é",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:gText_ANormalMove",
+    "file": "src/battle_message.c",
+    "en_len": 14,
+    "en": "a NORMAL move",
+    "pt_br": "um movimento NORMAL",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:gText_AFightingMove",
+    "file": "src/battle_message.c",
+    "en_len": 16,
+    "en": "a FIGHTING move",
+    "pt_br": "um movimento de LUTA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:gText_AFlyingMove",
+    "file": "src/battle_message.c",
+    "en_len": 14,
+    "en": "a FLYING move",
+    "pt_br": "um movimento VOADOR",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:gText_APoisonMove",
+    "file": "src/battle_message.c",
+    "en_len": 14,
+    "en": "a POISON move",
+    "pt_br": "um movimento VENENO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:gText_AGroundMove",
+    "file": "src/battle_message.c",
+    "en_len": 14,
+    "en": "a GROUND move",
+    "pt_br": "um movimento de TERRENO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:gText_ARockMove",
+    "file": "src/battle_message.c",
+    "en_len": 12,
+    "en": "a ROCK move",
+    "pt_br": "um movimento ROCK",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:gText_ABugMove",
+    "file": "src/battle_message.c",
+    "en_len": 11,
+    "en": "a BUG move",
+    "pt_br": "um movimento BUG",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:gText_AGhostMove",
+    "file": "src/battle_message.c",
+    "en_len": 13,
+    "en": "a GHOST move",
+    "pt_br": "um movimento FANTASMA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:gText_ASteelMove",
+    "file": "src/battle_message.c",
+    "en_len": 13,
+    "en": "a STEEL move",
+    "pt_br": "um movimento de AÇO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:gText_AMysteryMove",
+    "file": "src/battle_message.c",
+    "en_len": 11,
+    "en": "a ??? move",
+    "pt_br": "um??? mover",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:gText_AFireMove",
+    "file": "src/battle_message.c",
+    "en_len": 12,
+    "en": "a FIRE move",
+    "pt_br": "um movimento de FOGO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:gText_AWaterMove",
+    "file": "src/battle_message.c",
+    "en_len": 13,
+    "en": "a WATER move",
+    "pt_br": "um movimento de ÁGUA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:gText_AGrassMove",
+    "file": "src/battle_message.c",
+    "en_len": 13,
+    "en": "a GRASS move",
+    "pt_br": "um movimento GRASS",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:gText_AnElectricMove",
+    "file": "src/battle_message.c",
+    "en_len": 17,
+    "en": "an ELECTRIC move",
+    "pt_br": "um movimento ELÉTRICO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:gText_APsychicMove",
+    "file": "src/battle_message.c",
+    "en_len": 15,
+    "en": "a PSYCHIC move",
+    "pt_br": "um movimento PSÍQUICO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:gText_AnIceMove",
+    "file": "src/battle_message.c",
+    "en_len": 12,
+    "en": "an ICE move",
+    "pt_br": "um movimento ICE",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:gText_ADragonMove",
+    "file": "src/battle_message.c",
+    "en_len": 14,
+    "en": "a DRAGON move",
+    "pt_br": "um movimento de DRAGÃO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:gText_ADarkMove",
+    "file": "src/battle_message.c",
+    "en_len": 12,
+    "en": "a DARK move",
+    "pt_br": "um movimento ESCURO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:gText_TimeBoard",
+    "file": "src/battle_message.c",
+    "en_len": 11,
+    "en": "TIME BOARD",
+    "pt_br": "QUADRO DE TEMPO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:gText_ClearTime",
+    "file": "src/battle_message.c",
+    "en_len": 11,
+    "en": "CLEAR TIME",
+    "pt_br": "LIMPAR TEMPO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:gText_XMinYZSec",
+    "file": "src/battle_message.c",
+    "en_len": 17,
+    "en": "{B_COPY_VAR_1}MIN. {B_COPY_VAR_2}.{B_COPY_VAR_3}SEC.",
+    "pt_br": "{B_COPY_VAR_1}MIN.\\n{B_COPY_VAR_2}.{B_COPY_VAR_3}SEC.",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PlayerLostAgainstTrainer1",
+    "file": "src/battle_message.c",
+    "en_len": 27,
+    "en": "Player lost against\\n{B_TRAINER1_CLASS} {B_TRAINER1_NAME}!",
+    "pt_br": "Jogador perdeu contra {B_TRAINER1_CLASS}\\n{B_TRAINER1_NAME}!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PlayerBattledToDrawTrainer1",
+    "file": "src/battle_message.c",
+    "en_len": 40,
+    "en": "Player battled to a draw against\\n{B_TRAINER1_CLASS} {B_TRAINER1_NAME}!",
+    "pt_br": "O jogador lutou para empatar\\ncontra {B_TRAINER1_CLASS} {B_TRAINER1_NAME}!",
+    "source": "batch_glossary_locked"
+  }
+]

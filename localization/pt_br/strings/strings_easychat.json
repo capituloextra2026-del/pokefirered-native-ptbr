@@ -1,0 +1,7954 @@
+[
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_IChooseYou",
+    "file": "src/easy_chat.c",
+    "en_len": 13,
+    "en": "I CHOOSE YOU",
+    "pt_br": "EU ESCOLHO VOCÊ",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Gotcha",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "GOTCHA",
+    "pt_br": "PEGUEI",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Trade",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "TRADE",
+    "pt_br": "COMÉRCIO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Sapphire",
+    "file": "src/easy_chat.c",
+    "en_len": 9,
+    "en": "SAPPHIRE",
+    "pt_br": "SAFIRA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Evolve",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "EVOLVE",
+    "pt_br": "EVOLUIR",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Encyclopedia",
+    "file": "src/easy_chat.c",
+    "en_len": 13,
+    "en": "ENCYCLOPEDIA",
+    "pt_br": "ENCICLOPÉDIA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Nature",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "NATURE",
+    "pt_br": "NATUREZA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Center",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "CENTER",
+    "pt_br": "CENTRO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Egg",
+    "file": "src/easy_chat.c",
+    "en_len": 4,
+    "en": "EGG",
+    "pt_br": "OVO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Link",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "LINK",
+    "pt_br": "LIGAÇÃO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_SpAbility",
+    "file": "src/easy_chat.c",
+    "en_len": 12,
+    "en": "SP. ABILITY",
+    "pt_br": "SP. HABILIDADE",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Trainer",
+    "file": "src/easy_chat.c",
+    "en_len": 8,
+    "en": "TRAINER",
+    "pt_br": "TREINADOR",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Version",
+    "file": "src/easy_chat.c",
+    "en_len": 8,
+    "en": "VERSION",
+    "pt_br": "VERSÃO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Pokenav",
+    "file": "src/easy_chat.c",
+    "en_len": 8,
+    "en": "POKéNAV",
+    "pt_br": "POKéNAV",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Pokemon",
+    "file": "src/easy_chat.c",
+    "en_len": 8,
+    "en": "POKéMON",
+    "pt_br": "POKÉMON",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Get",
+    "file": "src/easy_chat.c",
+    "en_len": 4,
+    "en": "GET",
+    "pt_br": "OBTER",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Pokedex",
+    "file": "src/easy_chat.c",
+    "en_len": 8,
+    "en": "POKéDEX",
+    "pt_br": "POKÉDEX",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Ruby",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "RUBY",
+    "pt_br": "RUBI",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Level",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "LEVEL",
+    "pt_br": "NÍVEL",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Red",
+    "file": "src/easy_chat.c",
+    "en_len": 4,
+    "en": "RED",
+    "pt_br": "VERMELHO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Green",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "GREEN",
+    "pt_br": "VERDE",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Bag",
+    "file": "src/easy_chat.c",
+    "en_len": 4,
+    "en": "BAG",
+    "pt_br": "SACO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Flame",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "FLAME",
+    "pt_br": "CHAMA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Gold",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "GOLD",
+    "pt_br": "OURO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Leaf",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "LEAF",
+    "pt_br": "FOLHA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Silver",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "SILVER",
+    "pt_br": "PRATA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Dark",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "DARK",
+    "pt_br": "ESCURO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Stench",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "STENCH",
+    "pt_br": "FEDO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_ThickFat",
+    "file": "src/easy_chat.c",
+    "en_len": 10,
+    "en": "THICK FAT",
+    "pt_br": "GORDURA GROSSA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_RainDish",
+    "file": "src/easy_chat.c",
+    "en_len": 10,
+    "en": "RAIN DISH",
+    "pt_br": "PRATO DE CHUVA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Drizzle",
+    "file": "src/easy_chat.c",
+    "en_len": 8,
+    "en": "DRIZZLE",
+    "pt_br": "CRISE",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_ArenaTrap",
+    "file": "src/easy_chat.c",
+    "en_len": 11,
+    "en": "ARENA TRAP",
+    "pt_br": "ARMADILHA DE ARENA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Intimidate",
+    "file": "src/easy_chat.c",
+    "en_len": 11,
+    "en": "INTIMIDATE",
+    "pt_br": "INTIMIDAR",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_RockHead",
+    "file": "src/easy_chat.c",
+    "en_len": 10,
+    "en": "ROCK HEAD",
+    "pt_br": "CABEÇA DE ROCHA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Color",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "COLOR",
+    "pt_br": "COR",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_AltColor",
+    "file": "src/easy_chat.c",
+    "en_len": 11,
+    "en": "ALT. COLOR",
+    "pt_br": "Alt. COR",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Rock",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "ROCK",
+    "pt_br": "ROCHA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Beautiful",
+    "file": "src/easy_chat.c",
+    "en_len": 10,
+    "en": "BEAUTIFUL",
+    "pt_br": "LINDA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Beauty",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "BEAUTY",
+    "pt_br": "BELEZA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_AirLock",
+    "file": "src/easy_chat.c",
+    "en_len": 9,
+    "en": "AIR LOCK",
+    "pt_br": "BLOQUEIO DE AR",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Psychic",
+    "file": "src/easy_chat.c",
+    "en_len": 8,
+    "en": "PSYCHIC",
+    "pt_br": "PSÍQUICO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_HyperCutter",
+    "file": "src/easy_chat.c",
+    "en_len": 13,
+    "en": "HYPER CUTTER",
+    "pt_br": "HIPER CORTADOR",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Fighting",
+    "file": "src/easy_chat.c",
+    "en_len": 9,
+    "en": "FIGHTING",
+    "pt_br": "LUTA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_ShadowTag",
+    "file": "src/easy_chat.c",
+    "en_len": 11,
+    "en": "SHADOW TAG",
+    "pt_br": "ETIQUETA DE SOMBRA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Smart",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "SMART",
+    "pt_br": "INTELIGENTE",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Smartness",
+    "file": "src/easy_chat.c",
+    "en_len": 10,
+    "en": "SMARTNESS",
+    "pt_br": "INTELIGÊNCIA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_SpeedBoost",
+    "file": "src/easy_chat.c",
+    "en_len": 12,
+    "en": "SPEED BOOST",
+    "pt_br": "AUMENTO DE VELOCIDADE",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Cool",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "COOL",
+    "pt_br": "LEGAL",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Coolness",
+    "file": "src/easy_chat.c",
+    "en_len": 9,
+    "en": "COOLNESS",
+    "pt_br": "FRESCO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_BattleArmor",
+    "file": "src/easy_chat.c",
+    "en_len": 13,
+    "en": "BATTLE ARMOR",
+    "pt_br": "ARMADURA DE BATALHA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Cute",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "CUTE",
+    "pt_br": "BONITO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Cuteness",
+    "file": "src/easy_chat.c",
+    "en_len": 9,
+    "en": "CUTENESS",
+    "pt_br": "Fofura",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Sturdy",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "STURDY",
+    "pt_br": "RESISTENTE",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_SuctionCups",
+    "file": "src/easy_chat.c",
+    "en_len": 13,
+    "en": "SUCTION CUPS",
+    "pt_br": "VENTOSAS",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Grass",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "GRASS",
+    "pt_br": "GRAMA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_ClearBody",
+    "file": "src/easy_chat.c",
+    "en_len": 11,
+    "en": "CLEAR BODY",
+    "pt_br": "CORPO LIMPO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Torrent",
+    "file": "src/easy_chat.c",
+    "en_len": 8,
+    "en": "TORRENT",
+    "pt_br": "TORRENTE",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Ghost",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "GHOST",
+    "pt_br": "FANTASMA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Ice",
+    "file": "src/easy_chat.c",
+    "en_len": 4,
+    "en": "ICE",
+    "pt_br": "GELO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Guts",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "GUTS",
+    "pt_br": "ENTRASÕES",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_RoughSkin",
+    "file": "src/easy_chat.c",
+    "en_len": 11,
+    "en": "ROUGH SKIN",
+    "pt_br": "PELE ÁSPERA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_ShellArmor",
+    "file": "src/easy_chat.c",
+    "en_len": 12,
+    "en": "SHELL ARMOR",
+    "pt_br": "ARMADURA DE CONCHA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_NaturalCure",
+    "file": "src/easy_chat.c",
+    "en_len": 13,
+    "en": "NATURAL CURE",
+    "pt_br": "CURA NATURAL",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Damp",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "DAMP",
+    "pt_br": "UMIDADE",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Ground",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "GROUND",
+    "pt_br": "TERRENO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Limber",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "LIMBER",
+    "pt_br": "Ágil",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_MagnetPull",
+    "file": "src/easy_chat.c",
+    "en_len": 12,
+    "en": "MAGNET PULL",
+    "pt_br": "PUXAÇÃO DE ÍMÃ",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_WhiteSmoke",
+    "file": "src/easy_chat.c",
+    "en_len": 12,
+    "en": "WHITE SMOKE",
+    "pt_br": "FUMO BRANCO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Synchronize",
+    "file": "src/easy_chat.c",
+    "en_len": 12,
+    "en": "SYNCHRONIZE",
+    "pt_br": "SINCRONIZAR",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Overgrow",
+    "file": "src/easy_chat.c",
+    "en_len": 9,
+    "en": "OVERGROW",
+    "pt_br": "CRESCIMENTO EXCESSIVO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_SwiftSwim",
+    "file": "src/easy_chat.c",
+    "en_len": 11,
+    "en": "SWIFT SWIM",
+    "pt_br": "NADAR RÁPIDO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_SandStream",
+    "file": "src/easy_chat.c",
+    "en_len": 12,
+    "en": "SAND STREAM",
+    "pt_br": "FLUXO DE AREIA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_SandVeil",
+    "file": "src/easy_chat.c",
+    "en_len": 10,
+    "en": "SAND VEIL",
+    "pt_br": "VÉU DE AREIA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_KeenEye",
+    "file": "src/easy_chat.c",
+    "en_len": 9,
+    "en": "KEEN EYE",
+    "pt_br": "OLHO AFIADO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_InnerFocus",
+    "file": "src/easy_chat.c",
+    "en_len": 12,
+    "en": "INNER FOCUS",
+    "pt_br": "FOCO INTERNO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Static",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "STATIC",
+    "pt_br": "ESTÁTICO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Type",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "TYPE",
+    "pt_br": "TIPO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Tough",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "TOUGH",
+    "pt_br": "RESISTENTE",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Toughness",
+    "file": "src/easy_chat.c",
+    "en_len": 10,
+    "en": "TOUGHNESS",
+    "pt_br": "RESISTÊNCIA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_ShedSkin",
+    "file": "src/easy_chat.c",
+    "en_len": 10,
+    "en": "SHED SKIN",
+    "pt_br": "PELE DERRAMADA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_HugePower",
+    "file": "src/easy_chat.c",
+    "en_len": 11,
+    "en": "HUGE POWER",
+    "pt_br": "ENORME PODER",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_VoltAbsorb",
+    "file": "src/easy_chat.c",
+    "en_len": 12,
+    "en": "VOLT ABSORB",
+    "pt_br": "ABSORÇÃO DE VOLTS",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_WaterAbsorb",
+    "file": "src/easy_chat.c",
+    "en_len": 13,
+    "en": "WATER ABSORB",
+    "pt_br": "ABSORVA ÁGUA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Electric",
+    "file": "src/easy_chat.c",
+    "en_len": 9,
+    "en": "ELECTRIC",
+    "pt_br": "ELÉTRICO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Forecast",
+    "file": "src/easy_chat.c",
+    "en_len": 9,
+    "en": "FORECAST",
+    "pt_br": "PREVISÃO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_SereneGrace",
+    "file": "src/easy_chat.c",
+    "en_len": 13,
+    "en": "SERENE GRACE",
+    "pt_br": "GRAÇA SERENA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Poison",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "POISON",
+    "pt_br": "VENENO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_PoisonPoint",
+    "file": "src/easy_chat.c",
+    "en_len": 13,
+    "en": "POISON POINT",
+    "pt_br": "PONTO DE VENENO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Dragon",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "DRAGON",
+    "pt_br": "DRAGÃO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Trace",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "TRACE",
+    "pt_br": "TRAÇO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Oblivious",
+    "file": "src/easy_chat.c",
+    "en_len": 10,
+    "en": "OBLIVIOUS",
+    "pt_br": "ABLÍVIO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Truant",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "TRUANT",
+    "pt_br": "VERDADEIRO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_RunAway",
+    "file": "src/easy_chat.c",
+    "en_len": 9,
+    "en": "RUN AWAY",
+    "pt_br": "Fugir",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_StickyHold",
+    "file": "src/easy_chat.c",
+    "en_len": 12,
+    "en": "STICKY HOLD",
+    "pt_br": "RETENÇÃO PEGAJOSA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_CloudNine",
+    "file": "src/easy_chat.c",
+    "en_len": 11,
+    "en": "CLOUD NINE",
+    "pt_br": "NUVEM NOVE",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Normal",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "NORMAL",
+    "pt_br": "NORMAL",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Steel",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "STEEL",
+    "pt_br": "AÇO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Illuminate",
+    "file": "src/easy_chat.c",
+    "en_len": 11,
+    "en": "ILLUMINATE",
+    "pt_br": "ILUMINAR",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_EarlyBird",
+    "file": "src/easy_chat.c",
+    "en_len": 11,
+    "en": "EARLY BIRD",
+    "pt_br": "ANTECIPADO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Hustle",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "HUSTLE",
+    "pt_br": "Agitação",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Shine",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "SHINE",
+    "pt_br": "BRILHAR",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Flying",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "FLYING",
+    "pt_br": "VOANDO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Drought",
+    "file": "src/easy_chat.c",
+    "en_len": 8,
+    "en": "DROUGHT",
+    "pt_br": "SECA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Lightningrod",
+    "file": "src/easy_chat.c",
+    "en_len": 13,
+    "en": "LIGHTNINGROD",
+    "pt_br": "RELÂMPAGO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Compoundeyes",
+    "file": "src/easy_chat.c",
+    "en_len": 13,
+    "en": "COMPOUNDEYES",
+    "pt_br": "OLHOS COMPOSTOS",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_MarvelScale",
+    "file": "src/easy_chat.c",
+    "en_len": 13,
+    "en": "MARVEL SCALE",
+    "pt_br": "ESCALA MARVEL",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_WonderGuard",
+    "file": "src/easy_chat.c",
+    "en_len": 13,
+    "en": "WONDER GUARD",
+    "pt_br": "GUARDA MARAVILHA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Insomnia",
+    "file": "src/easy_chat.c",
+    "en_len": 9,
+    "en": "INSOMNIA",
+    "pt_br": "INSÔNIA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Levitate",
+    "file": "src/easy_chat.c",
+    "en_len": 9,
+    "en": "LEVITATE",
+    "pt_br": "LEVITA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Plus",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "PLUS",
+    "pt_br": "MAIS",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Pressure",
+    "file": "src/easy_chat.c",
+    "en_len": 9,
+    "en": "PRESSURE",
+    "pt_br": "PRESSÃO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_LiquidOoze",
+    "file": "src/easy_chat.c",
+    "en_len": 12,
+    "en": "LIQUID OOZE",
+    "pt_br": "LAMA LÍQUIDA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_ColorChange",
+    "file": "src/easy_chat.c",
+    "en_len": 13,
+    "en": "COLOR CHANGE",
+    "pt_br": "MUDANÇA DE COR",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Soundproof",
+    "file": "src/easy_chat.c",
+    "en_len": 11,
+    "en": "SOUNDPROOF",
+    "pt_br": "À PROVA DE SOM",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_EffectSpore",
+    "file": "src/easy_chat.c",
+    "en_len": 13,
+    "en": "EFFECT SPORE",
+    "pt_br": "ESPORO DE EFEITO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Pkrs",
+    "file": "src/easy_chat.c",
+    "en_len": 4,
+    "en": "{PK}RS",
+    "pt_br": "{PK}RS",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Fire",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "FIRE",
+    "pt_br": "FOGO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_FlameBody",
+    "file": "src/easy_chat.c",
+    "en_len": 11,
+    "en": "FLAME BODY",
+    "pt_br": "CORPO DE CHAMA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Minus",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "MINUS",
+    "pt_br": "MENOS",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_OwnTempo",
+    "file": "src/easy_chat.c",
+    "en_len": 10,
+    "en": "OWN TEMPO",
+    "pt_br": "PRÓPRIO TEMPO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_MagmaArmor",
+    "file": "src/easy_chat.c",
+    "en_len": 12,
+    "en": "MAGMA ARMOR",
+    "pt_br": "ARMADURA DE MAGMA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Water",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "WATER",
+    "pt_br": "ÁGUA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_WaterVeil",
+    "file": "src/easy_chat.c",
+    "en_len": 11,
+    "en": "WATER VEIL",
+    "pt_br": "VÉU DE ÁGUA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Bug",
+    "file": "src/easy_chat.c",
+    "en_len": 4,
+    "en": "BUG",
+    "pt_br": "ERRO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Swarm",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "SWARM",
+    "pt_br": "ENXAME",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_CuteCharm",
+    "file": "src/easy_chat.c",
+    "en_len": 11,
+    "en": "CUTE CHARM",
+    "pt_br": "CHARME BONITO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Immunity",
+    "file": "src/easy_chat.c",
+    "en_len": 9,
+    "en": "IMMUNITY",
+    "pt_br": "IMUNIDADE",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Blaze",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "BLAZE",
+    "pt_br": "FOGO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Pickup",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "PICKUP",
+    "pt_br": "RECOLHA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Pattern",
+    "file": "src/easy_chat.c",
+    "en_len": 8,
+    "en": "PATTERN",
+    "pt_br": "PADRÃO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_FlashFire",
+    "file": "src/easy_chat.c",
+    "en_len": 11,
+    "en": "FLASH FIRE",
+    "pt_br": "FOGO FLASH",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_VitalSpirit",
+    "file": "src/easy_chat.c",
+    "en_len": 13,
+    "en": "VITAL SPIRIT",
+    "pt_br": "ESPÍRITO VITAL",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Chlorophyll",
+    "file": "src/easy_chat.c",
+    "en_len": 12,
+    "en": "CHLOROPHYLL",
+    "pt_br": "CLOROFILA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_PurePower",
+    "file": "src/easy_chat.c",
+    "en_len": 11,
+    "en": "PURE POWER",
+    "pt_br": "PODER PURO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_ShieldDust",
+    "file": "src/easy_chat.c",
+    "en_len": 12,
+    "en": "SHIELD DUST",
+    "pt_br": "PÓ DE ESCUDO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_MatchUp",
+    "file": "src/easy_chat.c",
+    "en_len": 9,
+    "en": "MATCH UP",
+    "pt_br": "COMBINAR",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Go",
+    "file": "src/easy_chat.c",
+    "en_len": 3,
+    "en": "GO",
+    "pt_br": "VAI",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_No1",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "NO. 1",
+    "pt_br": "NÃO. 1",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Decide",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "DECIDE",
+    "pt_br": "DECIDIR",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_LetMeWin",
+    "file": "src/easy_chat.c",
+    "en_len": 11,
+    "en": "LET ME WIN",
+    "pt_br": "DEIXE-ME GANHAR",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Wins",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "WINS",
+    "pt_br": "GANHA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Win",
+    "file": "src/easy_chat.c",
+    "en_len": 4,
+    "en": "WIN",
+    "pt_br": "GANHE",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Won",
+    "file": "src/easy_chat.c",
+    "en_len": 4,
+    "en": "WON",
+    "pt_br": "GANHOU",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_IfIWin",
+    "file": "src/easy_chat.c",
+    "en_len": 9,
+    "en": "IF I WIN",
+    "pt_br": "SE EU GANHAR",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_WhenIWin",
+    "file": "src/easy_chat.c",
+    "en_len": 11,
+    "en": "WHEN I WIN",
+    "pt_br": "QUANDO EU GANHO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_CantWin",
+    "file": "src/easy_chat.c",
+    "en_len": 10,
+    "en": "CAN'T WIN",
+    "pt_br": "NÃO POSSO GANHAR",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_CanWin",
+    "file": "src/easy_chat.c",
+    "en_len": 8,
+    "en": "CAN WIN",
+    "pt_br": "PODE GANHAR",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_NoMatch",
+    "file": "src/easy_chat.c",
+    "en_len": 9,
+    "en": "NO MATCH",
+    "pt_br": "SEM CORRESPONDÊNCIA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Spirit",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "SPIRIT",
+    "pt_br": "ESPÍRITO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Decided",
+    "file": "src/easy_chat.c",
+    "en_len": 8,
+    "en": "DECIDED",
+    "pt_br": "DECIDIDO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_TrumpCard",
+    "file": "src/easy_chat.c",
+    "en_len": 11,
+    "en": "TRUMP CARD",
+    "pt_br": "CARTÃO TRUMP",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_TakeThat",
+    "file": "src/easy_chat.c",
+    "en_len": 10,
+    "en": "TAKE THAT",
+    "pt_br": "PEGUE ISSO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_ComeOn",
+    "file": "src/easy_chat.c",
+    "en_len": 8,
+    "en": "COME ON",
+    "pt_br": "VAMOS",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Attack",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "ATTACK",
+    "pt_br": "ATAQUE",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Surrender",
+    "file": "src/easy_chat.c",
+    "en_len": 10,
+    "en": "SURRENDER",
+    "pt_br": "RENDA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Gutsy",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "GUTSY",
+    "pt_br": "CORAJOSO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Talent",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "TALENT",
+    "pt_br": "TALENTO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Strategy",
+    "file": "src/easy_chat.c",
+    "en_len": 9,
+    "en": "STRATEGY",
+    "pt_br": "ESTRATÉGIA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Smite",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "SMITE",
+    "pt_br": "FERRAR",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Match",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "MATCH",
+    "pt_br": "JOGO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Victory",
+    "file": "src/easy_chat.c",
+    "en_len": 8,
+    "en": "VICTORY",
+    "pt_br": "VITÓRIA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Offensive",
+    "file": "src/easy_chat.c",
+    "en_len": 10,
+    "en": "OFFENSIVE",
+    "pt_br": "OFENSIVA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Sense",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "SENSE",
+    "pt_br": "SENTIDO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Versus",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "VERSUS",
+    "pt_br": "VERSUS",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Fights",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "FIGHTS",
+    "pt_br": "LUTAS",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Power",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "POWER",
+    "pt_br": "PODER",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Challenge",
+    "file": "src/easy_chat.c",
+    "en_len": 10,
+    "en": "CHALLENGE",
+    "pt_br": "DESAFIO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Strong",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "STRONG",
+    "pt_br": "FORTE",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_TooStrong",
+    "file": "src/easy_chat.c",
+    "en_len": 11,
+    "en": "TOO STRONG",
+    "pt_br": "MUITO FORTE",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_GoEasy",
+    "file": "src/easy_chat.c",
+    "en_len": 8,
+    "en": "GO EASY",
+    "pt_br": "Vá com calma",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Foe",
+    "file": "src/easy_chat.c",
+    "en_len": 4,
+    "en": "FOE",
+    "pt_br": "INIMIGO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Genius",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "GENIUS",
+    "pt_br": "GÊNIO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Legend",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "LEGEND",
+    "pt_br": "LENDA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Escape",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "ESCAPE",
+    "pt_br": "ESCAPAR",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Aim",
+    "file": "src/easy_chat.c",
+    "en_len": 4,
+    "en": "AIM",
+    "pt_br": "OBJETIVO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Battle",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "BATTLE",
+    "pt_br": "BATALHA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Fight",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "FIGHT",
+    "pt_br": "LUTA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Resuscitate",
+    "file": "src/easy_chat.c",
+    "en_len": 12,
+    "en": "RESUSCITATE",
+    "pt_br": "RESSUSCITA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Points",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "POINTS",
+    "pt_br": "PONTOS",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Serious",
+    "file": "src/easy_chat.c",
+    "en_len": 8,
+    "en": "SERIOUS",
+    "pt_br": "SÉRIO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_GiveUp",
+    "file": "src/easy_chat.c",
+    "en_len": 8,
+    "en": "GIVE UP",
+    "pt_br": "DESISTIR",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Loss",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "LOSS",
+    "pt_br": "PERDA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_IfILose",
+    "file": "src/easy_chat.c",
+    "en_len": 10,
+    "en": "IF I LOSE",
+    "pt_br": "SE EU PERDER",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Lost",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "LOST",
+    "pt_br": "PERDIDO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Lose",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "LOSE",
+    "pt_br": "PERDER",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Guard",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "GUARD",
+    "pt_br": "GUARDA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Partner",
+    "file": "src/easy_chat.c",
+    "en_len": 8,
+    "en": "PARTNER",
+    "pt_br": "PARCEIRO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Reject",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "REJECT",
+    "pt_br": "REJEITAR",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Accept",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "ACCEPT",
+    "pt_br": "ACEITAR",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Invincible",
+    "file": "src/easy_chat.c",
+    "en_len": 11,
+    "en": "INVINCIBLE",
+    "pt_br": "INVENCÍVEL",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Received",
+    "file": "src/easy_chat.c",
+    "en_len": 9,
+    "en": "RECEIVED",
+    "pt_br": "RECEBIDO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Easy",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "EASY",
+    "pt_br": "FÁCIL",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Weak",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "WEAK",
+    "pt_br": "FRACO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_TooWeak",
+    "file": "src/easy_chat.c",
+    "en_len": 9,
+    "en": "TOO WEAK",
+    "pt_br": "MUITO FRACO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Pushover",
+    "file": "src/easy_chat.c",
+    "en_len": 9,
+    "en": "PUSHOVER",
+    "pt_br": "Empurrão",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Leader",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "LEADER",
+    "pt_br": "LÍDER",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Rule",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "RULE",
+    "pt_br": "REGRA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Move",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "MOVE",
+    "pt_br": "MOVER",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Thanks",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "THANKS",
+    "pt_br": "OBRIGADO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Yes",
+    "file": "src/easy_chat.c",
+    "en_len": 4,
+    "en": "YES",
+    "pt_br": "SIM",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_HereGoes",
+    "file": "src/easy_chat.c",
+    "en_len": 10,
+    "en": "HERE GOES",
+    "pt_br": "AQUI VAI",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_HereICome",
+    "file": "src/easy_chat.c",
+    "en_len": 12,
+    "en": "HERE I COME",
+    "pt_br": "AQUI VEM EU",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_HereItIs",
+    "file": "src/easy_chat.c",
+    "en_len": 11,
+    "en": "HERE IT IS",
+    "pt_br": "AQUI ESTÁ",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Yeah",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "YEAH",
+    "pt_br": "SIM",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Welcome",
+    "file": "src/easy_chat.c",
+    "en_len": 8,
+    "en": "WELCOME",
+    "pt_br": "BEM-VINDO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Oi",
+    "file": "src/easy_chat.c",
+    "en_len": 3,
+    "en": "OI",
+    "pt_br": "OI",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_HowDo",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "HOW DO",
+    "pt_br": "COMO FAZER",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Congrats",
+    "file": "src/easy_chat.c",
+    "en_len": 9,
+    "en": "CONGRATS",
+    "pt_br": "PARABÉNS",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_GiveMe",
+    "file": "src/easy_chat.c",
+    "en_len": 8,
+    "en": "GIVE ME",
+    "pt_br": "DÊ-ME",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Sorry",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "SORRY",
+    "pt_br": "DESCULPE",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Apologize",
+    "file": "src/easy_chat.c",
+    "en_len": 10,
+    "en": "APOLOGIZE",
+    "pt_br": "PEÇA DESCULPAS",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Forgive",
+    "file": "src/easy_chat.c",
+    "en_len": 8,
+    "en": "FORGIVE",
+    "pt_br": "PERDOAR",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_HeyThere",
+    "file": "src/easy_chat.c",
+    "en_len": 11,
+    "en": "HEY, THERE",
+    "pt_br": "Ei, aí",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Hello",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "HELLO",
+    "pt_br": "OLÁ",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_GoodBye",
+    "file": "src/easy_chat.c",
+    "en_len": 9,
+    "en": "GOOD-BYE",
+    "pt_br": "ADEUS",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_ThankYou",
+    "file": "src/easy_chat.c",
+    "en_len": 10,
+    "en": "THANK YOU",
+    "pt_br": "OBRIGADO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_IveArrived",
+    "file": "src/easy_chat.c",
+    "en_len": 13,
+    "en": "I'VE ARRIVED",
+    "pt_br": "EU CHEGOU",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Pardon",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "PARDON",
+    "pt_br": "PERDÃO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Excuse",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "EXCUSE",
+    "pt_br": "DESCULPA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_SeeYa",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "SEE YA",
+    "pt_br": "ATÉ VOCÊ",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_ExcuseMe",
+    "file": "src/easy_chat.c",
+    "en_len": 10,
+    "en": "EXCUSE ME",
+    "pt_br": "DESCULPE-ME",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_WellThen",
+    "file": "src/easy_chat.c",
+    "en_len": 11,
+    "en": "WELL, THEN",
+    "pt_br": "BEM, ENTÃO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_GoAhead",
+    "file": "src/easy_chat.c",
+    "en_len": 9,
+    "en": "GO AHEAD",
+    "pt_br": "VÁ EM FRENTE",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Appreciate",
+    "file": "src/easy_chat.c",
+    "en_len": 11,
+    "en": "APPRECIATE",
+    "pt_br": "APRECIAR",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_HeyQues",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "HEY?",
+    "pt_br": "Ei?",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_WhatsUpQues",
+    "file": "src/easy_chat.c",
+    "en_len": 11,
+    "en": "WHAT'S UP?",
+    "pt_br": "O QUE ESTÁ ACONTECENDO?",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_HuhQues",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "HUH?",
+    "pt_br": "Hein?",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_No",
+    "file": "src/easy_chat.c",
+    "en_len": 3,
+    "en": "NO",
+    "pt_br": "NÃO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Hi",
+    "file": "src/easy_chat.c",
+    "en_len": 3,
+    "en": "HI",
+    "pt_br": "OI",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_YeahYeah",
+    "file": "src/easy_chat.c",
+    "en_len": 11,
+    "en": "YEAH, YEAH",
+    "pt_br": "Sim, sim",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_ByeBye",
+    "file": "src/easy_chat.c",
+    "en_len": 8,
+    "en": "BYE-BYE",
+    "pt_br": "tchau",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_MeetYou",
+    "file": "src/easy_chat.c",
+    "en_len": 9,
+    "en": "MEET YOU",
+    "pt_br": "CONHEÇA VOCÊ",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Hey",
+    "file": "src/easy_chat.c",
+    "en_len": 4,
+    "en": "HEY",
+    "pt_br": "Ei",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Smell",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "SMELL",
+    "pt_br": "CHEIRO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Listening",
+    "file": "src/easy_chat.c",
+    "en_len": 10,
+    "en": "LISTENING",
+    "pt_br": "OUVINDO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_HooHah",
+    "file": "src/easy_chat.c",
+    "en_len": 8,
+    "en": "HOO-HAH",
+    "pt_br": "HOO-HAH",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Yahoo",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "YAHOO",
+    "pt_br": "Google",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Yo",
+    "file": "src/easy_chat.c",
+    "en_len": 3,
+    "en": "YO",
+    "pt_br": "Ei",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_ComeOver",
+    "file": "src/easy_chat.c",
+    "en_len": 10,
+    "en": "COME OVER",
+    "pt_br": "VENHA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_CountOn",
+    "file": "src/easy_chat.c",
+    "en_len": 9,
+    "en": "COUNT ON",
+    "pt_br": "CONTE COM",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Opponent",
+    "file": "src/easy_chat.c",
+    "en_len": 9,
+    "en": "OPPONENT",
+    "pt_br": "OPONENTE",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_You",
+    "file": "src/easy_chat.c",
+    "en_len": 4,
+    "en": "YOU",
+    "pt_br": "VOCÊ",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Yours",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "YOURS",
+    "pt_br": "SEU",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Son",
+    "file": "src/easy_chat.c",
+    "en_len": 4,
+    "en": "SON",
+    "pt_br": "FILHO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Your",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "YOUR",
+    "pt_br": "SEU",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Youre",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "YOU'RE",
+    "pt_br": "VOCÊ É",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Youve",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "YOU'VE",
+    "pt_br": "VOCÊ",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Mother",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "MOTHER",
+    "pt_br": "MÃE",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Grandfather",
+    "file": "src/easy_chat.c",
+    "en_len": 12,
+    "en": "GRANDFATHER",
+    "pt_br": "AVÔ",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Uncle",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "UNCLE",
+    "pt_br": "TIO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Father",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "FATHER",
+    "pt_br": "PAI",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Boy",
+    "file": "src/easy_chat.c",
+    "en_len": 4,
+    "en": "BOY",
+    "pt_br": "MENINO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Adult",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "ADULT",
+    "pt_br": "ADULTO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Brother",
+    "file": "src/easy_chat.c",
+    "en_len": 8,
+    "en": "BROTHER",
+    "pt_br": "IRMÃO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Sister",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "SISTER",
+    "pt_br": "IRMÃ",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Grandmother",
+    "file": "src/easy_chat.c",
+    "en_len": 12,
+    "en": "GRANDMOTHER",
+    "pt_br": "AVÓ",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Aunt",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "AUNT",
+    "pt_br": "TIA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Parent",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "PARENT",
+    "pt_br": "PAI",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Man",
+    "file": "src/easy_chat.c",
+    "en_len": 4,
+    "en": "MAN",
+    "pt_br": "HOMEM",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Me",
+    "file": "src/easy_chat.c",
+    "en_len": 3,
+    "en": "ME",
+    "pt_br": "EU",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Girl",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "GIRL",
+    "pt_br": "MENINA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Babe",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "BABE",
+    "pt_br": "QUERIDA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Family",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "FAMILY",
+    "pt_br": "FAMÍLIA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Her",
+    "file": "src/easy_chat.c",
+    "en_len": 4,
+    "en": "HER",
+    "pt_br": "ELA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Him",
+    "file": "src/easy_chat.c",
+    "en_len": 4,
+    "en": "HIM",
+    "pt_br": "ELE",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_He",
+    "file": "src/easy_chat.c",
+    "en_len": 3,
+    "en": "HE",
+    "pt_br": "ELE",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Place",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "PLACE",
+    "pt_br": "LUGAR",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Daughter",
+    "file": "src/easy_chat.c",
+    "en_len": 9,
+    "en": "DAUGHTER",
+    "pt_br": "FILHA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_His",
+    "file": "src/easy_chat.c",
+    "en_len": 4,
+    "en": "HIS",
+    "pt_br": "DELE",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Hes",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "HE'S",
+    "pt_br": "ELE É",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Arent",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "AREN'T",
+    "pt_br": "NÃO ESTÁ",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Siblings",
+    "file": "src/easy_chat.c",
+    "en_len": 9,
+    "en": "SIBLINGS",
+    "pt_br": "IRMÃOS",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Kid",
+    "file": "src/easy_chat.c",
+    "en_len": 4,
+    "en": "KID",
+    "pt_br": "CRIANÇA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Children",
+    "file": "src/easy_chat.c",
+    "en_len": 9,
+    "en": "CHILDREN",
+    "pt_br": "CRIANÇAS",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Mr",
+    "file": "src/easy_chat.c",
+    "en_len": 4,
+    "en": "MR.",
+    "pt_br": "SR.",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Mrs",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "MRS.",
+    "pt_br": "SRA.",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Myself",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "MYSELF",
+    "pt_br": "EU MESMO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_IWas",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "I WAS",
+    "pt_br": "EU ERA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_ToMe",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "TO ME",
+    "pt_br": "PARA MIM",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_My",
+    "file": "src/easy_chat.c",
+    "en_len": 3,
+    "en": "MY",
+    "pt_br": "MEU",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_IAm",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "I AM",
+    "pt_br": "EU SOU",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Ive",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "I'VE",
+    "pt_br": "Eu tenho",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Who",
+    "file": "src/easy_chat.c",
+    "en_len": 4,
+    "en": "WHO",
+    "pt_br": "QUEM",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Someone",
+    "file": "src/easy_chat.c",
+    "en_len": 8,
+    "en": "SOMEONE",
+    "pt_br": "ALGUÉM",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_WhoWas",
+    "file": "src/easy_chat.c",
+    "en_len": 8,
+    "en": "WHO WAS",
+    "pt_br": "QUEM FOI",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_ToWhom",
+    "file": "src/easy_chat.c",
+    "en_len": 8,
+    "en": "TO WHOM",
+    "pt_br": "PARA QUEM",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Whose",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "WHOSE",
+    "pt_br": "DE QUEM",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_WhoIs",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "WHO IS",
+    "pt_br": "QUEM É",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Its",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "IT'S",
+    "pt_br": "É",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Lady",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "LADY",
+    "pt_br": "SENHORA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Friend",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "FRIEND",
+    "pt_br": "AMIGO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Ally",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "ALLY",
+    "pt_br": "ALIADO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Person",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "PERSON",
+    "pt_br": "PESSOA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Dude",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "DUDE",
+    "pt_br": "CARA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_They",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "THEY",
+    "pt_br": "ELES",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_TheyWere",
+    "file": "src/easy_chat.c",
+    "en_len": 10,
+    "en": "THEY WERE",
+    "pt_br": "ERAM",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_ToThem",
+    "file": "src/easy_chat.c",
+    "en_len": 8,
+    "en": "TO THEM",
+    "pt_br": "PARA ELES",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Their",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "THEIR",
+    "pt_br": "DELES",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Theyre",
+    "file": "src/easy_chat.c",
+    "en_len": 8,
+    "en": "THEY'RE",
+    "pt_br": "ELES SÃO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Theyve",
+    "file": "src/easy_chat.c",
+    "en_len": 8,
+    "en": "THEY'VE",
+    "pt_br": "ELES TÊM",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_We",
+    "file": "src/easy_chat.c",
+    "en_len": 3,
+    "en": "WE",
+    "pt_br": "NÓS",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Been",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "BEEN",
+    "pt_br": "FOI",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_ToUs",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "TO US",
+    "pt_br": "PARA NÓS",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Our",
+    "file": "src/easy_chat.c",
+    "en_len": 4,
+    "en": "OUR",
+    "pt_br": "NOSSO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_WeAre",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "WE'RE",
+    "pt_br": "NÓS ESTAMOS",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Rival",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "RIVAL",
+    "pt_br": "RIVAL",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Weve",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "WE'VE",
+    "pt_br": "NÓS TEMOS",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Woman",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "WOMAN",
+    "pt_br": "MULHER",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_She",
+    "file": "src/easy_chat.c",
+    "en_len": 4,
+    "en": "SHE",
+    "pt_br": "ELA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_SheWas",
+    "file": "src/easy_chat.c",
+    "en_len": 8,
+    "en": "SHE WAS",
+    "pt_br": "ELA ERA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_ToHer",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "TO HER",
+    "pt_br": "PARA ELA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Hers",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "HERS",
+    "pt_br": "DELA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_SheIs",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "SHE IS",
+    "pt_br": "ELA É",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Some",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "SOME",
+    "pt_br": "ALGUNS",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_UhOh",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "UH-OH",
+    "pt_br": "UH-OH",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Waaah",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "WAAAH",
+    "pt_br": "WAAAH",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Ahaha",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "AHAHA",
+    "pt_br": "AHAHA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_OhQues",
+    "file": "src/easy_chat.c",
+    "en_len": 4,
+    "en": "OH?",
+    "pt_br": "Ah?",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Nope",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "NOPE",
+    "pt_br": "NÃO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Urgh",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "URGH",
+    "pt_br": "URG",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Hmm",
+    "file": "src/easy_chat.c",
+    "en_len": 4,
+    "en": "HMM",
+    "pt_br": "Hum",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Whoah",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "WHOAH",
+    "pt_br": "UAU",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_WroooaarExcl",
+    "file": "src/easy_chat.c",
+    "en_len": 10,
+    "en": "WROOOAAR!",
+    "pt_br": "WROOOAAR!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Wow",
+    "file": "src/easy_chat.c",
+    "en_len": 4,
+    "en": "WOW",
+    "pt_br": "UAU",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Giggle",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "GIGGLE",
+    "pt_br": "RISADA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Sigh",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "SIGH",
+    "pt_br": "Suspiro",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Unbelievable",
+    "file": "src/easy_chat.c",
+    "en_len": 13,
+    "en": "UNBELIEVABLE",
+    "pt_br": "INACREDITÁVEL",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Cries",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "CRIES",
+    "pt_br": "CHOROS",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Agree",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "AGREE",
+    "pt_br": "CONCORDO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_EhQues",
+    "file": "src/easy_chat.c",
+    "en_len": 4,
+    "en": "EH?",
+    "pt_br": "EH?",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Cry",
+    "file": "src/easy_chat.c",
+    "en_len": 4,
+    "en": "CRY",
+    "pt_br": "CHORAR",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Ehehe",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "EHEHE",
+    "pt_br": "EHEHE",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_OiOiOi",
+    "file": "src/easy_chat.c",
+    "en_len": 11,
+    "en": "OI, OI, OI",
+    "pt_br": "OI, OI, OI",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_OhYeah",
+    "file": "src/easy_chat.c",
+    "en_len": 9,
+    "en": "OH, YEAH",
+    "pt_br": "Ah, sim",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Oh",
+    "file": "src/easy_chat.c",
+    "en_len": 3,
+    "en": "OH",
+    "pt_br": "Ah",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Oops",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "OOPS",
+    "pt_br": "Ops",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Shocked",
+    "file": "src/easy_chat.c",
+    "en_len": 8,
+    "en": "SHOCKED",
+    "pt_br": "CHOCADO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Eek",
+    "file": "src/easy_chat.c",
+    "en_len": 4,
+    "en": "EEK",
+    "pt_br": "EEK",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Graaah",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "GRAAAH",
+    "pt_br": "GRAAAH",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Gwahahaha",
+    "file": "src/easy_chat.c",
+    "en_len": 10,
+    "en": "GWAHAHAHA",
+    "pt_br": "GWAHAHAHA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Way",
+    "file": "src/easy_chat.c",
+    "en_len": 4,
+    "en": "WAY",
+    "pt_br": "CAMINHO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Tch",
+    "file": "src/easy_chat.c",
+    "en_len": 4,
+    "en": "TCH",
+    "pt_br": "TCH",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Hehe",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "HEHE",
+    "pt_br": "hehe",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Hah",
+    "file": "src/easy_chat.c",
+    "en_len": 4,
+    "en": "HAH",
+    "pt_br": "HAHA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Yup",
+    "file": "src/easy_chat.c",
+    "en_len": 4,
+    "en": "YUP",
+    "pt_br": "SIM",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Hahaha",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "HAHAHA",
+    "pt_br": "HAHAHA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Aiyeeh",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "AIYEEH",
+    "pt_br": "AIYEEH",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Hiyah",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "HIYAH",
+    "pt_br": "OLÁ",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Fufufu",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "FUFUFU",
+    "pt_br": "FUFUFU",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Lol",
+    "file": "src/easy_chat.c",
+    "en_len": 4,
+    "en": "LOL",
+    "pt_br": "haha",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Snort",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "SNORT",
+    "pt_br": "SNORTE",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Humph",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "HUMPH",
+    "pt_br": "HUMP",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Hehehe",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "HEHEHE",
+    "pt_br": "HEHEHE",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Heh",
+    "file": "src/easy_chat.c",
+    "en_len": 4,
+    "en": "HEH",
+    "pt_br": "HEH",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Hohoho",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "HOHOHO",
+    "pt_br": "HOHOHO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_UhHuh",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "UH-HUH",
+    "pt_br": "UH-HUH",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_OhDear",
+    "file": "src/easy_chat.c",
+    "en_len": 9,
+    "en": "OH, DEAR",
+    "pt_br": "AH, querido",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Arrgh",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "ARRGH",
+    "pt_br": "ARRGH",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Mufufu",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "MUFUFU",
+    "pt_br": "MUFUFU",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Mmm",
+    "file": "src/easy_chat.c",
+    "en_len": 4,
+    "en": "MMM",
+    "pt_br": "MMM",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_OhKay",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "OH-KAY",
+    "pt_br": "AH, OK",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Okay",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "OKAY",
+    "pt_br": "OK",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Lalala",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "LALALA",
+    "pt_br": "LALALA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Yay",
+    "file": "src/easy_chat.c",
+    "en_len": 4,
+    "en": "YAY",
+    "pt_br": "SIM",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Aww",
+    "file": "src/easy_chat.c",
+    "en_len": 4,
+    "en": "AWW",
+    "pt_br": "Ah!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Wowee",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "WOWEE",
+    "pt_br": "UAU",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Gwah",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "GWAH",
+    "pt_br": "GWAH",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Wahahaha",
+    "file": "src/easy_chat.c",
+    "en_len": 9,
+    "en": "WAHAHAHA",
+    "pt_br": "WAHAHAHA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Listen",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "LISTEN",
+    "pt_br": "OUÇA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_NotVery",
+    "file": "src/easy_chat.c",
+    "en_len": 9,
+    "en": "NOT VERY",
+    "pt_br": "NÃO MUITO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Mean",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "MEAN",
+    "pt_br": "MÉDIA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Lie",
+    "file": "src/easy_chat.c",
+    "en_len": 4,
+    "en": "LIE",
+    "pt_br": "MENTIRA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Lay",
+    "file": "src/easy_chat.c",
+    "en_len": 4,
+    "en": "LAY",
+    "pt_br": "DEIXAR",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Recommend",
+    "file": "src/easy_chat.c",
+    "en_len": 10,
+    "en": "RECOMMEND",
+    "pt_br": "RECOMENDAR",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Nitwit",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "NITWIT",
+    "pt_br": "IDIOTA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Quite",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "QUITE",
+    "pt_br": "BASTANTE",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_From",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "FROM",
+    "pt_br": "DE",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Feeling",
+    "file": "src/easy_chat.c",
+    "en_len": 8,
+    "en": "FEELING",
+    "pt_br": "SENTIMENTO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_But",
+    "file": "src/easy_chat.c",
+    "en_len": 4,
+    "en": "BUT",
+    "pt_br": "MAS",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_However",
+    "file": "src/easy_chat.c",
+    "en_len": 8,
+    "en": "HOWEVER",
+    "pt_br": "NO ENTANTO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Case",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "CASE",
+    "pt_br": "CASO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_The",
+    "file": "src/easy_chat.c",
+    "en_len": 4,
+    "en": "THE",
+    "pt_br": "O",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Miss",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "MISS",
+    "pt_br": "SENHORITA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_How",
+    "file": "src/easy_chat.c",
+    "en_len": 4,
+    "en": "HOW",
+    "pt_br": "COMO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Hit",
+    "file": "src/easy_chat.c",
+    "en_len": 4,
+    "en": "HIT",
+    "pt_br": "ACERTAR",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Enough",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "ENOUGH",
+    "pt_br": "SUFICIENTE",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_ALot",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "A LOT",
+    "pt_br": "MUITO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_ALittle",
+    "file": "src/easy_chat.c",
+    "en_len": 9,
+    "en": "A LITTLE",
+    "pt_br": "UM POUCO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Absolutely",
+    "file": "src/easy_chat.c",
+    "en_len": 11,
+    "en": "ABSOLUTELY",
+    "pt_br": "ABSOLUTAMENTE",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_And",
+    "file": "src/easy_chat.c",
+    "en_len": 4,
+    "en": "AND",
+    "pt_br": "E",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Only",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "ONLY",
+    "pt_br": "SOMENTE",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Around",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "AROUND",
+    "pt_br": "AO REDOR",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Probably",
+    "file": "src/easy_chat.c",
+    "en_len": 9,
+    "en": "PROBABLY",
+    "pt_br": "PROVAVELMENTE",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_If",
+    "file": "src/easy_chat.c",
+    "en_len": 3,
+    "en": "IF",
+    "pt_br": "SE",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Very",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "VERY",
+    "pt_br": "MUITO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_ATinyBit",
+    "file": "src/easy_chat.c",
+    "en_len": 11,
+    "en": "A TINY BIT",
+    "pt_br": "UM POUCO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Wild",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "WILD",
+    "pt_br": "SELVAGEM",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Thats",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "THAT'S",
+    "pt_br": "ISSO É",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Just",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "JUST",
+    "pt_br": "APENAS",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_EvenSo",
+    "file": "src/easy_chat.c",
+    "en_len": 9,
+    "en": "EVEN SO,",
+    "pt_br": "MESMO ASSIM,",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_MustBe",
+    "file": "src/easy_chat.c",
+    "en_len": 8,
+    "en": "MUST BE",
+    "pt_br": "DEVE SER",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Naturally",
+    "file": "src/easy_chat.c",
+    "en_len": 10,
+    "en": "NATURALLY",
+    "pt_br": "NATURALMENTE",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_ForNow",
+    "file": "src/easy_chat.c",
+    "en_len": 9,
+    "en": "FOR NOW,",
+    "pt_br": "POR AGORA,",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Understood",
+    "file": "src/easy_chat.c",
+    "en_len": 11,
+    "en": "UNDERSTOOD",
+    "pt_br": "ENTENDIDO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Joking",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "JOKING",
+    "pt_br": "BRINCADEIRA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Ready",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "READY",
+    "pt_br": "PRONTO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Something",
+    "file": "src/easy_chat.c",
+    "en_len": 10,
+    "en": "SOMETHING",
+    "pt_br": "ALGO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Somehow",
+    "file": "src/easy_chat.c",
+    "en_len": 8,
+    "en": "SOMEHOW",
+    "pt_br": "DE ALGUMA FORMA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Although",
+    "file": "src/easy_chat.c",
+    "en_len": 9,
+    "en": "ALTHOUGH",
+    "pt_br": "EMBORA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Also",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "ALSO",
+    "pt_br": "TAMBÉM",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Perfect",
+    "file": "src/easy_chat.c",
+    "en_len": 8,
+    "en": "PERFECT",
+    "pt_br": "PERFEITO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_AsMuchAs",
+    "file": "src/easy_chat.c",
+    "en_len": 11,
+    "en": "AS MUCH AS",
+    "pt_br": "TANTO QUANTO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Really",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "REALLY",
+    "pt_br": "REALMENTE",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Truly",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "TRULY",
+    "pt_br": "VERDADEIRAMENTE",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Seriously",
+    "file": "src/easy_chat.c",
+    "en_len": 10,
+    "en": "SERIOUSLY",
+    "pt_br": "SÉRIO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Totally",
+    "file": "src/easy_chat.c",
+    "en_len": 8,
+    "en": "TOTALLY",
+    "pt_br": "TOTALMENTE",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Until",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "UNTIL",
+    "pt_br": "ATÉ",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_AsIf",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "AS IF",
+    "pt_br": "COMO SE",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Mood",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "MOOD",
+    "pt_br": "HUMOR",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Rather",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "RATHER",
+    "pt_br": "MAIS",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Awfully",
+    "file": "src/easy_chat.c",
+    "en_len": 8,
+    "en": "AWFULLY",
+    "pt_br": "TERRÍVEL",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Mode",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "MODE",
+    "pt_br": "MODO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_More",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "MORE",
+    "pt_br": "MAIS",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_TooLate",
+    "file": "src/easy_chat.c",
+    "en_len": 9,
+    "en": "TOO LATE",
+    "pt_br": "TARDE DEMAIS",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Finally",
+    "file": "src/easy_chat.c",
+    "en_len": 8,
+    "en": "FINALLY",
+    "pt_br": "FINALMENTE",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Any",
+    "file": "src/easy_chat.c",
+    "en_len": 4,
+    "en": "ANY",
+    "pt_br": "QUALQUER",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Instead",
+    "file": "src/easy_chat.c",
+    "en_len": 8,
+    "en": "INSTEAD",
+    "pt_br": "EM VEZ",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Fantastic",
+    "file": "src/easy_chat.c",
+    "en_len": 10,
+    "en": "FANTASTIC",
+    "pt_br": "FANTÁSTICO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Will",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "WILL",
+    "pt_br": "VONTADE",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_WillBeHere",
+    "file": "src/easy_chat.c",
+    "en_len": 13,
+    "en": "WILL BE HERE",
+    "pt_br": "ESTARÁ AQUI",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Or",
+    "file": "src/easy_chat.c",
+    "en_len": 3,
+    "en": "OR",
+    "pt_br": "OU",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Times",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "TIMES",
+    "pt_br": "TEMPOS",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Wonder",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "WONDER",
+    "pt_br": "MARAVILHA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_IsItQues",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "IS IT?",
+    "pt_br": "É?",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Be",
+    "file": "src/easy_chat.c",
+    "en_len": 3,
+    "en": "BE",
+    "pt_br": "SER",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Gimme",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "GIMME",
+    "pt_br": "ME DÁ",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Could",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "COULD",
+    "pt_br": "PODERIA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_LikelyTo",
+    "file": "src/easy_chat.c",
+    "en_len": 10,
+    "en": "LIKELY TO",
+    "pt_br": "PROVAVELMENTE",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Would",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "WOULD",
+    "pt_br": "IRIA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Is",
+    "file": "src/easy_chat.c",
+    "en_len": 3,
+    "en": "IS",
+    "pt_br": "É",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_IsntItQues",
+    "file": "src/easy_chat.c",
+    "en_len": 10,
+    "en": "ISN'T IT?",
+    "pt_br": "NÃO É?",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Lets",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "LET'S",
+    "pt_br": "VAMOS",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Other",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "OTHER",
+    "pt_br": "OUTRO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Are",
+    "file": "src/easy_chat.c",
+    "en_len": 4,
+    "en": "ARE",
+    "pt_br": "SÃO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Was",
+    "file": "src/easy_chat.c",
+    "en_len": 4,
+    "en": "WAS",
+    "pt_br": "ERA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Were",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "WERE",
+    "pt_br": "ERAM",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Those",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "THOSE",
+    "pt_br": "ESSES",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Isnt",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "ISN'T",
+    "pt_br": "NÃO É",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Wont",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "WON'T",
+    "pt_br": "NÃO VAI",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Cant",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "CAN'T",
+    "pt_br": "NÃO POSSO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Can",
+    "file": "src/easy_chat.c",
+    "en_len": 4,
+    "en": "CAN",
+    "pt_br": "PODE",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Dont",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "DON'T",
+    "pt_br": "NÃO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Do",
+    "file": "src/easy_chat.c",
+    "en_len": 3,
+    "en": "DO",
+    "pt_br": "FAZER",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Does",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "DOES",
+    "pt_br": "FAZ",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Whom",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "WHOM",
+    "pt_br": "QUEM",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Which",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "WHICH",
+    "pt_br": "QUAL",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Wasnt",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "WASN'T",
+    "pt_br": "NÃO ERA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Werent",
+    "file": "src/easy_chat.c",
+    "en_len": 8,
+    "en": "WEREN'T",
+    "pt_br": "NÃO ERAM",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Have",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "HAVE",
+    "pt_br": "TENHO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Havent",
+    "file": "src/easy_chat.c",
+    "en_len": 8,
+    "en": "HAVEN'T",
+    "pt_br": "NÃO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_An",
+    "file": "src/easy_chat.c",
+    "en_len": 3,
+    "en": "AN",
+    "pt_br": "UM",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Not",
+    "file": "src/easy_chat.c",
+    "en_len": 4,
+    "en": "NOT",
+    "pt_br": "NÃO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_There",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "THERE",
+    "pt_br": "LÁ",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_OkQues",
+    "file": "src/easy_chat.c",
+    "en_len": 4,
+    "en": "OK?",
+    "pt_br": "OK?",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_So",
+    "file": "src/easy_chat.c",
+    "en_len": 3,
+    "en": "SO",
+    "pt_br": "ENTÃO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Maybe",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "MAYBE",
+    "pt_br": "TALVEZ",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_About",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "ABOUT",
+    "pt_br": "SOBRE",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Over",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "OVER",
+    "pt_br": "ACABOU",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_It",
+    "file": "src/easy_chat.c",
+    "en_len": 3,
+    "en": "IT",
+    "pt_br": "TI",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_All",
+    "file": "src/easy_chat.c",
+    "en_len": 4,
+    "en": "ALL",
+    "pt_br": "TODOS",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_For",
+    "file": "src/easy_chat.c",
+    "en_len": 4,
+    "en": "FOR",
+    "pt_br": "PARA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_On",
+    "file": "src/easy_chat.c",
+    "en_len": 3,
+    "en": "ON",
+    "pt_br": "ATIVADO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Off",
+    "file": "src/easy_chat.c",
+    "en_len": 4,
+    "en": "OFF",
+    "pt_br": "DESLIGADO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_As",
+    "file": "src/easy_chat.c",
+    "en_len": 3,
+    "en": "AS",
+    "pt_br": "COMO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_To",
+    "file": "src/easy_chat.c",
+    "en_len": 3,
+    "en": "TO",
+    "pt_br": "PARA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_With",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "WITH",
+    "pt_br": "COM",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Better",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "BETTER",
+    "pt_br": "MELHOR",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Ever",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "EVER",
+    "pt_br": "SEMPRE",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Since",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "SINCE",
+    "pt_br": "DESDE",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Of",
+    "file": "src/easy_chat.c",
+    "en_len": 3,
+    "en": "OF",
+    "pt_br": "DE",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_BelongsTo",
+    "file": "src/easy_chat.c",
+    "en_len": 11,
+    "en": "BELONGS TO",
+    "pt_br": "PERTENCE A",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_At",
+    "file": "src/easy_chat.c",
+    "en_len": 3,
+    "en": "AT",
+    "pt_br": "AT",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_In",
+    "file": "src/easy_chat.c",
+    "en_len": 3,
+    "en": "IN",
+    "pt_br": "DENTRO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Out",
+    "file": "src/easy_chat.c",
+    "en_len": 4,
+    "en": "OUT",
+    "pt_br": "FORA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Too",
+    "file": "src/easy_chat.c",
+    "en_len": 4,
+    "en": "TOO",
+    "pt_br": "TAMBÉM",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Like",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "LIKE",
+    "pt_br": "GOSTO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Did",
+    "file": "src/easy_chat.c",
+    "en_len": 4,
+    "en": "DID",
+    "pt_br": "FEZ",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Didnt",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "DIDN'T",
+    "pt_br": "NÃO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Doesnt",
+    "file": "src/easy_chat.c",
+    "en_len": 8,
+    "en": "DOESN'T",
+    "pt_br": "NÃO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Without",
+    "file": "src/easy_chat.c",
+    "en_len": 8,
+    "en": "WITHOUT",
+    "pt_br": "SEM",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_After",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "AFTER",
+    "pt_br": "DEPOIS",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Before",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "BEFORE",
+    "pt_br": "ANTES",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_While",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "WHILE",
+    "pt_br": "ENQUANTO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Than",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "THAN",
+    "pt_br": "DO QUE",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Once",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "ONCE",
+    "pt_br": "UMA VEZ",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Anywhere",
+    "file": "src/easy_chat.c",
+    "en_len": 9,
+    "en": "ANYWHERE",
+    "pt_br": "EM QUALQUER LUGAR",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Meet",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "MEET",
+    "pt_br": "CONHEÇA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Play",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "PLAY",
+    "pt_br": "JOGAR",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Hurried",
+    "file": "src/easy_chat.c",
+    "en_len": 8,
+    "en": "HURRIED",
+    "pt_br": "PRESSA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Goes",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "GOES",
+    "pt_br": "VAI",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Giddy",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "GIDDY",
+    "pt_br": "TONTO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Happy",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "HAPPY",
+    "pt_br": "FELIZ",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Happiness",
+    "file": "src/easy_chat.c",
+    "en_len": 10,
+    "en": "HAPPINESS",
+    "pt_br": "FELICIDADE",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Excite",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "EXCITE",
+    "pt_br": "EMOCIONAR",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Important",
+    "file": "src/easy_chat.c",
+    "en_len": 10,
+    "en": "IMPORTANT",
+    "pt_br": "IMPORTANTE",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Funny",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "FUNNY",
+    "pt_br": "ENGRAÇADO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Got",
+    "file": "src/easy_chat.c",
+    "en_len": 4,
+    "en": "GOT",
+    "pt_br": "TENHO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_GoHome",
+    "file": "src/easy_chat.c",
+    "en_len": 8,
+    "en": "GO HOME",
+    "pt_br": "VÁ PARA CASA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Disappointed",
+    "file": "src/easy_chat.c",
+    "en_len": 13,
+    "en": "DISAPPOINTED",
+    "pt_br": "DESAPONTADO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Disappoints",
+    "file": "src/easy_chat.c",
+    "en_len": 12,
+    "en": "DISAPPOINTS",
+    "pt_br": "DECEPÇÕES",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Sad",
+    "file": "src/easy_chat.c",
+    "en_len": 4,
+    "en": "SAD",
+    "pt_br": "TRISTE",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Try",
+    "file": "src/easy_chat.c",
+    "en_len": 4,
+    "en": "TRY",
+    "pt_br": "TENTE",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Tries",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "TRIES",
+    "pt_br": "TENTATIVAS",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Hears",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "HEARS",
+    "pt_br": "OUVE",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Think",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "THINK",
+    "pt_br": "PENSAR",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Hear",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "HEAR",
+    "pt_br": "OUÇA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Wants",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "WANTS",
+    "pt_br": "QUER",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Misheard",
+    "file": "src/easy_chat.c",
+    "en_len": 9,
+    "en": "MISHEARD",
+    "pt_br": "ERRADO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Dislike",
+    "file": "src/easy_chat.c",
+    "en_len": 8,
+    "en": "DISLIKE",
+    "pt_br": "NÃO GOSTO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Angry",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "ANGRY",
+    "pt_br": "IRRITADO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Anger",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "ANGER",
+    "pt_br": "RAIVA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Scary",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "SCARY",
+    "pt_br": "ASSUSTADOR",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Lonesome",
+    "file": "src/easy_chat.c",
+    "en_len": 9,
+    "en": "LONESOME",
+    "pt_br": "SOLITÁRIO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Disappoint",
+    "file": "src/easy_chat.c",
+    "en_len": 11,
+    "en": "DISAPPOINT",
+    "pt_br": "DESAPONTAMENTO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Joy",
+    "file": "src/easy_chat.c",
+    "en_len": 4,
+    "en": "JOY",
+    "pt_br": "ALEGRIA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Gets",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "GETS",
+    "pt_br": "GANHA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Never",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "NEVER",
+    "pt_br": "NUNCA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Darn",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "DARN",
+    "pt_br": "Droga",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Downcast",
+    "file": "src/easy_chat.c",
+    "en_len": 9,
+    "en": "DOWNCAST",
+    "pt_br": "BAIXO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Incredible",
+    "file": "src/easy_chat.c",
+    "en_len": 11,
+    "en": "INCREDIBLE",
+    "pt_br": "INCRÍVEL",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Likes",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "LIKES",
+    "pt_br": "GOSTA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Dislikes",
+    "file": "src/easy_chat.c",
+    "en_len": 9,
+    "en": "DISLIKES",
+    "pt_br": "NÃO GOSTA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Boring",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "BORING",
+    "pt_br": "CHATO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Care",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "CARE",
+    "pt_br": "CUIDADO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Cares",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "CARES",
+    "pt_br": "CUIDADOS",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_AllRight",
+    "file": "src/easy_chat.c",
+    "en_len": 10,
+    "en": "ALL RIGHT",
+    "pt_br": "TUDO BEM",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Adore",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "ADORE",
+    "pt_br": "ADORO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Disaster",
+    "file": "src/easy_chat.c",
+    "en_len": 9,
+    "en": "DISASTER",
+    "pt_br": "DESASTRE",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Enjoy",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "ENJOY",
+    "pt_br": "APROVEITE",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Enjoys",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "ENJOYS",
+    "pt_br": "APROVEITE",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Eat",
+    "file": "src/easy_chat.c",
+    "en_len": 4,
+    "en": "EAT",
+    "pt_br": "COMER",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Lacking",
+    "file": "src/easy_chat.c",
+    "en_len": 8,
+    "en": "LACKING",
+    "pt_br": "FALTA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Bad",
+    "file": "src/easy_chat.c",
+    "en_len": 4,
+    "en": "BAD",
+    "pt_br": "RUIM",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Hard",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "HARD",
+    "pt_br": "DIFÍCIL",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Terrible",
+    "file": "src/easy_chat.c",
+    "en_len": 9,
+    "en": "TERRIBLE",
+    "pt_br": "TERRÍVEL",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Should",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "SHOULD",
+    "pt_br": "DEVE",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Nice",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "NICE",
+    "pt_br": "AGRADÁVEL",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Drink",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "DRINK",
+    "pt_br": "BEBIDA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Surprise",
+    "file": "src/easy_chat.c",
+    "en_len": 9,
+    "en": "SURPRISE",
+    "pt_br": "SURPRESA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Fear",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "FEAR",
+    "pt_br": "MEDO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Want",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "WANT",
+    "pt_br": "QUERO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Wait",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "WAIT",
+    "pt_br": "ESPERE",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Satisfied",
+    "file": "src/easy_chat.c",
+    "en_len": 10,
+    "en": "SATISFIED",
+    "pt_br": "SATISFEITO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_See",
+    "file": "src/easy_chat.c",
+    "en_len": 4,
+    "en": "SEE",
+    "pt_br": "VER",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Rare",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "RARE",
+    "pt_br": "RARO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Negative",
+    "file": "src/easy_chat.c",
+    "en_len": 9,
+    "en": "NEGATIVE",
+    "pt_br": "NEGATIVO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Done",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "DONE",
+    "pt_br": "CONCLUÍDO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Danger",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "DANGER",
+    "pt_br": "PERIGO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Defeated",
+    "file": "src/easy_chat.c",
+    "en_len": 9,
+    "en": "DEFEATED",
+    "pt_br": "DERROTO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Beat",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "BEAT",
+    "pt_br": "BATIDA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Great",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "GREAT",
+    "pt_br": "ÓTIMO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Romantic",
+    "file": "src/easy_chat.c",
+    "en_len": 9,
+    "en": "ROMANTIC",
+    "pt_br": "ROMÂNTICO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Question",
+    "file": "src/easy_chat.c",
+    "en_len": 9,
+    "en": "QUESTION",
+    "pt_br": "PERGUNTA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Understand",
+    "file": "src/easy_chat.c",
+    "en_len": 11,
+    "en": "UNDERSTAND",
+    "pt_br": "ENTENDA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Understands",
+    "file": "src/easy_chat.c",
+    "en_len": 12,
+    "en": "UNDERSTANDS",
+    "pt_br": "ENTENDE",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Hot",
+    "file": "src/easy_chat.c",
+    "en_len": 4,
+    "en": "HOT",
+    "pt_br": "QUENTE",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Exists",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "EXISTS",
+    "pt_br": "EXISTE",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Excess",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "EXCESS",
+    "pt_br": "EXCESSO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Approved",
+    "file": "src/easy_chat.c",
+    "en_len": 9,
+    "en": "APPROVED",
+    "pt_br": "APROVADO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Has",
+    "file": "src/easy_chat.c",
+    "en_len": 4,
+    "en": "HAS",
+    "pt_br": "TEM",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Good",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "GOOD",
+    "pt_br": "BOM",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Less",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "LESS",
+    "pt_br": "MENOS",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Momentum",
+    "file": "src/easy_chat.c",
+    "en_len": 9,
+    "en": "MOMENTUM",
+    "pt_br": "MOMENTO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Going",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "GOING",
+    "pt_br": "Indo",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Weird",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "WEIRD",
+    "pt_br": "ESTRANHO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Busy",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "BUSY",
+    "pt_br": "OCUPADO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Together",
+    "file": "src/easy_chat.c",
+    "en_len": 9,
+    "en": "TOGETHER",
+    "pt_br": "JUNTOS",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Full",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "FULL",
+    "pt_br": "COMPLETO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Absent",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "ABSENT",
+    "pt_br": "AUSENTE",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Being",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "BEING",
+    "pt_br": "SER",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Need",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "NEED",
+    "pt_br": "NECESSIDADE",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Tasty",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "TASTY",
+    "pt_br": "SABOROSO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Skilled",
+    "file": "src/easy_chat.c",
+    "en_len": 8,
+    "en": "SKILLED",
+    "pt_br": "HABILITADO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Noisy",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "NOISY",
+    "pt_br": "BARULHENTO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Big",
+    "file": "src/easy_chat.c",
+    "en_len": 4,
+    "en": "BIG",
+    "pt_br": "GRANDE",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Late",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "LATE",
+    "pt_br": "TARDE",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Close",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "CLOSE",
+    "pt_br": "FECHAR",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Docile",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "DOCILE",
+    "pt_br": "DÓCIL",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Amusing",
+    "file": "src/easy_chat.c",
+    "en_len": 8,
+    "en": "AMUSING",
+    "pt_br": "DIVERTIDO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Entertaining",
+    "file": "src/easy_chat.c",
+    "en_len": 13,
+    "en": "ENTERTAINING",
+    "pt_br": "DIVERTIDO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Perfection",
+    "file": "src/easy_chat.c",
+    "en_len": 11,
+    "en": "PERFECTION",
+    "pt_br": "PERFEIÇÃO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Pretty",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "PRETTY",
+    "pt_br": "BONITO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Healthy",
+    "file": "src/easy_chat.c",
+    "en_len": 8,
+    "en": "HEALTHY",
+    "pt_br": "SAUDÁVEL",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Excellent",
+    "file": "src/easy_chat.c",
+    "en_len": 10,
+    "en": "EXCELLENT",
+    "pt_br": "EXCELENTE",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_UpsideDown",
+    "file": "src/easy_chat.c",
+    "en_len": 12,
+    "en": "UPSIDE DOWN",
+    "pt_br": "DE CABEÇA PARA BAIXO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Cold",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "COLD",
+    "pt_br": "FRIO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Refreshing",
+    "file": "src/easy_chat.c",
+    "en_len": 11,
+    "en": "REFRESHING",
+    "pt_br": "REFRESCANTE",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Unavoidable",
+    "file": "src/easy_chat.c",
+    "en_len": 12,
+    "en": "UNAVOIDABLE",
+    "pt_br": "Inevitável",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Much",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "MUCH",
+    "pt_br": "MUITO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Overwhelming",
+    "file": "src/easy_chat.c",
+    "en_len": 13,
+    "en": "OVERWHELMING",
+    "pt_br": "Esmagador",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Fabulous",
+    "file": "src/easy_chat.c",
+    "en_len": 9,
+    "en": "FABULOUS",
+    "pt_br": "FABULOSO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Else",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "ELSE",
+    "pt_br": "OUTRO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Expensive",
+    "file": "src/easy_chat.c",
+    "en_len": 10,
+    "en": "EXPENSIVE",
+    "pt_br": "CARO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Correct",
+    "file": "src/easy_chat.c",
+    "en_len": 8,
+    "en": "CORRECT",
+    "pt_br": "CORRETO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Impossible",
+    "file": "src/easy_chat.c",
+    "en_len": 11,
+    "en": "IMPOSSIBLE",
+    "pt_br": "IMPOSSÍVEL",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Small",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "SMALL",
+    "pt_br": "PEQUENO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Different",
+    "file": "src/easy_chat.c",
+    "en_len": 10,
+    "en": "DIFFERENT",
+    "pt_br": "DIFERENTE",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Tired",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "TIRED",
+    "pt_br": "CANSADO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Skill",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "SKILL",
+    "pt_br": "HABILIDADE",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Top",
+    "file": "src/easy_chat.c",
+    "en_len": 4,
+    "en": "TOP",
+    "pt_br": "TOPO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_NonStop",
+    "file": "src/easy_chat.c",
+    "en_len": 9,
+    "en": "NON-STOP",
+    "pt_br": "SEM PARAR",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Preposterous",
+    "file": "src/easy_chat.c",
+    "en_len": 13,
+    "en": "PREPOSTEROUS",
+    "pt_br": "PREPOSTEROSO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_None",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "NONE",
+    "pt_br": "NENHUM",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Nothing",
+    "file": "src/easy_chat.c",
+    "en_len": 8,
+    "en": "NOTHING",
+    "pt_br": "NADA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Natural",
+    "file": "src/easy_chat.c",
+    "en_len": 8,
+    "en": "NATURAL",
+    "pt_br": "NATURAIS",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Becomes",
+    "file": "src/easy_chat.c",
+    "en_len": 8,
+    "en": "BECOMES",
+    "pt_br": "TORNA-SE",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Lukewarm",
+    "file": "src/easy_chat.c",
+    "en_len": 9,
+    "en": "LUKEWARM",
+    "pt_br": "MORNA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Fast",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "FAST",
+    "pt_br": "RÁPIDO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Low",
+    "file": "src/easy_chat.c",
+    "en_len": 4,
+    "en": "LOW",
+    "pt_br": "BAIXO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Awful",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "AWFUL",
+    "pt_br": "TERRÍVEL",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Alone",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "ALONE",
+    "pt_br": "SOZINHO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Bored",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "BORED",
+    "pt_br": "ENTEDIADO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Secret",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "SECRET",
+    "pt_br": "SEGREDO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Mystery",
+    "file": "src/easy_chat.c",
+    "en_len": 8,
+    "en": "MYSTERY",
+    "pt_br": "MISTÉRIO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Lacks",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "LACKS",
+    "pt_br": "FALTA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Best",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "BEST",
+    "pt_br": "MELHOR",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Lousy",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "LOUSY",
+    "pt_br": "PÉSSIMO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Mistake",
+    "file": "src/easy_chat.c",
+    "en_len": 8,
+    "en": "MISTAKE",
+    "pt_br": "ERRO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Kind",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "KIND",
+    "pt_br": "TIPO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Well",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "WELL",
+    "pt_br": "BEM",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Weakened",
+    "file": "src/easy_chat.c",
+    "en_len": 9,
+    "en": "WEAKENED",
+    "pt_br": "ENFRAQUECIDO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Simple",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "SIMPLE",
+    "pt_br": "SIMPLES",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Seems",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "SEEMS",
+    "pt_br": "PARECE",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Badly",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "BADLY",
+    "pt_br": "RUIM",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Meets",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "MEETS",
+    "pt_br": "ENCONTRA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Concede",
+    "file": "src/easy_chat.c",
+    "en_len": 8,
+    "en": "CONCEDE",
+    "pt_br": "CONCEDER",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Give",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "GIVE",
+    "pt_br": "DAR",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Gives",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "GIVES",
+    "pt_br": "DÁ",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Played",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "PLAYED",
+    "pt_br": "JOGADO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Plays",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "PLAYS",
+    "pt_br": "JOGOS",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Collect",
+    "file": "src/easy_chat.c",
+    "en_len": 8,
+    "en": "COLLECT",
+    "pt_br": "COLETAR",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Walking",
+    "file": "src/easy_chat.c",
+    "en_len": 8,
+    "en": "WALKING",
+    "pt_br": "ANDANDO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Walks",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "WALKS",
+    "pt_br": "CAMINHADAS",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Says",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "SAYS",
+    "pt_br": "DIZ",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Went",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "WENT",
+    "pt_br": "FOI",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Said",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "SAID",
+    "pt_br": "DISSE",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_WakeUp",
+    "file": "src/easy_chat.c",
+    "en_len": 8,
+    "en": "WAKE UP",
+    "pt_br": "ACORDE",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_WakesUp",
+    "file": "src/easy_chat.c",
+    "en_len": 9,
+    "en": "WAKES UP",
+    "pt_br": "ACORDA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Angers",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "ANGERS",
+    "pt_br": "IRRITA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Teach",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "TEACH",
+    "pt_br": "ENSINAR",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Teaches",
+    "file": "src/easy_chat.c",
+    "en_len": 8,
+    "en": "TEACHES",
+    "pt_br": "ENSINA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Please",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "PLEASE",
+    "pt_br": "POR FAVOR",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Learn",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "LEARN",
+    "pt_br": "APRENDA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Change",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "CHANGE",
+    "pt_br": "MUDAR",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Story",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "STORY",
+    "pt_br": "HISTÓRIA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Trust",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "TRUST",
+    "pt_br": "CONFIANÇA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Lavish",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "LAVISH",
+    "pt_br": "LUXUOSO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Listens",
+    "file": "src/easy_chat.c",
+    "en_len": 8,
+    "en": "LISTENS",
+    "pt_br": "ESCUTA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Hearing",
+    "file": "src/easy_chat.c",
+    "en_len": 8,
+    "en": "HEARING",
+    "pt_br": "AUDIÇÃO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Trains",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "TRAINS",
+    "pt_br": "TRENS",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Choose",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "CHOOSE",
+    "pt_br": "ESCOLHER",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Come",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "COME",
+    "pt_br": "VENHA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Came",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "CAME",
+    "pt_br": "VEIO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Search",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "SEARCH",
+    "pt_br": "PESQUISA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Make",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "MAKE",
+    "pt_br": "FAZER",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Cause",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "CAUSE",
+    "pt_br": "CAUSA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Know",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "KNOW",
+    "pt_br": "SAIBA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Knows",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "KNOWS",
+    "pt_br": "SABE",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Refuse",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "REFUSE",
+    "pt_br": "RECUSAR",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Stores",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "STORES",
+    "pt_br": "LOJAS",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Brag",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "BRAG",
+    "pt_br": "BRAGAR",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Ignorant",
+    "file": "src/easy_chat.c",
+    "en_len": 9,
+    "en": "IGNORANT",
+    "pt_br": "IGNORANTE",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Thinks",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "THINKS",
+    "pt_br": "PENSA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Believe",
+    "file": "src/easy_chat.c",
+    "en_len": 8,
+    "en": "BELIEVE",
+    "pt_br": "ACREDITE",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Slide",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "SLIDE",
+    "pt_br": "DESLIZAR",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Eats",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "EATS",
+    "pt_br": "COME",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Use",
+    "file": "src/easy_chat.c",
+    "en_len": 4,
+    "en": "USE",
+    "pt_br": "USAR",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Uses",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "USES",
+    "pt_br": "USOS",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Using",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "USING",
+    "pt_br": "USANDO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Couldnt",
+    "file": "src/easy_chat.c",
+    "en_len": 9,
+    "en": "COULDN'T",
+    "pt_br": "NÃO PODERIA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Capable",
+    "file": "src/easy_chat.c",
+    "en_len": 8,
+    "en": "CAPABLE",
+    "pt_br": "CAPAZ",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Disappear",
+    "file": "src/easy_chat.c",
+    "en_len": 10,
+    "en": "DISAPPEAR",
+    "pt_br": "DESAPARECER",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Appear",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "APPEAR",
+    "pt_br": "APARECER",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Throw",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "THROW",
+    "pt_br": "JOGAR",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Worry",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "WORRY",
+    "pt_br": "PREOCUPAÇÃO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Slept",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "SLEPT",
+    "pt_br": "DORMIR",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Sleep",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "SLEEP",
+    "pt_br": "DORMIR",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Release",
+    "file": "src/easy_chat.c",
+    "en_len": 8,
+    "en": "RELEASE",
+    "pt_br": "LANÇAMENTO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Drinks",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "DRINKS",
+    "pt_br": "BEBIDAS",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Runs",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "RUNS",
+    "pt_br": "CORRE",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Run",
+    "file": "src/easy_chat.c",
+    "en_len": 4,
+    "en": "RUN",
+    "pt_br": "EXECUTAR",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Works",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "WORKS",
+    "pt_br": "OBRAS",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Working",
+    "file": "src/easy_chat.c",
+    "en_len": 8,
+    "en": "WORKING",
+    "pt_br": "TRABALHANDO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Talking",
+    "file": "src/easy_chat.c",
+    "en_len": 8,
+    "en": "TALKING",
+    "pt_br": "FALANDO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Talk",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "TALK",
+    "pt_br": "FALAR",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Sink",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "SINK",
+    "pt_br": "PIA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Smack",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "SMACK",
+    "pt_br": "SMACK",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Pretend",
+    "file": "src/easy_chat.c",
+    "en_len": 8,
+    "en": "PRETEND",
+    "pt_br": "FINGIR",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Praise",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "PRAISE",
+    "pt_br": "ELOGIO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Overdo",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "OVERDO",
+    "pt_br": "EXAGERAR",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Show",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "SHOW",
+    "pt_br": "MOSTRAR",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Looks",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "LOOKS",
+    "pt_br": "OLHA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Sees",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "SEES",
+    "pt_br": "VÊ",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Seek",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "SEEK",
+    "pt_br": "BUSCAR",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Own",
+    "file": "src/easy_chat.c",
+    "en_len": 4,
+    "en": "OWN",
+    "pt_br": "PRÓPRIO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Take",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "TAKE",
+    "pt_br": "TOMAR",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Allow",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "ALLOW",
+    "pt_br": "PERMITIR",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Forget",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "FORGET",
+    "pt_br": "ESQUECER",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Forgets",
+    "file": "src/easy_chat.c",
+    "en_len": 8,
+    "en": "FORGETS",
+    "pt_br": "ESQUECE",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Appears",
+    "file": "src/easy_chat.c",
+    "en_len": 8,
+    "en": "APPEARS",
+    "pt_br": "APARECE",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Faint",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "FAINT",
+    "pt_br": "Desmaio",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Fainted",
+    "file": "src/easy_chat.c",
+    "en_len": 8,
+    "en": "FAINTED",
+    "pt_br": "Desmaiado",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Chores",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "CHORES",
+    "pt_br": "TAREFAS",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Home",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "HOME",
+    "pt_br": "CASA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Money",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "MONEY",
+    "pt_br": "DINHEIRO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Allowance",
+    "file": "src/easy_chat.c",
+    "en_len": 10,
+    "en": "ALLOWANCE",
+    "pt_br": "AJUDA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Bath",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "BATH",
+    "pt_br": "BANHO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Conversation",
+    "file": "src/easy_chat.c",
+    "en_len": 13,
+    "en": "CONVERSATION",
+    "pt_br": "CONVERSA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_School",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "SCHOOL",
+    "pt_br": "ESCOLA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Commemorate",
+    "file": "src/easy_chat.c",
+    "en_len": 12,
+    "en": "COMMEMORATE",
+    "pt_br": "COMEMORAR",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Habit",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "HABIT",
+    "pt_br": "HÁBITO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Group",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "GROUP",
+    "pt_br": "GRUPO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Word",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "WORD",
+    "pt_br": "PALAVRA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Store",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "STORE",
+    "pt_br": "LOJA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Service",
+    "file": "src/easy_chat.c",
+    "en_len": 8,
+    "en": "SERVICE",
+    "pt_br": "SERVIÇO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Work",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "WORK",
+    "pt_br": "TRABALHO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_System",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "SYSTEM",
+    "pt_br": "SISTEMA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Train",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "TRAIN",
+    "pt_br": "TREM",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Class",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "CLASS",
+    "pt_br": "CLASSE",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Lessons",
+    "file": "src/easy_chat.c",
+    "en_len": 8,
+    "en": "LESSONS",
+    "pt_br": "LIÇÕES",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Information",
+    "file": "src/easy_chat.c",
+    "en_len": 12,
+    "en": "INFORMATION",
+    "pt_br": "INFORMAÇÕES",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Living",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "LIVING",
+    "pt_br": "VIVER",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Teacher",
+    "file": "src/easy_chat.c",
+    "en_len": 8,
+    "en": "TEACHER",
+    "pt_br": "PROFESSOR",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Tournament",
+    "file": "src/easy_chat.c",
+    "en_len": 11,
+    "en": "TOURNAMENT",
+    "pt_br": "TORNEIO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Letter",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "LETTER",
+    "pt_br": "CARTA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Event",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "EVENT",
+    "pt_br": "EVENTO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Digital",
+    "file": "src/easy_chat.c",
+    "en_len": 8,
+    "en": "DIGITAL",
+    "pt_br": "DIGITAIS",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Test",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "TEST",
+    "pt_br": "TESTE",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_DeptStore",
+    "file": "src/easy_chat.c",
+    "en_len": 12,
+    "en": "DEPT. STORE",
+    "pt_br": "DEPARTAMENTO LOJA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Television",
+    "file": "src/easy_chat.c",
+    "en_len": 11,
+    "en": "TELEVISION",
+    "pt_br": "TELEVISÃO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Phone",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "PHONE",
+    "pt_br": "TELEFONE",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Item",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "ITEM",
+    "pt_br": "ARTIGO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Name",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "NAME",
+    "pt_br": "NOME",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_News",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "NEWS",
+    "pt_br": "NOTÍCIAS",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Popular",
+    "file": "src/easy_chat.c",
+    "en_len": 8,
+    "en": "POPULAR",
+    "pt_br": "POPULAR",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Party",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "PARTY",
+    "pt_br": "FESTA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Study",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "STUDY",
+    "pt_br": "ESTUDO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Machine",
+    "file": "src/easy_chat.c",
+    "en_len": 8,
+    "en": "MACHINE",
+    "pt_br": "MÁQUINA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Mail",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "MAIL",
+    "pt_br": "CORREIO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Message",
+    "file": "src/easy_chat.c",
+    "en_len": 8,
+    "en": "MESSAGE",
+    "pt_br": "MENSAGEM",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Promise",
+    "file": "src/easy_chat.c",
+    "en_len": 8,
+    "en": "PROMISE",
+    "pt_br": "PROMESSA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Dream",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "DREAM",
+    "pt_br": "SONHO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Kindergarten",
+    "file": "src/easy_chat.c",
+    "en_len": 13,
+    "en": "KINDERGARTEN",
+    "pt_br": "JARDIM DE INFÂNCIA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Life",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "LIFE",
+    "pt_br": "VIDA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Radio",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "RADIO",
+    "pt_br": "RÁDIO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Rental",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "RENTAL",
+    "pt_br": "ALUGUEL",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_World",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "WORLD",
+    "pt_br": "MUNDO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Idol",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "IDOL",
+    "pt_br": "ÍDOLO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Anime",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "ANIME",
+    "pt_br": "ANIMES",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Song",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "SONG",
+    "pt_br": "MÚSICA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Movie",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "MOVIE",
+    "pt_br": "FILME",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Sweets",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "SWEETS",
+    "pt_br": "DOCES",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Chat",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "CHAT",
+    "pt_br": "Bate-papo",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_ChildsPlay",
+    "file": "src/easy_chat.c",
+    "en_len": 13,
+    "en": "CHILD'S PLAY",
+    "pt_br": "BRINCADEIRA DE CRIANÇA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Toys",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "TOYS",
+    "pt_br": "BRINQUEDOS",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Music",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "MUSIC",
+    "pt_br": "MÚSICA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Cards",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "CARDS",
+    "pt_br": "CARTÕES",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Shopping",
+    "file": "src/easy_chat.c",
+    "en_len": 9,
+    "en": "SHOPPING",
+    "pt_br": "COMPRAS",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Camera",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "CAMERA",
+    "pt_br": "CÂMERA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Viewing",
+    "file": "src/easy_chat.c",
+    "en_len": 8,
+    "en": "VIEWING",
+    "pt_br": "VISUALIZANDO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Spectator",
+    "file": "src/easy_chat.c",
+    "en_len": 10,
+    "en": "SPECTATOR",
+    "pt_br": "ESPECTADOR",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Gourmet",
+    "file": "src/easy_chat.c",
+    "en_len": 8,
+    "en": "GOURMET",
+    "pt_br": "GOURMET",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Game",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "GAME",
+    "pt_br": "JOGO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Rpg",
+    "file": "src/easy_chat.c",
+    "en_len": 4,
+    "en": "RPG",
+    "pt_br": "RPG",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Collection",
+    "file": "src/easy_chat.c",
+    "en_len": 11,
+    "en": "COLLECTION",
+    "pt_br": "COLEÇÃO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Complete",
+    "file": "src/easy_chat.c",
+    "en_len": 9,
+    "en": "COMPLETE",
+    "pt_br": "COMPLETO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Magazine",
+    "file": "src/easy_chat.c",
+    "en_len": 9,
+    "en": "MAGAZINE",
+    "pt_br": "REVISTA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Walk",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "WALK",
+    "pt_br": "ANDAR",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Bike",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "BIKE",
+    "pt_br": "BICICLETA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Hobby",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "HOBBY",
+    "pt_br": "HOBBY",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Sports",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "SPORTS",
+    "pt_br": "ESPORTES",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Software",
+    "file": "src/easy_chat.c",
+    "en_len": 9,
+    "en": "SOFTWARE",
+    "pt_br": "SOFTWARE",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Songs",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "SONGS",
+    "pt_br": "MÚSICAS",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Diet",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "DIET",
+    "pt_br": "DIETA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Treasure",
+    "file": "src/easy_chat.c",
+    "en_len": 9,
+    "en": "TREASURE",
+    "pt_br": "TESOURO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Travel",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "TRAVEL",
+    "pt_br": "VIAGEM",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Dance",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "DANCE",
+    "pt_br": "DANÇA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Channel",
+    "file": "src/easy_chat.c",
+    "en_len": 8,
+    "en": "CHANNEL",
+    "pt_br": "CANAL",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Making",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "MAKING",
+    "pt_br": "FAZENDO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Fishing",
+    "file": "src/easy_chat.c",
+    "en_len": 8,
+    "en": "FISHING",
+    "pt_br": "PESCA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Date",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "DATE",
+    "pt_br": "DATA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Design",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "DESIGN",
+    "pt_br": "PROJETO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Locomotive",
+    "file": "src/easy_chat.c",
+    "en_len": 11,
+    "en": "LOCOMOTIVE",
+    "pt_br": "LOCOMOTIVA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_PlushDoll",
+    "file": "src/easy_chat.c",
+    "en_len": 11,
+    "en": "PLUSH DOLL",
+    "pt_br": "BONECA DE PELÚCIA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Pc",
+    "file": "src/easy_chat.c",
+    "en_len": 3,
+    "en": "PC",
+    "pt_br": "PC",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Flowers",
+    "file": "src/easy_chat.c",
+    "en_len": 8,
+    "en": "FLOWERS",
+    "pt_br": "FLORES",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Hero",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "HERO",
+    "pt_br": "HERÓI",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Nap",
+    "file": "src/easy_chat.c",
+    "en_len": 4,
+    "en": "NAP",
+    "pt_br": "soneca",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Heroine",
+    "file": "src/easy_chat.c",
+    "en_len": 8,
+    "en": "HEROINE",
+    "pt_br": "HEROÍNA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Fashion",
+    "file": "src/easy_chat.c",
+    "en_len": 8,
+    "en": "FASHION",
+    "pt_br": "MODA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Adventure",
+    "file": "src/easy_chat.c",
+    "en_len": 10,
+    "en": "ADVENTURE",
+    "pt_br": "AVENTURA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Board",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "BOARD",
+    "pt_br": "CONSELHO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Ball",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "BALL",
+    "pt_br": "BOLA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Book",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "BOOK",
+    "pt_br": "LIVRO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Festival",
+    "file": "src/easy_chat.c",
+    "en_len": 9,
+    "en": "FESTIVAL",
+    "pt_br": "FESTIVAL",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Comics",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "COMICS",
+    "pt_br": "QUADRINHOS",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Holiday",
+    "file": "src/easy_chat.c",
+    "en_len": 8,
+    "en": "HOLIDAY",
+    "pt_br": "FERIADO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Plans",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "PLANS",
+    "pt_br": "PLANOS",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Trendy",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "TRENDY",
+    "pt_br": "NA MODA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Vacation",
+    "file": "src/easy_chat.c",
+    "en_len": 9,
+    "en": "VACATION",
+    "pt_br": "FÉRIAS",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Look",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "LOOK",
+    "pt_br": "OLHE",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Fall",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "FALL",
+    "pt_br": "QUEDA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Morning",
+    "file": "src/easy_chat.c",
+    "en_len": 8,
+    "en": "MORNING",
+    "pt_br": "MANHÃ",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Tomorrow",
+    "file": "src/easy_chat.c",
+    "en_len": 9,
+    "en": "TOMORROW",
+    "pt_br": "AMANHÃ",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Last",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "LAST",
+    "pt_br": "ÚLTIMO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Day",
+    "file": "src/easy_chat.c",
+    "en_len": 4,
+    "en": "DAY",
+    "pt_br": "DIA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Sometime",
+    "file": "src/easy_chat.c",
+    "en_len": 9,
+    "en": "SOMETIME",
+    "pt_br": "ALGUMA VEZ",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Always",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "ALWAYS",
+    "pt_br": "SEMPRE",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Current",
+    "file": "src/easy_chat.c",
+    "en_len": 8,
+    "en": "CURRENT",
+    "pt_br": "ATUAL",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Forever",
+    "file": "src/easy_chat.c",
+    "en_len": 8,
+    "en": "FOREVER",
+    "pt_br": "PARA SEMPRE",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Days",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "DAYS",
+    "pt_br": "DIAS",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_End",
+    "file": "src/easy_chat.c",
+    "en_len": 4,
+    "en": "END",
+    "pt_br": "FIM",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Tuesday",
+    "file": "src/easy_chat.c",
+    "en_len": 8,
+    "en": "TUESDAY",
+    "pt_br": "TERÇA-FEIRA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Yesterday",
+    "file": "src/easy_chat.c",
+    "en_len": 10,
+    "en": "YESTERDAY",
+    "pt_br": "ONTEM",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Today",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "TODAY",
+    "pt_br": "HOJE",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Friday",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "FRIDAY",
+    "pt_br": "SEXTA-FEIRA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Monday",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "MONDAY",
+    "pt_br": "SEGUNDA-FEIRA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Later",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "LATER",
+    "pt_br": "MAIS TARDE",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Earlier",
+    "file": "src/easy_chat.c",
+    "en_len": 8,
+    "en": "EARLIER",
+    "pt_br": "ANTES",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Another",
+    "file": "src/easy_chat.c",
+    "en_len": 8,
+    "en": "ANOTHER",
+    "pt_br": "OUTRO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Time",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "TIME",
+    "pt_br": "TEMPO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Finish",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "FINISH",
+    "pt_br": "TERMINAR",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Wednesday",
+    "file": "src/easy_chat.c",
+    "en_len": 10,
+    "en": "WEDNESDAY",
+    "pt_br": "QUARTA-FEIRA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Soon",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "SOON",
+    "pt_br": "EM BREVE",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Start",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "START",
+    "pt_br": "INICIAR",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Month",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "MONTH",
+    "pt_br": "MÊS",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Stop",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "STOP",
+    "pt_br": "PARAR",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Now",
+    "file": "src/easy_chat.c",
+    "en_len": 4,
+    "en": "NOW",
+    "pt_br": "AGORA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Final",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "FINAL",
+    "pt_br": "FINAL",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Next",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "NEXT",
+    "pt_br": "PRÓXIMO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Age",
+    "file": "src/easy_chat.c",
+    "en_len": 4,
+    "en": "AGE",
+    "pt_br": "IDADE",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Saturday",
+    "file": "src/easy_chat.c",
+    "en_len": 9,
+    "en": "SATURDAY",
+    "pt_br": "SÁBADO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Summer",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "SUMMER",
+    "pt_br": "VERÃO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Sunday",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "SUNDAY",
+    "pt_br": "DOMINGO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Beginning",
+    "file": "src/easy_chat.c",
+    "en_len": 10,
+    "en": "BEGINNING",
+    "pt_br": "COMEÇO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Spring",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "SPRING",
+    "pt_br": "PRIMAVERA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Daytime",
+    "file": "src/easy_chat.c",
+    "en_len": 8,
+    "en": "DAYTIME",
+    "pt_br": "DIA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Winter",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "WINTER",
+    "pt_br": "INVERNO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Daily",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "DAILY",
+    "pt_br": "DIÁRIO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Olden",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "OLDEN",
+    "pt_br": "ANTIGO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Almost",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "ALMOST",
+    "pt_br": "QUASE",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Nearly",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "NEARLY",
+    "pt_br": "QUASE",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Thursday",
+    "file": "src/easy_chat.c",
+    "en_len": 9,
+    "en": "THURSDAY",
+    "pt_br": "QUINTA-FEIRA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Nighttime",
+    "file": "src/easy_chat.c",
+    "en_len": 10,
+    "en": "NIGHTTIME",
+    "pt_br": "NOITE",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Night",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "NIGHT",
+    "pt_br": "NOITE",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Week",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "WEEK",
+    "pt_br": "SEMANA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Highs",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "HIGHS",
+    "pt_br": "ALTOS",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Lows",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "LOWS",
+    "pt_br": "BAIXOS",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Um",
+    "file": "src/easy_chat.c",
+    "en_len": 3,
+    "en": "UM",
+    "pt_br": "UM",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Rear",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "REAR",
+    "pt_br": "TRASEIRA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Things",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "THINGS",
+    "pt_br": "COISAS",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Thing",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "THING",
+    "pt_br": "COISA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Below",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "BELOW",
+    "pt_br": "ABAIXO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Above",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "ABOVE",
+    "pt_br": "ACIMA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Back",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "BACK",
+    "pt_br": "VOLTAR",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_High",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "HIGH",
+    "pt_br": "ALTO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Here",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "HERE",
+    "pt_br": "AQUI",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Inside",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "INSIDE",
+    "pt_br": "DENTRO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Outside",
+    "file": "src/easy_chat.c",
+    "en_len": 8,
+    "en": "OUTSIDE",
+    "pt_br": "FORA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Beside",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "BESIDE",
+    "pt_br": "AO LADO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_ThisIsItExcl",
+    "file": "src/easy_chat.c",
+    "en_len": 12,
+    "en": "THIS IS IT!",
+    "pt_br": "É ISSO!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_This",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "THIS",
+    "pt_br": "ISSO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Every",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "EVERY",
+    "pt_br": "CADA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_These",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "THESE",
+    "pt_br": "ESTES",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_TheseWere",
+    "file": "src/easy_chat.c",
+    "en_len": 11,
+    "en": "THESE WERE",
+    "pt_br": "ESTES FORAM",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Down",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "DOWN",
+    "pt_br": "PARA BAIXO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_That",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "THAT",
+    "pt_br": "ISSO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_ThoseAre",
+    "file": "src/easy_chat.c",
+    "en_len": 10,
+    "en": "THOSE ARE",
+    "pt_br": "ESSES SÃO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_ThoseWere",
+    "file": "src/easy_chat.c",
+    "en_len": 11,
+    "en": "THOSE WERE",
+    "pt_br": "ESSES FORAM",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_ThatsItExcl",
+    "file": "src/easy_chat.c",
+    "en_len": 11,
+    "en": "THAT'S IT!",
+    "pt_br": "É ISSO!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Am",
+    "file": "src/easy_chat.c",
+    "en_len": 3,
+    "en": "AM",
+    "pt_br": "SOU",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_ThatWas",
+    "file": "src/easy_chat.c",
+    "en_len": 9,
+    "en": "THAT WAS",
+    "pt_br": "ISSO FOI",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Front",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "FRONT",
+    "pt_br": "FRENTE",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Up",
+    "file": "src/easy_chat.c",
+    "en_len": 3,
+    "en": "UP",
+    "pt_br": "PARA CIMA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Choice",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "CHOICE",
+    "pt_br": "ESCOLHA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Far",
+    "file": "src/easy_chat.c",
+    "en_len": 4,
+    "en": "FAR",
+    "pt_br": "LONGE",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Away",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "AWAY",
+    "pt_br": "FORA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Near",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "NEAR",
+    "pt_br": "PERTO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Where",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "WHERE",
+    "pt_br": "ONDE",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_When",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "WHEN",
+    "pt_br": "QUANDO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_What",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "WHAT",
+    "pt_br": "O QUE",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Deep",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "DEEP",
+    "pt_br": "PROFUNDO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Shallow",
+    "file": "src/easy_chat.c",
+    "en_len": 8,
+    "en": "SHALLOW",
+    "pt_br": "RASO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Why",
+    "file": "src/easy_chat.c",
+    "en_len": 4,
+    "en": "WHY",
+    "pt_br": "POR QUE",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Confused",
+    "file": "src/easy_chat.c",
+    "en_len": 9,
+    "en": "CONFUSED",
+    "pt_br": "CONFUSO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Opposite",
+    "file": "src/easy_chat.c",
+    "en_len": 9,
+    "en": "OPPOSITE",
+    "pt_br": "OPOSTO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Left",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "LEFT",
+    "pt_br": "ESQUERDA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Right",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "RIGHT",
+    "pt_br": "DIREITO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Wandering",
+    "file": "src/easy_chat.c",
+    "en_len": 10,
+    "en": "WANDERING",
+    "pt_br": "Vagando",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Rickety",
+    "file": "src/easy_chat.c",
+    "en_len": 8,
+    "en": "RICKETY",
+    "pt_br": "FRACASSADO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_RockSolid",
+    "file": "src/easy_chat.c",
+    "en_len": 11,
+    "en": "ROCK-SOLID",
+    "pt_br": "SÓLIDO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Hungry",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "HUNGRY",
+    "pt_br": "COM FOME",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Tight",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "TIGHT",
+    "pt_br": "APERTADO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Ticklish",
+    "file": "src/easy_chat.c",
+    "en_len": 9,
+    "en": "TICKLISH",
+    "pt_br": "CÓCEGAS",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Twirling",
+    "file": "src/easy_chat.c",
+    "en_len": 9,
+    "en": "TWIRLING",
+    "pt_br": "RODANDO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Spiraling",
+    "file": "src/easy_chat.c",
+    "en_len": 10,
+    "en": "SPIRALING",
+    "pt_br": "ESPIRALIZAÇÃO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Thirsty",
+    "file": "src/easy_chat.c",
+    "en_len": 8,
+    "en": "THIRSTY",
+    "pt_br": "SEDENTO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Lolling",
+    "file": "src/easy_chat.c",
+    "en_len": 8,
+    "en": "LOLLING",
+    "pt_br": "LOLANDO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Silky",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "SILKY",
+    "pt_br": "SEDA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Sadly",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "SADLY",
+    "pt_br": "TRISTEMENTE",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Hopeless",
+    "file": "src/easy_chat.c",
+    "en_len": 9,
+    "en": "HOPELESS",
+    "pt_br": "SEM ESPERANÇA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Useless",
+    "file": "src/easy_chat.c",
+    "en_len": 8,
+    "en": "USELESS",
+    "pt_br": "INÚTIL",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Drooling",
+    "file": "src/easy_chat.c",
+    "en_len": 9,
+    "en": "DROOLING",
+    "pt_br": "BABANDO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Exciting",
+    "file": "src/easy_chat.c",
+    "en_len": 9,
+    "en": "EXCITING",
+    "pt_br": "EMOCIONANTE",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Thick",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "THICK",
+    "pt_br": "GROSSO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Smooth",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "SMOOTH",
+    "pt_br": "SUAVE",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Slimy",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "SLIMY",
+    "pt_br": "PEGOSO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Thin",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "THIN",
+    "pt_br": "FINO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Break",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "BREAK",
+    "pt_br": "QUEBRA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Voracious",
+    "file": "src/easy_chat.c",
+    "en_len": 10,
+    "en": "VORACIOUS",
+    "pt_br": "VORAZ",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Scatter",
+    "file": "src/easy_chat.c",
+    "en_len": 8,
+    "en": "SCATTER",
+    "pt_br": "DISPERSÃO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Awesome",
+    "file": "src/easy_chat.c",
+    "en_len": 8,
+    "en": "AWESOME",
+    "pt_br": "INCRÍVEL",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Wimpy",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "WIMPY",
+    "pt_br": "WIMPY",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Wobbly",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "WOBBLY",
+    "pt_br": "VAMBÁVEL",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Shaky",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "SHAKY",
+    "pt_br": "TRÊS",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Ripped",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "RIPPED",
+    "pt_br": "RASGADO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Shredded",
+    "file": "src/easy_chat.c",
+    "en_len": 9,
+    "en": "SHREDDED",
+    "pt_br": "DESTRUÍDO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Increasing",
+    "file": "src/easy_chat.c",
+    "en_len": 11,
+    "en": "INCREASING",
+    "pt_br": "AUMENTANDO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Yet",
+    "file": "src/easy_chat.c",
+    "en_len": 4,
+    "en": "YET",
+    "pt_br": "AINDA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Destroyed",
+    "file": "src/easy_chat.c",
+    "en_len": 10,
+    "en": "DESTROYED",
+    "pt_br": "DESTRUÍDO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Fiery",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "FIERY",
+    "pt_br": "FOGO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_LoveyDovey",
+    "file": "src/easy_chat.c",
+    "en_len": 12,
+    "en": "LOVEY-DOVEY",
+    "pt_br": "LOVEY-DOVEY",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Happily",
+    "file": "src/easy_chat.c",
+    "en_len": 8,
+    "en": "HAPPILY",
+    "pt_br": "FELIZ",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Anticipation",
+    "file": "src/easy_chat.c",
+    "en_len": 13,
+    "en": "ANTICIPATION",
+    "pt_br": "ANTECIPAÇÃO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Appeal",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "APPEAL",
+    "pt_br": "APELO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Events",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "EVENTS",
+    "pt_br": "EVENTOS",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_StayAtHome",
+    "file": "src/easy_chat.c",
+    "en_len": 13,
+    "en": "STAY-AT-HOME",
+    "pt_br": "FIQUE EM CASA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Berry",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "BERRY",
+    "pt_br": "BAGA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Contest",
+    "file": "src/easy_chat.c",
+    "en_len": 8,
+    "en": "CONTEST",
+    "pt_br": "CONCURSO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Mc",
+    "file": "src/easy_chat.c",
+    "en_len": 3,
+    "en": "MC",
+    "pt_br": "MC",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Judge",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "JUDGE",
+    "pt_br": "JUIZ",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Super",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "SUPER",
+    "pt_br": "SUPER",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Stage",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "STAGE",
+    "pt_br": "ESTÁGIO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_HallOfFame",
+    "file": "src/easy_chat.c",
+    "en_len": 13,
+    "en": "HALL OF FAME",
+    "pt_br": "HALL DA FAMA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Evolution",
+    "file": "src/easy_chat.c",
+    "en_len": 10,
+    "en": "EVOLUTION",
+    "pt_br": "EVOLUÇÃO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Hyper",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "HYPER",
+    "pt_br": "HIPER",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_BattleTower",
+    "file": "src/easy_chat.c",
+    "en_len": 13,
+    "en": "BATTLE TOWER",
+    "pt_br": "TORRE DE BATALHA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Leaders",
+    "file": "src/easy_chat.c",
+    "en_len": 8,
+    "en": "LEADERS",
+    "pt_br": "LÍDERES",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_BattleRoom",
+    "file": "src/easy_chat.c",
+    "en_len": 12,
+    "en": "BATTLE ROOM",
+    "pt_br": "SALA DE BATALHA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Hidden",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "HIDDEN",
+    "pt_br": "ESCONDIDO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_SecretBase",
+    "file": "src/easy_chat.c",
+    "en_len": 12,
+    "en": "SECRET BASE",
+    "pt_br": "BASE SECRETA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Blend",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "BLEND",
+    "pt_br": "MISTURA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Master",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "MASTER",
+    "pt_br": "MESTRE",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Rank",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "RANK",
+    "pt_br": "CLASSIFICAÇÃO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Ribbon",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "RIBBON",
+    "pt_br": "FITA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Crush",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "CRUSH",
+    "pt_br": "ESMAGAR",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Direct",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "DIRECT",
+    "pt_br": "DIRETO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Tower",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "TOWER",
+    "pt_br": "TORRE",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Union",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "UNION",
+    "pt_br": "UNIÃO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Room",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "ROOM",
+    "pt_br": "QUARTO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Wireless",
+    "file": "src/easy_chat.c",
+    "en_len": 9,
+    "en": "WIRELESS",
+    "pt_br": "SEM FIO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_KthxBye",
+    "file": "src/easy_chat.c",
+    "en_len": 11,
+    "en": "KTHX, BYE.",
+    "pt_br": "KTHX, tchau.",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_YesSirExcl",
+    "file": "src/easy_chat.c",
+    "en_len": 10,
+    "en": "YES, SIR!",
+    "pt_br": "SIM, SENHOR!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_AvantGarde",
+    "file": "src/easy_chat.c",
+    "en_len": 12,
+    "en": "AVANT GARDE",
+    "pt_br": "Vanguarda",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Couple",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "COUPLE",
+    "pt_br": "CASAL",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_MuchObliged",
+    "file": "src/easy_chat.c",
+    "en_len": 13,
+    "en": "MUCH OBLIGED",
+    "pt_br": "MUITO OBRIGADO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_YeehawExcl",
+    "file": "src/easy_chat.c",
+    "en_len": 8,
+    "en": "YEEHAW!",
+    "pt_br": "SIM!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Mega",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "MEGA",
+    "pt_br": "MEGA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_1HitKOExcl",
+    "file": "src/easy_chat.c",
+    "en_len": 10,
+    "en": "1-HIT KO!",
+    "pt_br": "1-Acertar nocaute!",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Destiny",
+    "file": "src/easy_chat.c",
+    "en_len": 8,
+    "en": "DESTINY",
+    "pt_br": "DESTINO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Cancel",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "CANCEL",
+    "pt_br": "CANCELAR",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_New",
+    "file": "src/easy_chat.c",
+    "en_len": 4,
+    "en": "NEW",
+    "pt_br": "NOVO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Flatten",
+    "file": "src/easy_chat.c",
+    "en_len": 8,
+    "en": "FLATTEN",
+    "pt_br": "ACHATAR",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Kidding",
+    "file": "src/easy_chat.c",
+    "en_len": 8,
+    "en": "KIDDING",
+    "pt_br": "BRINCADEIRA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Loser",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "LOSER",
+    "pt_br": "PERDIDO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Losing",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "LOSING",
+    "pt_br": "PERDER",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Happening",
+    "file": "src/easy_chat.c",
+    "en_len": 10,
+    "en": "HAPPENING",
+    "pt_br": "ACONTECENDO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_HipAnd",
+    "file": "src/easy_chat.c",
+    "en_len": 8,
+    "en": "HIP AND",
+    "pt_br": "QUADRIL E",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Shake",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "SHAKE",
+    "pt_br": "AGITE",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Shady",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "SHADY",
+    "pt_br": "SOMBRIO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Upbeat",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "UPBEAT",
+    "pt_br": "OTIMIZANTE",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Modern",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "MODERN",
+    "pt_br": "MODERNO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_SmellYa",
+    "file": "src/easy_chat.c",
+    "en_len": 9,
+    "en": "SMELL YA",
+    "pt_br": "Cheire você",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Bang",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "BANG",
+    "pt_br": "BANG",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Knockout",
+    "file": "src/easy_chat.c",
+    "en_len": 9,
+    "en": "KNOCKOUT",
+    "pt_br": "NOCAUTE",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Hassle",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "HASSLE",
+    "pt_br": "PROBLEMA",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Winner",
+    "file": "src/easy_chat.c",
+    "en_len": 7,
+    "en": "WINNER",
+    "pt_br": "VENCEDOR",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Fever",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "FEVER",
+    "pt_br": "FEBRE",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Wannabe",
+    "file": "src/easy_chat.c",
+    "en_len": 8,
+    "en": "WANNABE",
+    "pt_br": "QUERIDO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Baby",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "BABY",
+    "pt_br": "BEBÊ",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Heart",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "HEART",
+    "pt_br": "CORAÇÃO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Old",
+    "file": "src/easy_chat.c",
+    "en_len": 4,
+    "en": "OLD",
+    "pt_br": "ANTIGO",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Young",
+    "file": "src/easy_chat.c",
+    "en_len": 6,
+    "en": "YOUNG",
+    "pt_br": "JOVEM",
+    "source": "batch_glossary_locked"
+  },
+  {
+    "key": "c:src/easy_chat.c:sEasyChatWord_Ugly",
+    "file": "src/easy_chat.c",
+    "en_len": 5,
+    "en": "UGLY",
+    "pt_br": "FEIO",
+    "source": "batch_glossary_locked"
+  }
+]

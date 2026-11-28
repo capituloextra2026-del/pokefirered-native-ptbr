@@ -1,0 +1,3706 @@
+[
+  {
+    "key": "c:src/region_map.c:sMapsecName_PALLET_TOWN",
+    "file": "src/region_map.c",
+    "en_len": 12,
+    "en": "PALLET TOWN",
+    "pt_br": "CIDADE DE PALLET",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/region_map.c:sMapsecName_VIRIDIAN_CITY",
+    "file": "src/region_map.c",
+    "en_len": 14,
+    "en": "VIRIDIAN CITY",
+    "pt_br": "CIDADE DE VIRIDIAN",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/region_map.c:sMapsecName_PEWTER_CITY",
+    "file": "src/region_map.c",
+    "en_len": 12,
+    "en": "PEWTER CITY",
+    "pt_br": "CIDADE DE PEWTER",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/region_map.c:sMapsecName_CERULEAN_CITY",
+    "file": "src/region_map.c",
+    "en_len": 14,
+    "en": "CERULEAN CITY",
+    "pt_br": "CIDADE DE CERULEAN",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/region_map.c:sMapsecName_LAVENDER_TOWN",
+    "file": "src/region_map.c",
+    "en_len": 14,
+    "en": "LAVENDER TOWN",
+    "pt_br": "VILA DE LAVENDER",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/region_map.c:sMapsecName_VERMILION_CITY",
+    "file": "src/region_map.c",
+    "en_len": 15,
+    "en": "VERMILION CITY",
+    "pt_br": "CIDADE DE VERMILION",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/region_map.c:sMapsecName_CELADON_CITY",
+    "file": "src/region_map.c",
+    "en_len": 13,
+    "en": "CELADON CITY",
+    "pt_br": "CIDADE DE CELADON",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/region_map.c:sMapsecName_FUCHSIA_CITY",
+    "file": "src/region_map.c",
+    "en_len": 13,
+    "en": "FUCHSIA CITY",
+    "pt_br": "CIDADE DE FUCHSIA",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/region_map.c:sMapsecName_CINNABAR_ISLAND",
+    "file": "src/region_map.c",
+    "en_len": 16,
+    "en": "CINNABAR ISLAND",
+    "pt_br": "ILHA CINNABAR",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/region_map.c:sMapsecName_INDIGO_PLATEAU",
+    "file": "src/region_map.c",
+    "en_len": 15,
+    "en": "INDIGO PLATEAU",
+    "pt_br": "PLANALTO ÍNDIGO",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/region_map.c:sMapsecName_SAFFRON_CITY",
+    "file": "src/region_map.c",
+    "en_len": 13,
+    "en": "SAFFRON CITY",
+    "pt_br": "CIDADE DE SAFFRON",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/region_map.c:sMapsecName_ROUTE_4_Clone",
+    "file": "src/region_map.c",
+    "en_len": 8,
+    "en": "ROUTE 4",
+    "pt_br": "ROTA 4",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/region_map.c:sMapsecName_ROUTE_10_Clone",
+    "file": "src/region_map.c",
+    "en_len": 9,
+    "en": "ROUTE 10",
+    "pt_br": "ROTA 10",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/region_map.c:sMapsecName_ROUTE_1",
+    "file": "src/region_map.c",
+    "en_len": 8,
+    "en": "ROUTE 1",
+    "pt_br": "ROTA 1",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/region_map.c:sMapsecName_ROUTE_2",
+    "file": "src/region_map.c",
+    "en_len": 8,
+    "en": "ROUTE 2",
+    "pt_br": "ROTA 2",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/region_map.c:sMapsecName_ROUTE_3",
+    "file": "src/region_map.c",
+    "en_len": 8,
+    "en": "ROUTE 3",
+    "pt_br": "ROTA 3",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/region_map.c:sMapsecName_ROUTE_4",
+    "file": "src/region_map.c",
+    "en_len": 8,
+    "en": "ROUTE 4",
+    "pt_br": "ROTA 4",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/region_map.c:sMapsecName_ROUTE_5",
+    "file": "src/region_map.c",
+    "en_len": 8,
+    "en": "ROUTE 5",
+    "pt_br": "ROTA 5",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/region_map.c:sMapsecName_ROUTE_6",
+    "file": "src/region_map.c",
+    "en_len": 8,
+    "en": "ROUTE 6",
+    "pt_br": "ROTA 6",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/region_map.c:sMapsecName_ROUTE_7",
+    "file": "src/region_map.c",
+    "en_len": 8,
+    "en": "ROUTE 7",
+    "pt_br": "ROTA 7",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/region_map.c:sMapsecName_ROUTE_8",
+    "file": "src/region_map.c",
+    "en_len": 8,
+    "en": "ROUTE 8",
+    "pt_br": "ROTA 8",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/region_map.c:sMapsecName_ROUTE_9",
+    "file": "src/region_map.c",
+    "en_len": 8,
+    "en": "ROUTE 9",
+    "pt_br": "ROTA 9",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/region_map.c:sMapsecName_ROUTE_10",
+    "file": "src/region_map.c",
+    "en_len": 9,
+    "en": "ROUTE 10",
+    "pt_br": "ROTA 10",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/region_map.c:sMapsecName_ROUTE_11",
+    "file": "src/region_map.c",
+    "en_len": 9,
+    "en": "ROUTE 11",
+    "pt_br": "ROTA 11",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/region_map.c:sMapsecName_ROUTE_12",
+    "file": "src/region_map.c",
+    "en_len": 9,
+    "en": "ROUTE 12",
+    "pt_br": "ROTA 12",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/region_map.c:sMapsecName_ROUTE_13",
+    "file": "src/region_map.c",
+    "en_len": 9,
+    "en": "ROUTE 13",
+    "pt_br": "ROTA 13",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/region_map.c:sMapsecName_ROUTE_14",
+    "file": "src/region_map.c",
+    "en_len": 9,
+    "en": "ROUTE 14",
+    "pt_br": "ROTA 14",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/region_map.c:sMapsecName_ROUTE_15",
+    "file": "src/region_map.c",
+    "en_len": 9,
+    "en": "ROUTE 15",
+    "pt_br": "ROTA 15",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/region_map.c:sMapsecName_ROUTE_16",
+    "file": "src/region_map.c",
+    "en_len": 9,
+    "en": "ROUTE 16",
+    "pt_br": "ROTA 16",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/region_map.c:sMapsecName_ROUTE_17",
+    "file": "src/region_map.c",
+    "en_len": 9,
+    "en": "ROUTE 17",
+    "pt_br": "ROTA 17",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/region_map.c:sMapsecName_ROUTE_18",
+    "file": "src/region_map.c",
+    "en_len": 9,
+    "en": "ROUTE 18",
+    "pt_br": "ROTA 18",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/region_map.c:sMapsecName_ROUTE_19",
+    "file": "src/region_map.c",
+    "en_len": 9,
+    "en": "ROUTE 19",
+    "pt_br": "ROTA 19",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/region_map.c:sMapsecName_ROUTE_20",
+    "file": "src/region_map.c",
+    "en_len": 9,
+    "en": "ROUTE 20",
+    "pt_br": "ROTA 20",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/region_map.c:sMapsecName_ROUTE_21",
+    "file": "src/region_map.c",
+    "en_len": 9,
+    "en": "ROUTE 21",
+    "pt_br": "ROTA 21",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/region_map.c:sMapsecName_ROUTE_22",
+    "file": "src/region_map.c",
+    "en_len": 9,
+    "en": "ROUTE 22",
+    "pt_br": "ROTA 22",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/region_map.c:sMapsecName_ROUTE_23",
+    "file": "src/region_map.c",
+    "en_len": 9,
+    "en": "ROUTE 23",
+    "pt_br": "ROTA 23",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/region_map.c:sMapsecName_ROUTE_24",
+    "file": "src/region_map.c",
+    "en_len": 9,
+    "en": "ROUTE 24",
+    "pt_br": "ROTA 24",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/region_map.c:sMapsecName_ROUTE_25",
+    "file": "src/region_map.c",
+    "en_len": 9,
+    "en": "ROUTE 25",
+    "pt_br": "ROTA 25",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/region_map.c:sMapsecName_VIRIDIAN_FOREST",
+    "file": "src/region_map.c",
+    "en_len": 16,
+    "en": "VIRIDIAN FOREST",
+    "pt_br": "FLORESTA VIRIDIAN",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/region_map.c:sMapsecName_MT__MOON",
+    "file": "src/region_map.c",
+    "en_len": 9,
+    "en": "MT. MOON",
+    "pt_br": "MONTE LUA",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/region_map.c:sMapsecName_S_S__ANNE",
+    "file": "src/region_map.c",
+    "en_len": 10,
+    "en": "S.S. ANNE",
+    "pt_br": "S.S. ANNE",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/region_map.c:sMapsecName_UNDERGROUND_PATH",
+    "file": "src/region_map.c",
+    "en_len": 17,
+    "en": "UNDERGROUND PATH",
+    "pt_br": "PASSAGEM SUBT.",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/region_map.c:sMapsecName_UNDERGROUND_PATH_Clone",
+    "file": "src/region_map.c",
+    "en_len": 17,
+    "en": "UNDERGROUND PATH",
+    "pt_br": "PASSAGEM SUBT.",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/region_map.c:sMapsecName_DIGLETT_S_CAVE",
+    "file": "src/region_map.c",
+    "en_len": 15,
+    "en": "DIGLETT'S CAVE",
+    "pt_br": "CAVERNA DIGLETT",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/region_map.c:sMapsecName_VICTORY_ROAD",
+    "file": "src/region_map.c",
+    "en_len": 13,
+    "en": "VICTORY ROAD",
+    "pt_br": "ESTRADA VITÓRIA",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/region_map.c:sMapsecName_ROCKET_HIDEOUT",
+    "file": "src/region_map.c",
+    "en_len": 15,
+    "en": "ROCKET HIDEOUT",
+    "pt_br": "ESCONDERIJO ROCKET",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/region_map.c:sMapsecName_SILPH_CO_",
+    "file": "src/region_map.c",
+    "en_len": 10,
+    "en": "SILPH CO.",
+    "pt_br": "SILPH S.A.",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/region_map.c:sMapsecName_POK__MON_MANSION",
+    "file": "src/region_map.c",
+    "en_len": 16,
+    "en": "POKéMON MANSION",
+    "pt_br": "MANSÃO POKÉMON",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/region_map.c:sMapsecName_SAFARI_ZONE",
+    "file": "src/region_map.c",
+    "en_len": 12,
+    "en": "SAFARI ZONE",
+    "pt_br": "ZONA SAFÁRI",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/region_map.c:sMapsecName_POK__MON_LEAGUE",
+    "file": "src/region_map.c",
+    "en_len": 15,
+    "en": "POKéMON LEAGUE",
+    "pt_br": "LIGA POKÉMON",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/region_map.c:sMapsecName_ROCK_TUNNEL",
+    "file": "src/region_map.c",
+    "en_len": 12,
+    "en": "ROCK TUNNEL",
+    "pt_br": "TÚNEL ROCHOSO",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/region_map.c:sMapsecName_SEAFOAM_ISLANDS",
+    "file": "src/region_map.c",
+    "en_len": 16,
+    "en": "SEAFOAM ISLANDS",
+    "pt_br": "ILHAS ESPUMA MAR",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/region_map.c:sMapsecName_POK__MON_TOWER",
+    "file": "src/region_map.c",
+    "en_len": 14,
+    "en": "POKéMON TOWER",
+    "pt_br": "TORRE POKÉMON",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/region_map.c:sMapsecName_CERULEAN_CAVE",
+    "file": "src/region_map.c",
+    "en_len": 14,
+    "en": "CERULEAN CAVE",
+    "pt_br": "CAVERNA CERULEAN",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/region_map.c:sMapsecName_POWER_PLANT",
+    "file": "src/region_map.c",
+    "en_len": 12,
+    "en": "POWER PLANT",
+    "pt_br": "USINA ELÉTRICA",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/region_map.c:sMapsecName_ONE_ISLAND",
+    "file": "src/region_map.c",
+    "en_len": 11,
+    "en": "ONE ISLAND",
+    "pt_br": "ILHA UM",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/region_map.c:sMapsecName_TWO_ISLAND",
+    "file": "src/region_map.c",
+    "en_len": 11,
+    "en": "TWO ISLAND",
+    "pt_br": "ILHA DOIS",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/region_map.c:sMapsecName_THREE_ISLAND",
+    "file": "src/region_map.c",
+    "en_len": 13,
+    "en": "THREE ISLAND",
+    "pt_br": "ILHA TRÊS",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/region_map.c:sMapsecName_FOUR_ISLAND",
+    "file": "src/region_map.c",
+    "en_len": 12,
+    "en": "FOUR ISLAND",
+    "pt_br": "ILHA QUATRO",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/region_map.c:sMapsecName_FIVE_ISLAND",
+    "file": "src/region_map.c",
+    "en_len": 12,
+    "en": "FIVE ISLAND",
+    "pt_br": "ILHA CINCO",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/region_map.c:sMapsecName_SEVEN_ISLAND",
+    "file": "src/region_map.c",
+    "en_len": 13,
+    "en": "SEVEN ISLAND",
+    "pt_br": "ILHA SETE",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/region_map.c:sMapsecName_SIX_ISLAND",
+    "file": "src/region_map.c",
+    "en_len": 11,
+    "en": "SIX ISLAND",
+    "pt_br": "ILHA SEIS",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/region_map.c:sMapsecName_KINDLE_ROAD",
+    "file": "src/region_map.c",
+    "en_len": 12,
+    "en": "KINDLE ROAD",
+    "pt_br": "ESTRADA BRASA",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/region_map.c:sMapsecName_TREASURE_BEACH",
+    "file": "src/region_map.c",
+    "en_len": 15,
+    "en": "TREASURE BEACH",
+    "pt_br": "PRAIA DO TESOURO",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/region_map.c:sMapsecName_CAPE_BRINK",
+    "file": "src/region_map.c",
+    "en_len": 11,
+    "en": "CAPE BRINK",
+    "pt_br": "CABO BRINK",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/region_map.c:sMapsecName_BOND_BRIDGE",
+    "file": "src/region_map.c",
+    "en_len": 12,
+    "en": "BOND BRIDGE",
+    "pt_br": "PONTE DOS LAÇOS",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/region_map.c:sMapsecName_THREE_ISLE_PORT",
+    "file": "src/region_map.c",
+    "en_len": 16,
+    "en": "THREE ISLE PORT",
+    "pt_br": "PORTO ILHA TRÊS",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/region_map.c:sMapsecName_SEVII_ISLE_6",
+    "file": "src/region_map.c",
+    "en_len": 13,
+    "en": "SEVII ISLE 6",
+    "pt_br": "ILHA SEVII 6",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/region_map.c:sMapsecName_SEVII_ISLE_7",
+    "file": "src/region_map.c",
+    "en_len": 13,
+    "en": "SEVII ISLE 7",
+    "pt_br": "ILHA SEVII 7",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/region_map.c:sMapsecName_SEVII_ISLE_8",
+    "file": "src/region_map.c",
+    "en_len": 13,
+    "en": "SEVII ISLE 8",
+    "pt_br": "ILHA SEVII 8",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/region_map.c:sMapsecName_SEVII_ISLE_9",
+    "file": "src/region_map.c",
+    "en_len": 13,
+    "en": "SEVII ISLE 9",
+    "pt_br": "ILHA SEVII 9",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/region_map.c:sMapsecName_RESORT_GORGEOUS",
+    "file": "src/region_map.c",
+    "en_len": 16,
+    "en": "RESORT GORGEOUS",
+    "pt_br": "RESORT ESPLÊNDIDO",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/region_map.c:sMapsecName_WATER_LABYRINTH",
+    "file": "src/region_map.c",
+    "en_len": 16,
+    "en": "WATER LABYRINTH",
+    "pt_br": "LABIRINTO AQUÁT.",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/region_map.c:sMapsecName_FIVE_ISLE_MEADOW",
+    "file": "src/region_map.c",
+    "en_len": 17,
+    "en": "FIVE ISLE MEADOW",
+    "pt_br": "PRADO ILHA CINCO",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/region_map.c:sMapsecName_MEMORIAL_PILLAR",
+    "file": "src/region_map.c",
+    "en_len": 16,
+    "en": "MEMORIAL PILLAR",
+    "pt_br": "PILAR MEMORIAL",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/region_map.c:sMapsecName_OUTCAST_ISLAND",
+    "file": "src/region_map.c",
+    "en_len": 15,
+    "en": "OUTCAST ISLAND",
+    "pt_br": "ILHA DO EXÍLIO",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/region_map.c:sMapsecName_GREEN_PATH",
+    "file": "src/region_map.c",
+    "en_len": 11,
+    "en": "GREEN PATH",
+    "pt_br": "CAMINHO VERDE",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/region_map.c:sMapsecName_WATER_PATH",
+    "file": "src/region_map.c",
+    "en_len": 11,
+    "en": "WATER PATH",
+    "pt_br": "CAMINHO DAS ÁGUAS",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/region_map.c:sMapsecName_RUIN_VALLEY",
+    "file": "src/region_map.c",
+    "en_len": 12,
+    "en": "RUIN VALLEY",
+    "pt_br": "VALE DAS RUÍNAS",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/region_map.c:sMapsecName_TRAINER_TOWER",
+    "file": "src/region_map.c",
+    "en_len": 14,
+    "en": "TRAINER TOWER",
+    "pt_br": "TORRE TREINADORES",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/region_map.c:sMapsecName_CANYON_ENTRANCE",
+    "file": "src/region_map.c",
+    "en_len": 16,
+    "en": "CANYON ENTRANCE",
+    "pt_br": "ENTRADA DO CÂNION",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/region_map.c:sMapsecName_SEVAULT_CANYON",
+    "file": "src/region_map.c",
+    "en_len": 15,
+    "en": "SEVAULT CANYON",
+    "pt_br": "CÂNION SEVAULT",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/region_map.c:sMapsecName_TANOBY_RUINS",
+    "file": "src/region_map.c",
+    "en_len": 13,
+    "en": "TANOBY RUINS",
+    "pt_br": "RUÍNAS TANOBY",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/region_map.c:sMapsecName_SEVII_ISLE_22",
+    "file": "src/region_map.c",
+    "en_len": 14,
+    "en": "SEVII ISLE 22",
+    "pt_br": "ILHA SEVII 22",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/region_map.c:sMapsecName_SEVII_ISLE_23",
+    "file": "src/region_map.c",
+    "en_len": 14,
+    "en": "SEVII ISLE 23",
+    "pt_br": "ILHA SEVII 23",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/region_map.c:sMapsecName_SEVII_ISLE_24",
+    "file": "src/region_map.c",
+    "en_len": 14,
+    "en": "SEVII ISLE 24",
+    "pt_br": "ILHA SEVII 24",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/region_map.c:sMapsecName_NAVEL_ROCK",
+    "file": "src/region_map.c",
+    "en_len": 11,
+    "en": "NAVEL ROCK",
+    "pt_br": "ROCHA NAVEL",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/region_map.c:sMapsecName_MT__EMBER",
+    "file": "src/region_map.c",
+    "en_len": 10,
+    "en": "MT. EMBER",
+    "pt_br": "MONTE BRASA",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/region_map.c:sMapsecName_BERRY_FOREST",
+    "file": "src/region_map.c",
+    "en_len": 13,
+    "en": "BERRY FOREST",
+    "pt_br": "FLORESTA FRUTAS",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/region_map.c:sMapsecName_ICEFALL_CAVE",
+    "file": "src/region_map.c",
+    "en_len": 13,
+    "en": "ICEFALL CAVE",
+    "pt_br": "CAVERNA GELO",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/region_map.c:sMapsecName_ROCKET_WAREHOUSE",
+    "file": "src/region_map.c",
+    "en_len": 17,
+    "en": "ROCKET WAREHOUSE",
+    "pt_br": "DEPÓSITO ROCKET",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/region_map.c:sMapsecName_TRAINER_TOWER_Clone",
+    "file": "src/region_map.c",
+    "en_len": 14,
+    "en": "TRAINER TOWER",
+    "pt_br": "TORRE TREINADORES",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/region_map.c:sMapsecName_DOTTED_HOLE",
+    "file": "src/region_map.c",
+    "en_len": 12,
+    "en": "DOTTED HOLE",
+    "pt_br": "BURACO PONTILHADO",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/region_map.c:sMapsecName_LOST_CAVE",
+    "file": "src/region_map.c",
+    "en_len": 10,
+    "en": "LOST CAVE",
+    "pt_br": "CAVERNA PERDIDA",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/region_map.c:sMapsecName_PATTERN_BUSH",
+    "file": "src/region_map.c",
+    "en_len": 13,
+    "en": "PATTERN BUSH",
+    "pt_br": "MATA PADRÃO",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/region_map.c:sMapsecName_ALTERING_CAVE",
+    "file": "src/region_map.c",
+    "en_len": 14,
+    "en": "ALTERING CAVE",
+    "pt_br": "CAVERNA MUTANTE",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/region_map.c:sMapsecName_TANOBY_CHAMBERS",
+    "file": "src/region_map.c",
+    "en_len": 16,
+    "en": "TANOBY CHAMBERS",
+    "pt_br": "CÂMARAS TANOBY",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/region_map.c:sMapsecName_THREE_ISLE_PATH",
+    "file": "src/region_map.c",
+    "en_len": 16,
+    "en": "THREE ISLE PATH",
+    "pt_br": "TRILHA ILHA TRÊS",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/region_map.c:sMapsecName_TANOBY_KEY",
+    "file": "src/region_map.c",
+    "en_len": 11,
+    "en": "TANOBY KEY",
+    "pt_br": "CHAVE TANOBY",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/region_map.c:sMapsecName_BIRTH_ISLAND",
+    "file": "src/region_map.c",
+    "en_len": 13,
+    "en": "BIRTH ISLAND",
+    "pt_br": "ILHA DO NASCER",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/region_map.c:sMapsecName_MONEAN_CHAMBER",
+    "file": "src/region_map.c",
+    "en_len": 15,
+    "en": "MONEAN CHAMBER",
+    "pt_br": "CÂMARA MONEAN",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/region_map.c:sMapsecName_LIPTOO_CHAMBER",
+    "file": "src/region_map.c",
+    "en_len": 15,
+    "en": "LIPTOO CHAMBER",
+    "pt_br": "CÂMARA LIPTOO",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/region_map.c:sMapsecName_WEEPTH_CHAMBER",
+    "file": "src/region_map.c",
+    "en_len": 15,
+    "en": "WEEPTH CHAMBER",
+    "pt_br": "CÂMARA WEEPTH",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/region_map.c:sMapsecName_DILFORD_CHAMBER",
+    "file": "src/region_map.c",
+    "en_len": 16,
+    "en": "DILFORD CHAMBER",
+    "pt_br": "CÂMARA DILFORD",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/region_map.c:sMapsecName_SCUFIB_CHAMBER",
+    "file": "src/region_map.c",
+    "en_len": 15,
+    "en": "SCUFIB CHAMBER",
+    "pt_br": "CÂMARA SCUFIB",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/region_map.c:sMapsecName_RIXY_CHAMBER",
+    "file": "src/region_map.c",
+    "en_len": 13,
+    "en": "RIXY CHAMBER",
+    "pt_br": "CÂMARA RIXY",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/region_map.c:sMapsecName_VIAPOIS_CHAMBER",
+    "file": "src/region_map.c",
+    "en_len": 16,
+    "en": "VIAPOIS CHAMBER",
+    "pt_br": "CÂMARA VIAPOIS",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/region_map.c:sMapsecName_EMBER_SPA",
+    "file": "src/region_map.c",
+    "en_len": 10,
+    "en": "EMBER SPA",
+    "pt_br": "TERMAS BRASA",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/region_map.c:sMapsecName_CELADON_DEPT_",
+    "file": "src/region_map.c",
+    "en_len": 14,
+    "en": "CELADON DEPT.",
+    "pt_br": "LOJA CELADON",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/pokemon_summary_screen.c:sHardyNatureName",
+    "file": "src/pokemon_summary_screen.c",
+    "en_len": 6,
+    "en": "HARDY",
+    "pt_br": "RESISTENTE",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/pokemon_summary_screen.c:sLonelyNatureName",
+    "file": "src/pokemon_summary_screen.c",
+    "en_len": 7,
+    "en": "LONELY",
+    "pt_br": "SOLITÁRIO",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/pokemon_summary_screen.c:sBraveNatureName",
+    "file": "src/pokemon_summary_screen.c",
+    "en_len": 6,
+    "en": "BRAVE",
+    "pt_br": "CORAJOSO",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/pokemon_summary_screen.c:sAdamantNatureName",
+    "file": "src/pokemon_summary_screen.c",
+    "en_len": 8,
+    "en": "ADAMANT",
+    "pt_br": "FIRME",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/pokemon_summary_screen.c:sNaughtyNatureName",
+    "file": "src/pokemon_summary_screen.c",
+    "en_len": 8,
+    "en": "NAUGHTY",
+    "pt_br": "TRAVESSO",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/pokemon_summary_screen.c:sBoldNatureName",
+    "file": "src/pokemon_summary_screen.c",
+    "en_len": 5,
+    "en": "BOLD",
+    "pt_br": "OUSADO",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/pokemon_summary_screen.c:sDocileNatureName",
+    "file": "src/pokemon_summary_screen.c",
+    "en_len": 7,
+    "en": "DOCILE",
+    "pt_br": "DÓCIL",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/pokemon_summary_screen.c:sRelaxedNatureName",
+    "file": "src/pokemon_summary_screen.c",
+    "en_len": 8,
+    "en": "RELAXED",
+    "pt_br": "RELAXADO",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/pokemon_summary_screen.c:sImpishNatureName",
+    "file": "src/pokemon_summary_screen.c",
+    "en_len": 7,
+    "en": "IMPISH",
+    "pt_br": "LEVADO",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/pokemon_summary_screen.c:sLaxNatureName",
+    "file": "src/pokemon_summary_screen.c",
+    "en_len": 4,
+    "en": "LAX",
+    "pt_br": "FOLGADO",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/pokemon_summary_screen.c:sTimidNatureName",
+    "file": "src/pokemon_summary_screen.c",
+    "en_len": 6,
+    "en": "TIMID",
+    "pt_br": "TÍMIDO",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/pokemon_summary_screen.c:sHastyNatureName",
+    "file": "src/pokemon_summary_screen.c",
+    "en_len": 6,
+    "en": "HASTY",
+    "pt_br": "APRESSADO",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/pokemon_summary_screen.c:sSeriousNatureName",
+    "file": "src/pokemon_summary_screen.c",
+    "en_len": 8,
+    "en": "SERIOUS",
+    "pt_br": "SÉRIO",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/pokemon_summary_screen.c:sJollyNatureName",
+    "file": "src/pokemon_summary_screen.c",
+    "en_len": 6,
+    "en": "JOLLY",
+    "pt_br": "ALEGRE",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/pokemon_summary_screen.c:sNaiveNatureName",
+    "file": "src/pokemon_summary_screen.c",
+    "en_len": 6,
+    "en": "NAIVE",
+    "pt_br": "INGÊNUO",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/pokemon_summary_screen.c:sModestNatureName",
+    "file": "src/pokemon_summary_screen.c",
+    "en_len": 7,
+    "en": "MODEST",
+    "pt_br": "MODESTO",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/pokemon_summary_screen.c:sMildNatureName",
+    "file": "src/pokemon_summary_screen.c",
+    "en_len": 5,
+    "en": "MILD",
+    "pt_br": "AMENO",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/pokemon_summary_screen.c:sQuietNatureName",
+    "file": "src/pokemon_summary_screen.c",
+    "en_len": 6,
+    "en": "QUIET",
+    "pt_br": "QUIETO",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/pokemon_summary_screen.c:sBashfulNatureName",
+    "file": "src/pokemon_summary_screen.c",
+    "en_len": 8,
+    "en": "BASHFUL",
+    "pt_br": "ACANHADO",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/pokemon_summary_screen.c:sRashNatureName",
+    "file": "src/pokemon_summary_screen.c",
+    "en_len": 5,
+    "en": "RASH",
+    "pt_br": "IMPULSIVO",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/pokemon_summary_screen.c:sCalmNatureName",
+    "file": "src/pokemon_summary_screen.c",
+    "en_len": 5,
+    "en": "CALM",
+    "pt_br": "CALMO",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/pokemon_summary_screen.c:sGentleNatureName",
+    "file": "src/pokemon_summary_screen.c",
+    "en_len": 7,
+    "en": "GENTLE",
+    "pt_br": "GENTIL",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/pokemon_summary_screen.c:sSassyNatureName",
+    "file": "src/pokemon_summary_screen.c",
+    "en_len": 6,
+    "en": "SASSY",
+    "pt_br": "ATREVIDO",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/pokemon_summary_screen.c:sCarefulNatureName",
+    "file": "src/pokemon_summary_screen.c",
+    "en_len": 8,
+    "en": "CAREFUL",
+    "pt_br": "CUIDADOSO",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/pokemon_summary_screen.c:sQuirkyNatureName",
+    "file": "src/pokemon_summary_screen.c",
+    "en_len": 7,
+    "en": "QUIRKY",
+    "pt_br": "PECULIAR",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gText_EggNickname",
+    "file": "src/strings.c",
+    "en_len": 4,
+    "en": "EGG",
+    "pt_br": "OVO",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gText_MenuPokemon",
+    "file": "src/strings.c",
+    "en_len": 8,
+    "en": "POKéMON",
+    "pt_br": "POKÉMON",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gText_NewGame",
+    "file": "src/strings.c",
+    "en_len": 9,
+    "en": "NEW GAME",
+    "pt_br": "NOVO JOGO",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gText_Continue",
+    "file": "src/strings.c",
+    "en_len": 9,
+    "en": "CONTINUE",
+    "pt_br": "CONTINUAR",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gText_MainMenuTime",
+    "file": "src/strings.c",
+    "en_len": 5,
+    "en": "TIME",
+    "pt_br": "TEMPO",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gText_Boy",
+    "file": "src/strings.c",
+    "en_len": 4,
+    "en": "BOY",
+    "pt_br": "GAROTO",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gText_Girl",
+    "file": "src/strings.c",
+    "en_len": 5,
+    "en": "GIRL",
+    "pt_br": "GAROTA",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gText_YesNo",
+    "file": "src/strings.c",
+    "en_len": 7,
+    "en": "YES\\nNO",
+    "pt_br": "SIM\\nNÃO",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gText_MenuPokedex",
+    "file": "src/strings.c",
+    "en_len": 8,
+    "en": "POKéDEX",
+    "pt_br": "POKÉDEX",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gText_MenuBag",
+    "file": "src/strings.c",
+    "en_len": 4,
+    "en": "BAG",
+    "pt_br": "MOCHILA",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gText_MenuSave",
+    "file": "src/strings.c",
+    "en_len": 5,
+    "en": "SAVE",
+    "pt_br": "SALVAR",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gText_MenuOption",
+    "file": "src/strings.c",
+    "en_len": 7,
+    "en": "OPTION",
+    "pt_br": "OPÇÕES",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gText_MenuExit",
+    "file": "src/strings.c",
+    "en_len": 5,
+    "en": "EXIT",
+    "pt_br": "SAIR",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gText_MenuRetire",
+    "file": "src/strings.c",
+    "en_len": 7,
+    "en": "RETIRE",
+    "pt_br": "SAIR SAFÁRI",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gSaveStatName_Player",
+    "file": "src/strings.c",
+    "en_len": 7,
+    "en": "PLAYER",
+    "pt_br": "JOGADOR",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gSaveStatName_Badges",
+    "file": "src/strings.c",
+    "en_len": 7,
+    "en": "BADGES",
+    "pt_br": "INSÍGNIAS",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gSaveStatName_Pokedex",
+    "file": "src/strings.c",
+    "en_len": 8,
+    "en": "POKéDEX",
+    "pt_br": "POKÉDEX",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gSaveStatName_Time",
+    "file": "src/strings.c",
+    "en_len": 5,
+    "en": "TIME",
+    "pt_br": "TEMPO",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gText_CloseBag",
+    "file": "src/strings.c",
+    "en_len": 10,
+    "en": "CLOSE BAG",
+    "pt_br": "FECHAR MOCHILA",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gText_Items2",
+    "file": "src/strings.c",
+    "en_len": 6,
+    "en": "ITEMS",
+    "pt_br": "ITENS",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gText_PokeBalls2",
+    "file": "src/strings.c",
+    "en_len": 11,
+    "en": "POKé BALLS",
+    "pt_br": "POKÉ BOLAS",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gText_KeyItems2",
+    "file": "src/strings.c",
+    "en_len": 10,
+    "en": "KEY ITEMS",
+    "pt_br": "ITENS-CHAVE",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gOtherText_Use",
+    "file": "src/strings.c",
+    "en_len": 4,
+    "en": "USE",
+    "pt_br": "USAR",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gOtherText_Toss",
+    "file": "src/strings.c",
+    "en_len": 5,
+    "en": "TOSS",
+    "pt_br": "DESCARTAR",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gOtherText_Register",
+    "file": "src/strings.c",
+    "en_len": 9,
+    "en": "REGISTER",
+    "pt_br": "REGISTRAR",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gOtherText_Give",
+    "file": "src/strings.c",
+    "en_len": 5,
+    "en": "GIVE",
+    "pt_br": "DAR",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gOtherText_Exit",
+    "file": "src/strings.c",
+    "en_len": 5,
+    "en": "EXIT",
+    "pt_br": "SAIR",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gText_Summary5",
+    "file": "src/strings.c",
+    "en_len": 8,
+    "en": "SUMMARY",
+    "pt_br": "RESUMO",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gText_ChoosePokemon",
+    "file": "src/strings.c",
+    "en_len": 18,
+    "en": "Choose a POKéMON.",
+    "pt_br": "Escolha um POKÉMON.",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gText_ChoosePokemon2",
+    "file": "src/strings.c",
+    "en_len": 18,
+    "en": "Choose a POKéMON.",
+    "pt_br": "Escolha um POKÉMON.",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gText_DoWhatWithPokemon",
+    "file": "src/strings.c",
+    "en_len": 22,
+    "en": "Do what with this {PKMN}?",
+    "pt_br": "O que fazer com este {PKMN}?",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gText_UseOnWhichPokemon",
+    "file": "src/strings.c",
+    "en_len": 22,
+    "en": "Use on which POKéMON?",
+    "pt_br": "Usar em qual POKÉMON?",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gText_GiveToWhichPokemon",
+    "file": "src/strings.c",
+    "en_len": 23,
+    "en": "Give to which POKéMON?",
+    "pt_br": "Dar para qual POKÉMON?",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gText_TeachWhichPokemon",
+    "file": "src/strings.c",
+    "en_len": 21,
+    "en": "Teach which POKéMON?",
+    "pt_br": "Ensinar a qual POKÉMON?",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gText_ChoosePokemonCancel",
+    "file": "src/strings.c",
+    "en_len": 26,
+    "en": "Choose POKéMON or CANCEL.",
+    "pt_br": "Escolha um POKÉMON ou VOLTAR.",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gText_PokeSum_Item_None",
+    "file": "src/strings.c",
+    "en_len": 5,
+    "en": "NONE",
+    "pt_br": "NENHUM",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gText_PokeSum_PageName_PokemonInfo",
+    "file": "src/strings.c",
+    "en_len": 13,
+    "en": "POKéMON INFO",
+    "pt_br": "INFO POKÉMON",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gText_PokeSum_PageName_PokemonSkills",
+    "file": "src/strings.c",
+    "en_len": 15,
+    "en": "POKéMON SKILLS",
+    "pt_br": "ATRIBUTOS",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gText_PokeSum_PageName_KnownMoves",
+    "file": "src/strings.c",
+    "en_len": 12,
+    "en": "KNOWN MOVES",
+    "pt_br": "GOLPES",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gText_PokeSum_NoData",
+    "file": "src/strings.c",
+    "en_len": 8,
+    "en": "No data",
+    "pt_br": "Sem dados",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gText_PokeSum_ExpPoints",
+    "file": "src/strings.c",
+    "en_len": 12,
+    "en": "EXP. POINTS",
+    "pt_br": "PONTOS EXP.",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gText_PokeSum_NextLv",
+    "file": "src/strings.c",
+    "en_len": 9,
+    "en": "NEXT LV.",
+    "pt_br": "PRÓX. NV.",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gText_PokeSum_Controls_PageCancel",
+    "file": "src/strings.c",
+    "en_len": 16,
+    "en": "{DPAD_RIGHT}PAGE {A_BUTTON}CANCEL",
+    "pt_br": "{DPAD_RIGHT}PÁG. {A_BUTTON}VOLTAR",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gText_PokeSum_Controls_Cancel",
+    "file": "src/strings.c",
+    "en_len": 9,
+    "en": "{A_BUTTON}CANCEL",
+    "pt_br": "{A_BUTTON}VOLTAR",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gText_PokeSum_Controls_Page",
+    "file": "src/strings.c",
+    "en_len": 7,
+    "en": "{DPAD_LEFTRIGHT}PAGE",
+    "pt_br": "{DPAD_LEFTRIGHT}PÁG.",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gText_PokeSum_Controls_PageDetail",
+    "file": "src/strings.c",
+    "en_len": 16,
+    "en": "{DPAD_LEFT}PAGE {A_BUTTON}DETAIL",
+    "pt_br": "{DPAD_LEFT}PÁG. {A_BUTTON}DETALHE",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gText_PokeSum_Controls_PickSwitch",
+    "file": "src/strings.c",
+    "en_len": 16,
+    "en": "{DPAD_UPDOWN}PICK {A_BUTTON}SWITCH",
+    "pt_br": "{DPAD_UPDOWN}ESCOLHER {A_BUTTON}TROCAR",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gText_PokeSum_Controls_Pick",
+    "file": "src/strings.c",
+    "en_len": 7,
+    "en": "{DPAD_UPDOWN}PICK",
+    "pt_br": "{DPAD_UPDOWN}ESCOLHER",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gText_PokeSum_Controls_PickDelete",
+    "file": "src/strings.c",
+    "en_len": 16,
+    "en": "{DPAD_UPDOWN}PICK {A_BUTTON}DELETE",
+    "pt_br": "{DPAD_UPDOWN}ESCOLHER {A_BUTTON}APAGAR",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gText_TrainerCardName",
+    "file": "src/strings.c",
+    "en_len": 7,
+    "en": "NAME: ",
+    "pt_br": "NOME: ",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gText_TrainerCardIDNo",
+    "file": "src/strings.c",
+    "en_len": 6,
+    "en": "IDNo.",
+    "pt_br": "IDNº",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gText_TrainerCardMoney",
+    "file": "src/strings.c",
+    "en_len": 6,
+    "en": "MONEY",
+    "pt_br": "DINHEIRO",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gText_TrainerCardPokedex",
+    "file": "src/strings.c",
+    "en_len": 8,
+    "en": "POKéDEX",
+    "pt_br": "POKÉDEX",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gText_TrainerCardTime",
+    "file": "src/strings.c",
+    "en_len": 5,
+    "en": "TIME",
+    "pt_br": "TEMPO",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gText_Var1sTrainerCard",
+    "file": "src/strings.c",
+    "en_len": 16,
+    "en": "'s TRAINER CARD",
+    "pt_br": " - CARTÃO",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gText_PokemonTrades",
+    "file": "src/strings.c",
+    "en_len": 15,
+    "en": "POKéMON TRADES",
+    "pt_br": "TROCAS POKÉMON",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gText_Option",
+    "file": "src/strings.c",
+    "en_len": 7,
+    "en": "OPTION",
+    "pt_br": "OPÇÕES",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gText_OptionMenuCancel",
+    "file": "src/strings.c",
+    "en_len": 7,
+    "en": "CANCEL",
+    "pt_br": "VOLTAR",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gText_TextSpeed",
+    "file": "src/strings.c",
+    "en_len": 11,
+    "en": "TEXT SPEED",
+    "pt_br": "VEL. TEXTO",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gText_BattleScene",
+    "file": "src/strings.c",
+    "en_len": 13,
+    "en": "BATTLE SCENE",
+    "pt_br": "ANIMAÇÃO",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gText_BattleStyle",
+    "file": "src/strings.c",
+    "en_len": 13,
+    "en": "BATTLE STYLE",
+    "pt_br": "ESTILO LUTA",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gText_Sound",
+    "file": "src/strings.c",
+    "en_len": 6,
+    "en": "SOUND",
+    "pt_br": "SOM",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gText_ButtonMode",
+    "file": "src/strings.c",
+    "en_len": 12,
+    "en": "BUTTON MODE",
+    "pt_br": "BOTÕES",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gText_Frame",
+    "file": "src/strings.c",
+    "en_len": 6,
+    "en": "FRAME",
+    "pt_br": "MOLDURA",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gText_TextSpeedSlow",
+    "file": "src/strings.c",
+    "en_len": 5,
+    "en": "SLOW",
+    "pt_br": "LENTO",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gText_TextSpeedMid",
+    "file": "src/strings.c",
+    "en_len": 4,
+    "en": "MID",
+    "pt_br": "MÉDIO",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gText_TextSpeedFast",
+    "file": "src/strings.c",
+    "en_len": 5,
+    "en": "FAST",
+    "pt_br": "RÁPIDO",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gText_BattleSceneOn",
+    "file": "src/strings.c",
+    "en_len": 3,
+    "en": "ON",
+    "pt_br": "LIG.",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gText_BattleSceneOff",
+    "file": "src/strings.c",
+    "en_len": 4,
+    "en": "OFF",
+    "pt_br": "DESL.",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gText_BattleStyleShift",
+    "file": "src/strings.c",
+    "en_len": 6,
+    "en": "SHIFT",
+    "pt_br": "TROCAR",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gText_BattleStyleSet",
+    "file": "src/strings.c",
+    "en_len": 4,
+    "en": "SET",
+    "pt_br": "FIXO",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gText_SoundMono",
+    "file": "src/strings.c",
+    "en_len": 5,
+    "en": "MONO",
+    "pt_br": "MONO",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gText_SoundStereo",
+    "file": "src/strings.c",
+    "en_len": 7,
+    "en": "STEREO",
+    "pt_br": "ESTÉREO",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gText_FrameType",
+    "file": "src/strings.c",
+    "en_len": 5,
+    "en": "TYPE",
+    "pt_br": "TIPO",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gText_PickSwitchCancel",
+    "file": "src/strings.c",
+    "en_len": 27,
+    "en": "{DPAD_UPDOWN}PICK {DPAD_LEFTRIGHT}SWITCH {A_BUTTON}{B_BUTTON}CANCEL",
+    "pt_br": "{DPAD_UPDOWN}ESCOLHER {DPAD_LEFTRIGHT}MUDAR {A_BUTTON}{B_BUTTON}VOLTAR",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gStartMenuDesc_Pokedex",
+    "file": "src/strings.c",
+    "en_len": 69,
+    "en": "A device that records POKéMON secrets\\nupon meeting or catching them.",
+    "pt_br": "Registra segredos dos POKÉMON\\nao encontrá-los ou capturá-los.",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gStartMenuDesc_Pokemon",
+    "file": "src/strings.c",
+    "en_len": 70,
+    "en": "Check and organize POKéMON that are\\ntraveling with you in your party.",
+    "pt_br": "Veja e organize os POKÉMON que\\nestão viajando na sua equipe.",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gStartMenuDesc_Bag",
+    "file": "src/strings.c",
+    "en_len": 72,
+    "en": "Equipped with pockets for storing items\\nyou bought, received, or found.",
+    "pt_br": "Equipada com bolsos para guardar\\nitens comprados ou encontrados.",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gStartMenuDesc_Player",
+    "file": "src/strings.c",
+    "en_len": 38,
+    "en": "Check your money and other game data.",
+    "pt_br": "Confira seu dinheiro e outros\\ndados da sua aventura.",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gStartMenuDesc_Save",
+    "file": "src/strings.c",
+    "en_len": 72,
+    "en": "Save your game with a complete record\\nof your progress to take a break.",
+    "pt_br": "Salve seu jogo com o registro\\ncompleto do seu progresso.",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gStartMenuDesc_Option",
+    "file": "src/strings.c",
+    "en_len": 66,
+    "en": "Adjust various game settings such as text\\nspeed, game rules, etc.",
+    "pt_br": "Ajuste opções do jogo como\\nvelocidade do texto e som.",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gStartMenuDesc_Exit",
+    "file": "src/strings.c",
+    "en_len": 24,
+    "en": "Close this MENU window.",
+    "pt_br": "Fechar esta janela de MENU.",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gStartMenuDesc_Retire",
+    "file": "src/strings.c",
+    "en_len": 68,
+    "en": "Retire from the SAFARI GAME and return to\\nthe registration counter.",
+    "pt_br": "Sair do JOGO SAFÁRI e voltar\\nao balcão de entrada.",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gText_QuestLog_PreviouslyOnYourQuest",
+    "file": "src/strings.c",
+    "en_len": 26,
+    "en": "Previously on your quest…",
+    "pt_br": "Anteriormente na sua jornada…",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gText_QuestLog_SavedGameAtLocation",
+    "file": "src/strings.c",
+    "en_len": 44,
+    "en": "And {PLAYER} saved the game at this\\nlocation: {STR_VAR_1}.",
+    "pt_br": "E {PLAYER} salvou o jogo neste\\nlocal: {STR_VAR_1}.",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gText_SaveFileCorrupted",
+    "file": "src/strings.c",
+    "en_len": 67,
+    "en": "The save file is corrupted.\\pThe previous save file will be\\nloaded.",
+    "pt_br": "O arquivo de save está corrompido.\\pO arquivo anterior será\\ncarregado.",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gText_SaveFileHasBeenDeleted",
+    "file": "src/strings.c",
+    "en_len": 34,
+    "en": "The save file has been\\ndeleted...",
+    "pt_br": "O arquivo de save foi apagado…",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gText_ClosePokedex",
+    "file": "src/strings.c",
+    "en_len": 14,
+    "en": "CLOSE POKéDEX",
+    "pt_br": "FECHAR POKÉDEX",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gText_PokedexTableOfContents",
+    "file": "src/strings.c",
+    "en_len": 28,
+    "en": "POKéDEX   TABLE OF CONTENTS",
+    "pt_br": "POKÉDEX   ÍNDICE",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gText_PokemonListNoColor",
+    "file": "src/strings.c",
+    "en_len": 13,
+    "en": "POKéMON LIST",
+    "pt_br": "LISTA DE POKÉMON",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gText_SearchNoColor",
+    "file": "src/strings.c",
+    "en_len": 7,
+    "en": "SEARCH",
+    "pt_br": "BUSCAR",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gText_UPDOWNPick_ABUTTONBBUTTONCancel",
+    "file": "src/strings.c",
+    "en_len": 18,
+    "en": "{DPAD_UPDOWN}PICK {A_BUTTON}{B_BUTTON}CANCEL",
+    "pt_br": "{DPAD_UPDOWN}ESCOLHER {A_BUTTON}{B_BUTTON}VOLTAR",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gText_ABUTTONExit",
+    "file": "src/strings.c",
+    "en_len": 7,
+    "en": "{A_BUTTON}EXIT",
+    "pt_br": "{A_BUTTON}SAIR",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gText_BButtonCancel",
+    "file": "src/strings.c",
+    "en_len": 9,
+    "en": "{B_BUTTON}CANCEL",
+    "pt_br": "{B_BUTTON}VOLTAR",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gText_PickOKExit",
+    "file": "src/strings.c",
+    "en_len": 21,
+    "en": "{DPAD_UPDOWN}PICK {A_BUTTON}OK {B_BUTTON}CANCEL",
+    "pt_br": "{DPAD_UPDOWN}ESCOLHER {A_BUTTON}OK {B_BUTTON}VOLTAR",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gText_PickOKCancel",
+    "file": "src/strings.c",
+    "en_len": 19,
+    "en": "{DPAD_UPDOWN}PICK {A_BUTTON}OK {B_BUTTON}EXIT",
+    "pt_br": "{DPAD_UPDOWN}ESCOLHER {A_BUTTON}OK {B_BUTTON}SAIR",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gText_InBagVar1",
+    "file": "src/strings.c",
+    "en_len": 14,
+    "en": "IN BAG:{FONT_SMALL} {STR_VAR_1}",
+    "pt_br": "NA MOCHILA:{FONT_SMALL} {STR_VAR_1}",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gText_GoBackToThePreviousMenu",
+    "file": "src/strings.c",
+    "en_len": 30,
+    "en": "Go back to the\\nprevious menu.",
+    "pt_br": "Voltar ao menu\\nanterior.",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gText_Exit",
+    "file": "src/strings.c",
+    "en_len": 5,
+    "en": "EXIT",
+    "pt_br": "SAIR",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gText_Exit3",
+    "file": "src/strings.c",
+    "en_len": 5,
+    "en": "EXIT",
+    "pt_br": "SAIR",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gText_Toss",
+    "file": "src/strings.c",
+    "en_len": 5,
+    "en": "TOSS",
+    "pt_br": "DESCARTAR",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gText_Register",
+    "file": "src/strings.c",
+    "en_len": 9,
+    "en": "REGISTER",
+    "pt_br": "REGISTRAR",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gText_Register2",
+    "file": "src/strings.c",
+    "en_len": 9,
+    "en": "REGISTER",
+    "pt_br": "REGISTRAR",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gText_Controls",
+    "file": "src/strings.c",
+    "en_len": 9,
+    "en": "CONTROLS",
+    "pt_br": "CONTROLES",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gText_ABUTTONNext",
+    "file": "src/strings.c",
+    "en_len": 7,
+    "en": "{A_BUTTON}NEXT",
+    "pt_br": "{A_BUTTON}PRÓX.",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gText_ABUTTONNext_BBUTTONBack",
+    "file": "src/strings.c",
+    "en_len": 14,
+    "en": "{A_BUTTON}NEXT {B_BUTTON}BACK",
+    "pt_br": "{A_BUTTON}PRÓX. {B_BUTTON}VOLT.",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gText_UPDOWNPick_ABUTTONNext_BBUTTONBack",
+    "file": "src/strings.c",
+    "en_len": 23,
+    "en": "{DPAD_UPDOWN}PICK {A_BUTTON}NEXT {B_BUTTON}CANCEL",
+    "pt_br": "{DPAD_UPDOWN}ESCOLHER {A_BUTTON}PRÓX. {B_BUTTON}VOLTAR",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gText_NextDataCancel",
+    "file": "src/strings.c",
+    "en_len": 21,
+    "en": "{A_BUTTON}NEXT DATA {B_BUTTON}CANCEL",
+    "pt_br": "{A_BUTTON}PRÓX. {B_BUTTON}VOLTAR",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gText_Next",
+    "file": "src/strings.c",
+    "en_len": 7,
+    "en": "{A_BUTTON}NEXT",
+    "pt_br": "{A_BUTTON}PRÓX.",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gText_YourName",
+    "file": "src/strings.c",
+    "en_len": 11,
+    "en": "YOUR NAME?",
+    "pt_br": "SEU NOME?",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gText_RivalsName",
+    "file": "src/strings.c",
+    "en_len": 14,
+    "en": "RIVAL's NAME?",
+    "pt_br": "NOME DO RIVAL?",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gText_MoveOkBack",
+    "file": "src/strings.c",
+    "en_len": 19,
+    "en": "{DPAD_ANY}MOVE {A_BUTTON}OK {B_BUTTON}BACK",
+    "pt_br": "{DPAD_ANY}MOVER {A_BUTTON}OK {B_BUTTON}VOLT.",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gText_HelpSystemControls_A_Next",
+    "file": "src/strings.c",
+    "en_len": 7,
+    "en": "{A_BUTTON}NEXT",
+    "pt_br": "{A_BUTTON}PRÓX.",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gText_PickFlipPageCheckCancel",
+    "file": "src/strings.c",
+    "en_len": 35,
+    "en": "{DPAD_LEFTRIGHT}PICK{PLUS}FLIP PAGE {A_BUTTON}CHECK {B_BUTTON}CANCEL",
+    "pt_br": "{DPAD_LEFTRIGHT}ESC.{PLUS}PÁG. {A_BUTTON}VER {B_BUTTON}VOLT.",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gText_CantDismountBike",
+    "file": "src/strings.c",
+    "en_len": 37,
+    "en": "You can't dismount your BIKE here.{PAUSE_UNTIL_PRESS}",
+    "pt_br": "Não pode descer da BICI aqui.{PAUSE_UNTIL_PRESS}",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gText_AnythingElseICanHelp",
+    "file": "src/strings.c",
+    "en_len": 33,
+    "en": "Is there anything else I can do?",
+    "pt_br": "Posso ajudar em algo mais?",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gText_PCMailboxFull",
+    "file": "src/strings.c",
+    "en_len": 29,
+    "en": "Your PC's MAILBOX is full.{PAUSE_UNTIL_PRESS}",
+    "pt_br": "CAIXA DE CARTAS do PC cheia.{PAUSE_UNTIL_PRESS}",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gText_JustOnePkmn",
+    "file": "src/strings.c",
+    "en_len": 32,
+    "en": "Can't deposit the last POKéMON!",
+    "pt_br": "Não pode guardar o último POKÉMON!",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gText_MaxTwoTwelveLetterPhrases",
+    "file": "src/strings.c",
+    "en_len": 32,
+    "en": "Max two 12-letter phrases/line.",
+    "pt_br": "Máx. duas frases de 12 letras.",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gText_AllTextBeingEditedWill",
+    "file": "src/strings.c",
+    "en_len": 31,
+    "en": "All the text being edited will",
+    "pt_br": "Todo o texto editado será",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gText_BerryPickingResults",
+    "file": "src/strings.c",
+    "en_len": 34,
+    "en": "Announcing BERRY-PICKING results!",
+    "pt_br": "Resultados da COLHEITA DE FRUTAS!",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gText_Badges",
+    "file": "src/strings.c",
+    "en_len": 7,
+    "en": "BADGES",
+    "pt_br": "INSÍGNIAS",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gText_Boulderbadge",
+    "file": "src/strings.c",
+    "en_len": 13,
+    "en": "BOULDERBADGE",
+    "pt_br": "INSÍGNIA ROCHA",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gText_Cascadebadge",
+    "file": "src/strings.c",
+    "en_len": 13,
+    "en": "CASCADEBADGE",
+    "pt_br": "INSÍGNIA CASCATA",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gText_Thunderbadge",
+    "file": "src/strings.c",
+    "en_len": 13,
+    "en": "THUNDERBADGE",
+    "pt_br": "INSÍGNIA TROVÃO",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gText_Rainbowbadge",
+    "file": "src/strings.c",
+    "en_len": 13,
+    "en": "RAINBOWBADGE",
+    "pt_br": "INSÍGNIA ARCO-ÍRIS",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gText_Soulbadge",
+    "file": "src/strings.c",
+    "en_len": 10,
+    "en": "SOULBADGE",
+    "pt_br": "INSÍGNIA ALMA",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gText_Marshbadge",
+    "file": "src/strings.c",
+    "en_len": 11,
+    "en": "MARSHBADGE",
+    "pt_br": "INSÍGNIA PÂNTANO",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gText_Volcanobadge",
+    "file": "src/strings.c",
+    "en_len": 13,
+    "en": "VOLCANOBADGE",
+    "pt_br": "INSÍGNIA VULCÃO",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gText_Earthbadge",
+    "file": "src/strings.c",
+    "en_len": 11,
+    "en": "EARTHBADGE",
+    "pt_br": "INSÍGNIA TERRA",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gText_BoulderBadge",
+    "file": "src/strings.c",
+    "en_len": 13,
+    "en": "BOULDERBADGE",
+    "pt_br": "INSÍGNIA ROCHA",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gText_CascadeBadge",
+    "file": "src/strings.c",
+    "en_len": 13,
+    "en": "CASCADEBADGE",
+    "pt_br": "INSÍGNIA CASCATA",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gText_ThunderBadge",
+    "file": "src/strings.c",
+    "en_len": 13,
+    "en": "THUNDERBADGE",
+    "pt_br": "INSÍGNIA TROVÃO",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gText_RainbowBadge",
+    "file": "src/strings.c",
+    "en_len": 13,
+    "en": "RAINBOWBADGE",
+    "pt_br": "INSÍGNIA ARCO-ÍRIS",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gText_SoulBadge",
+    "file": "src/strings.c",
+    "en_len": 10,
+    "en": "SOULBADGE",
+    "pt_br": "INSÍGNIA ALMA",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gText_MarshBadge",
+    "file": "src/strings.c",
+    "en_len": 11,
+    "en": "MARSHBADGE",
+    "pt_br": "INSÍGNIA PÂNTANO",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gText_VolcanoBadge",
+    "file": "src/strings.c",
+    "en_len": 13,
+    "en": "VOLCANOBADGE",
+    "pt_br": "INSÍGNIA VULCÃO",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gText_EarthBadge",
+    "file": "src/strings.c",
+    "en_len": 11,
+    "en": "EARTHBADGE",
+    "pt_br": "INSÍGNIA TERRA",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gText_QuestLog_RestedAtHome",
+    "file": "src/strings.c",
+    "en_len": 31,
+    "en": "{PLAYER} rested comfortably at home.",
+    "pt_br": "{PLAYER} descansou bem em casa.",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gText_PokeSum_Met",
+    "file": "src/strings.c",
+    "en_len": 31,
+    "en": "{DYNAMIC 0x00} nature.\\nMet in {DYNAMIC 0x02} at {LV_2} {DYNAMIC 0x01}.",
+    "pt_br": "Natureza {DYNAMIC 0x00}.\\nEncontrado em {DYNAMIC 0x02} no {LV_2} {DYNAMIC 0x01}.",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gText_PokeSum_Met_BoldGentleGrammar",
+    "file": "src/strings.c",
+    "en_len": 31,
+    "en": "{DYNAMIC 0x00} nature.\\nMet in {DYNAMIC 0x02} at {LV_2} {DYNAMIC 0x01}.",
+    "pt_br": "Natureza {DYNAMIC 0x00}.\\nEncontrado em {DYNAMIC 0x02} no {LV_2} {DYNAMIC 0x01}.",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gText_PokeSum_MetInATrade",
+    "file": "src/strings.c",
+    "en_len": 27,
+    "en": "{DYNAMIC 0x00} nature.\\nMet in a trade.",
+    "pt_br": "Natureza {DYNAMIC 0x00}.\\nObtido em uma troca.",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/strings.c:gText_PokeSum_MetInATrade_BoldGentleGrammar",
+    "file": "src/strings.c",
+    "en_len": 27,
+    "en": "{DYNAMIC 0x00} nature.\\nMet in a trade.",
+    "pt_br": "Natureza {DYNAMIC 0x00}.\\nObtido em uma troca.",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/battle_main.c:sNoneDescription",
+    "file": "src/battle_main.c",
+    "en_len": 20,
+    "en": "No special ability.",
+    "pt_br": "Sem habilidade especial.",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/battle_main.c:sStenchDescription",
+    "file": "src/battle_main.c",
+    "en_len": 26,
+    "en": "Helps repel wild POKéMON.",
+    "pt_br": "Ajuda a afastar selvagens.",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/battle_main.c:sDrizzleDescription",
+    "file": "src/battle_main.c",
+    "en_len": 24,
+    "en": "Summons rain in battle.",
+    "pt_br": "Invoca chuva na batalha.",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/battle_main.c:sSpeedBoostDescription",
+    "file": "src/battle_main.c",
+    "en_len": 24,
+    "en": "Gradually boosts SPEED.",
+    "pt_br": "Aumenta VEL. aos poucos.",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/battle_main.c:sBattleArmorDescription",
+    "file": "src/battle_main.c",
+    "en_len": 22,
+    "en": "Blocks critical hits.",
+    "pt_br": "Bloqueia acertos críticos.",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/battle_main.c:sSturdyDescription",
+    "file": "src/battle_main.c",
+    "en_len": 26,
+    "en": "Negates 1-hit KO attacks.",
+    "pt_br": "Anula golpes de nocaute.",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/battle_main.c:sDampDescription",
+    "file": "src/battle_main.c",
+    "en_len": 27,
+    "en": "Prevents self-destruction.",
+    "pt_br": "Impede autodestruição.",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/battle_main.c:sLimberDescription",
+    "file": "src/battle_main.c",
+    "en_len": 20,
+    "en": "Prevents paralysis.",
+    "pt_br": "Previne paralisia.",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/battle_main.c:sSandVeilDescription",
+    "file": "src/battle_main.c",
+    "en_len": 28,
+    "en": "Ups evasion in a sandstorm.",
+    "pt_br": "Sobe evasão na tempestade.",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/battle_main.c:sStaticDescription",
+    "file": "src/battle_main.c",
+    "en_len": 22,
+    "en": "Paralyzes on contact.",
+    "pt_br": "Paralisa ao contato.",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/battle_main.c:sVoltAbsorbDescription",
+    "file": "src/battle_main.c",
+    "en_len": 27,
+    "en": "Turns electricity into HP.",
+    "pt_br": "Converte choque em HP.",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/battle_main.c:sWaterAbsorbDescription",
+    "file": "src/battle_main.c",
+    "en_len": 23,
+    "en": "Changes water into HP.",
+    "pt_br": "Converte água em HP.",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/battle_main.c:sObliviousDescription",
+    "file": "src/battle_main.c",
+    "en_len": 21,
+    "en": "Prevents attraction.",
+    "pt_br": "Previne paixão.",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/battle_main.c:sCloudNineDescription",
+    "file": "src/battle_main.c",
+    "en_len": 25,
+    "en": "Negates weather effects.",
+    "pt_br": "Anula efeitos do clima.",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/battle_main.c:sCompoundEyesDescription",
+    "file": "src/battle_main.c",
+    "en_len": 17,
+    "en": "Raises accuracy.",
+    "pt_br": "Aumenta a precisão.",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/battle_main.c:sInsomniaDescription",
+    "file": "src/battle_main.c",
+    "en_len": 16,
+    "en": "Prevents sleep.",
+    "pt_br": "Previne o sono.",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/battle_main.c:sColorChangeDescription",
+    "file": "src/battle_main.c",
+    "en_len": 28,
+    "en": "Changes type to foe's move.",
+    "pt_br": "Muda para o tipo do golpe.",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/battle_main.c:sImmunityDescription",
+    "file": "src/battle_main.c",
+    "en_len": 20,
+    "en": "Prevents poisoning.",
+    "pt_br": "Previne envenenamento.",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/battle_main.c:sFlashFireDescription",
+    "file": "src/battle_main.c",
+    "en_len": 26,
+    "en": "Powers up if hit by fire.",
+    "pt_br": "Fortalece se ating. por fogo.",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/battle_main.c:sShieldDustDescription",
+    "file": "src/battle_main.c",
+    "en_len": 24,
+    "en": "Prevents added effects.",
+    "pt_br": "Evita efeitos secundários.",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/battle_main.c:sOwnTempoDescription",
+    "file": "src/battle_main.c",
+    "en_len": 20,
+    "en": "Prevents confusion.",
+    "pt_br": "Previne confusão.",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/battle_main.c:sSuctionCupsDescription",
+    "file": "src/battle_main.c",
+    "en_len": 25,
+    "en": "Firmly anchors the body.",
+    "pt_br": "Fixa o corpo no chão.",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/battle_main.c:sIntimidateDescription",
+    "file": "src/battle_main.c",
+    "en_len": 25,
+    "en": "Lowers the foe's ATTACK.",
+    "pt_br": "Reduz o ATAQUE do rival.",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/battle_main.c:sShadowTagDescription",
+    "file": "src/battle_main.c",
+    "en_len": 27,
+    "en": "Prevents the foe's escape.",
+    "pt_br": "Impede a fuga do rival.",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/battle_main.c:sRoughSkinDescription",
+    "file": "src/battle_main.c",
+    "en_len": 16,
+    "en": "Hurts to touch.",
+    "pt_br": "Fere quem encostar.",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/battle_main.c:sWonderGuardDescription",
+    "file": "src/battle_main.c",
+    "en_len": 24,
+    "en": "“Super effective” hits.",
+    "pt_br": "Só sofre super efetivos.",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/battle_main.c:sLevitateDescription",
+    "file": "src/battle_main.c",
+    "en_len": 27,
+    "en": "Not hit by GROUND attacks.",
+    "pt_br": "Imune a golpes de TERRA.",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/battle_main.c:sEffectSporeDescription",
+    "file": "src/battle_main.c",
+    "en_len": 26,
+    "en": "Leaves spores on contact.",
+    "pt_br": "Solta esporos ao contato.",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/battle_main.c:sSynchronizeDescription",
+    "file": "src/battle_main.c",
+    "en_len": 27,
+    "en": "Passes on status problems.",
+    "pt_br": "Passa problemas de status.",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/battle_main.c:sClearBodyDescription",
+    "file": "src/battle_main.c",
+    "en_len": 28,
+    "en": "Prevents ability reduction.",
+    "pt_br": "Impede queda de atributos.",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/battle_main.c:sNaturalCureDescription",
+    "file": "src/battle_main.c",
+    "en_len": 26,
+    "en": "Heals upon switching out.",
+    "pt_br": "Cura status ao trocar.",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/battle_main.c:sLightningRodDescription",
+    "file": "src/battle_main.c",
+    "en_len": 24,
+    "en": "Draws electrical moves.",
+    "pt_br": "Atrai golpes elétricos.",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/battle_main.c:sSereneGraceDescription",
+    "file": "src/battle_main.c",
+    "en_len": 24,
+    "en": "Promotes added effects.",
+    "pt_br": "Favorece efeitos extras.",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/battle_main.c:sSwiftSwimDescription",
+    "file": "src/battle_main.c",
+    "en_len": 22,
+    "en": "Raises SPEED in rain.",
+    "pt_br": "Sobe VEL. na chuva.",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/battle_main.c:sChlorophyllDescription",
+    "file": "src/battle_main.c",
+    "en_len": 26,
+    "en": "Raises SPEED in sunshine.",
+    "pt_br": "Sobe VEL. sob o sol.",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/battle_main.c:sIlluminateDescription",
+    "file": "src/battle_main.c",
+    "en_len": 26,
+    "en": "Encounter rate increases.",
+    "pt_br": "Mais encontros selvagens.",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/battle_main.c:sTraceDescription",
+    "file": "src/battle_main.c",
+    "en_len": 24,
+    "en": "Copies special ability.",
+    "pt_br": "Copia a habilidade rival.",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/battle_main.c:sHugePowerDescription",
+    "file": "src/battle_main.c",
+    "en_len": 15,
+    "en": "Raises ATTACK.",
+    "pt_br": "Aumenta o ATAQUE.",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/battle_main.c:sPoisonPointDescription",
+    "file": "src/battle_main.c",
+    "en_len": 24,
+    "en": "Poisons foe on contact.",
+    "pt_br": "Envenena ao contato.",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/battle_main.c:sInnerFocusDescription",
+    "file": "src/battle_main.c",
+    "en_len": 20,
+    "en": "Prevents flinching.",
+    "pt_br": "Impede hesitação.",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/battle_main.c:sMagmaArmorDescription",
+    "file": "src/battle_main.c",
+    "en_len": 19,
+    "en": "Prevents freezing.",
+    "pt_br": "Previne congelamento.",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/battle_main.c:sWaterVeilDescription",
+    "file": "src/battle_main.c",
+    "en_len": 16,
+    "en": "Prevents burns.",
+    "pt_br": "Previne queimaduras.",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/battle_main.c:sMagnetPullDescription",
+    "file": "src/battle_main.c",
+    "en_len": 26,
+    "en": "Traps STEEL-type POKéMON.",
+    "pt_br": "Prende POKÉMON de AÇO.",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/battle_main.c:sSoundproofDescription",
+    "file": "src/battle_main.c",
+    "en_len": 26,
+    "en": "Avoids sound-based moves.",
+    "pt_br": "Imune a golpes sonoros.",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/battle_main.c:sRainDishDescription",
+    "file": "src/battle_main.c",
+    "en_len": 28,
+    "en": "Slight HP recovery in rain.",
+    "pt_br": "Recupera HP na chuva.",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/battle_main.c:sSandStreamDescription",
+    "file": "src/battle_main.c",
+    "en_len": 21,
+    "en": "Summons a sandstorm.",
+    "pt_br": "Invoca temp. de areia.",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/battle_main.c:sPressureDescription",
+    "file": "src/battle_main.c",
+    "en_len": 23,
+    "en": "Raises foe's PP usage.",
+    "pt_br": "Gasta mais PP do rival.",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/battle_main.c:sThickFatDescription",
+    "file": "src/battle_main.c",
+    "en_len": 26,
+    "en": "Heat-and-cold protection.",
+    "pt_br": "Protege contra fogo e gelo.",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/battle_main.c:sEarlyBirdDescription",
+    "file": "src/battle_main.c",
+    "en_len": 28,
+    "en": "Awakens quickly from sleep.",
+    "pt_br": "Acorda mais rápido.",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/battle_main.c:sFlameBodyDescription",
+    "file": "src/battle_main.c",
+    "en_len": 26,
+    "en": "Burns the foe on contact.",
+    "pt_br": "Queima ao contato.",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/battle_main.c:sRunAwayDescription",
+    "file": "src/battle_main.c",
+    "en_len": 23,
+    "en": "Makes escaping easier.",
+    "pt_br": "Facilita a fuga.",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/battle_main.c:sKeenEyeDescription",
+    "file": "src/battle_main.c",
+    "en_len": 27,
+    "en": "Prevents loss of accuracy.",
+    "pt_br": "Impede perda de precisão.",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/battle_main.c:sHyperCutterDescription",
+    "file": "src/battle_main.c",
+    "en_len": 27,
+    "en": "Prevents ATTACK reduction.",
+    "pt_br": "Impede queda de ATAQUE.",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/battle_main.c:sPickupDescription",
+    "file": "src/battle_main.c",
+    "en_len": 19,
+    "en": "May pick up items.",
+    "pt_br": "Pode coletar itens.",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/battle_main.c:sTruantDescription",
+    "file": "src/battle_main.c",
+    "en_len": 28,
+    "en": "Moves only every two turns.",
+    "pt_br": "Age a cada dois turnos.",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/battle_main.c:sHustleDescription",
+    "file": "src/battle_main.c",
+    "en_len": 27,
+    "en": "Trades accuracy for power.",
+    "pt_br": "Troca precisão por força.",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/battle_main.c:sCuteCharmDescription",
+    "file": "src/battle_main.c",
+    "en_len": 23,
+    "en": "Infatuates on contact.",
+    "pt_br": "Apaixona ao contato.",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/battle_main.c:sPlusDescription",
+    "file": "src/battle_main.c",
+    "en_len": 22,
+    "en": "Powers up with MINUS.",
+    "pt_br": "Fortalece com MENOS.",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/battle_main.c:sMinusDescription",
+    "file": "src/battle_main.c",
+    "en_len": 21,
+    "en": "Powers up with PLUS.",
+    "pt_br": "Fortalece com MAIS.",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/battle_main.c:sForecastDescription",
+    "file": "src/battle_main.c",
+    "en_len": 26,
+    "en": "Changes with the weather.",
+    "pt_br": "Muda conforme o clima.",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/battle_main.c:sStickyHoldDescription",
+    "file": "src/battle_main.c",
+    "en_len": 21,
+    "en": "Prevents item theft.",
+    "pt_br": "Impede roubo de item.",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/battle_main.c:sShedSkinDescription",
+    "file": "src/battle_main.c",
+    "en_len": 28,
+    "en": "Heals the body by shedding.",
+    "pt_br": "Pode curar status na muda.",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/battle_main.c:sGutsDescription",
+    "file": "src/battle_main.c",
+    "en_len": 25,
+    "en": "Ups ATTACK if suffering.",
+    "pt_br": "Sobe ATQ. com status ruim.",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/battle_main.c:sMarvelScaleDescription",
+    "file": "src/battle_main.c",
+    "en_len": 26,
+    "en": "Ups DEFENSE if suffering.",
+    "pt_br": "Sobe DEF. com status ruim.",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/battle_main.c:sLiquidOozeDescription",
+    "file": "src/battle_main.c",
+    "en_len": 24,
+    "en": "Draining causes injury.",
+    "pt_br": "Drenar causa dano.",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/battle_main.c:sOvergrowDescription",
+    "file": "src/battle_main.c",
+    "en_len": 28,
+    "en": "Ups GRASS moves in a pinch.",
+    "pt_br": "Fortalece GRAMA em apuros.",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/battle_main.c:sBlazeDescription",
+    "file": "src/battle_main.c",
+    "en_len": 27,
+    "en": "Ups FIRE moves in a pinch.",
+    "pt_br": "Fortalece FOGO em apuros.",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/battle_main.c:sTorrentDescription",
+    "file": "src/battle_main.c",
+    "en_len": 28,
+    "en": "Ups WATER moves in a pinch.",
+    "pt_br": "Fortalece ÁGUA em apuros.",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/battle_main.c:sSwarmDescription",
+    "file": "src/battle_main.c",
+    "en_len": 26,
+    "en": "Ups BUG moves in a pinch.",
+    "pt_br": "Fortalece INSETO em apuros.",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/battle_main.c:sRockHeadDescription",
+    "file": "src/battle_main.c",
+    "en_len": 24,
+    "en": "Prevents recoil damage.",
+    "pt_br": "Previne dano de recuo.",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/battle_main.c:sDroughtDescription",
+    "file": "src/battle_main.c",
+    "en_len": 28,
+    "en": "Summons sunlight in battle.",
+    "pt_br": "Invoca sol forte na luta.",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/battle_main.c:sArenaTrapDescription",
+    "file": "src/battle_main.c",
+    "en_len": 18,
+    "en": "Prevents fleeing.",
+    "pt_br": "Impede a fuga do rival.",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/battle_main.c:sVitalSpiritDescription",
+    "file": "src/battle_main.c",
+    "en_len": 16,
+    "en": "Prevents sleep.",
+    "pt_br": "Previne o sono.",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/battle_main.c:sWhiteSmokeDescription",
+    "file": "src/battle_main.c",
+    "en_len": 28,
+    "en": "Prevents ability reduction.",
+    "pt_br": "Impede queda de atributos.",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/battle_main.c:sPurePowerDescription",
+    "file": "src/battle_main.c",
+    "en_len": 15,
+    "en": "Raises ATTACK.",
+    "pt_br": "Aumenta o ATAQUE.",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/battle_main.c:sShellArmorDescription",
+    "file": "src/battle_main.c",
+    "en_len": 22,
+    "en": "Blocks critical hits.",
+    "pt_br": "Bloqueia acertos críticos.",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/battle_main.c:sCacophonyDescription",
+    "file": "src/battle_main.c",
+    "en_len": 26,
+    "en": "Avoids sound-based moves.",
+    "pt_br": "Imune a golpes sonoros.",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/battle_main.c:sAirLockDescription",
+    "file": "src/battle_main.c",
+    "en_len": 25,
+    "en": "Negates weather effects.",
+    "pt_br": "Anula efeitos do clima.",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/battle_message.c:gText_BattleMenu",
+    "file": "src/battle_message.c",
+    "en_len": 34,
+    "en": "{RAW FC 05 05}{RAW FC 04 0D 0E 0F}FIGHT{RAW FC 13 38}BAG\\nPOKéMON{RAW FC 13 38}RUN",
+    "pt_br": "{RAW FC 05 05}{RAW FC 04 0D 0E 0F}LUTAR{RAW FC 13 38}BOLSA\\nPOKÉMON{RAW FC 13 38}FUGIR",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/battle_message.c:gText_SafariZoneMenu",
+    "file": "src/battle_message.c",
+    "en_len": 31,
+    "en": "{RAW FC 05 05}{RAW FC 04 0D 0E 0F}BALL{RAW FC 13 38}BAIT\\nROCK{RAW FC 13 38}RUN",
+    "pt_br": "{RAW FC 05 05}{RAW FC 04 0D 0E 0F}BOLA{RAW FC 13 38}ISCA\\nPEDRA{RAW FC 13 38}FUGIR",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/battle_message.c:gText_MoveInterfaceType",
+    "file": "src/battle_message.c",
+    "en_len": 6,
+    "en": "TYPE/",
+    "pt_br": "TIPO/",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/battle_message.c:gText_BattleYesNoChoice",
+    "file": "src/battle_message.c",
+    "en_len": 15,
+    "en": "{RAW FC 05 05}{RAW FC 04 0D 0E 0F}Yes\\nNo",
+    "pt_br": "{RAW FC 05 05}{RAW FC 04 0D 0E 0F}Sim\\nNão",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/battle_message.c:gText_WhatWillPkmnDo",
+    "file": "src/battle_message.c",
+    "en_len": 17,
+    "en": "What will\\n{B_ACTIVE_NAME_WITH_PREFIX} do?",
+    "pt_br": "O que {B_ACTIVE_NAME_WITH_PREFIX}\\nvai fazer?",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/battle_message.c:gText_WhatWillPlayerThrow",
+    "file": "src/battle_message.c",
+    "en_len": 20,
+    "en": "What will {B_PLAYER_NAME}\\nthrow?",
+    "pt_br": "O que {B_PLAYER_NAME}\\nvai jogar?",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/battle_message.c:gText_WhatWillOldManDo",
+    "file": "src/battle_message.c",
+    "en_len": 26,
+    "en": "What will the\\nold man do?",
+    "pt_br": "O que o velho\\nvai fazer?",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_WildPkmnAppeared",
+    "file": "src/battle_message.c",
+    "en_len": 19,
+    "en": "Wild {B_OPPONENT_MON1_NAME} appeared!\\p",
+    "pt_br": "Um {B_OPPONENT_MON1_NAME} selvagem\\napareceu!\\p",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_WildPkmnAppeared2",
+    "file": "src/battle_message.c",
+    "en_len": 19,
+    "en": "Wild {B_OPPONENT_MON1_NAME} appeared!\\p",
+    "pt_br": "Um {B_OPPONENT_MON1_NAME} selvagem\\napareceu!\\p",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_WildPkmnAppearedPause",
+    "file": "src/battle_message.c",
+    "en_len": 21,
+    "en": "Wild {B_OPPONENT_MON1_NAME} appeared!{RAW FC 08 7F}",
+    "pt_br": "Um {B_OPPONENT_MON1_NAME} selvagem\\napareceu!{RAW FC 08 7F}",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_TwoWildPkmnAppeared",
+    "file": "src/battle_message.c",
+    "en_len": 26,
+    "en": "Wild {B_OPPONENT_MON1_NAME} and\\n{B_OPPONENT_MON2_NAME} appeared!\\p",
+    "pt_br": "{B_OPPONENT_MON1_NAME} e {B_OPPONENT_MON2_NAME}\\nselvagens apareceram!\\p",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_Trainer1WantsToBattle",
+    "file": "src/battle_message.c",
+    "en_len": 29,
+    "en": "{B_TRAINER1_CLASS} {B_TRAINER1_NAME}\\nwould like to battle!\\p",
+    "pt_br": "{B_TRAINER1_CLASS} {B_TRAINER1_NAME}\\nquer batalhar!\\p",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_Trainer1SentOutPkmn",
+    "file": "src/battle_message.c",
+    "en_len": 22,
+    "en": "{B_TRAINER1_CLASS} {B_TRAINER1_NAME} sent\\nout {B_OPPONENT_MON1_NAME}!{RAW FC 08 3C}",
+    "pt_br": "{B_TRAINER1_CLASS} {B_TRAINER1_NAME}\\nenviou {B_OPPONENT_MON1_NAME}!{RAW FC 08 3C}",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_Trainer1SentOutTwoPkmn",
+    "file": "src/battle_message.c",
+    "en_len": 29,
+    "en": "{B_TRAINER1_CLASS} {B_TRAINER1_NAME} sent\\nout {B_OPPONENT_MON1_NAME} and {B_OPPONENT_MON2_NAME}!{RAW FC 08 3C}",
+    "pt_br": "{B_TRAINER1_CLASS} {B_TRAINER1_NAME}\\nenviou {B_OPPONENT_MON1_NAME} e {B_OPPONENT_MON2_NAME}!{RAW FC 08 3C}",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_Trainer1SentOutPkmn2",
+    "file": "src/battle_message.c",
+    "en_len": 19,
+    "en": "{B_TRAINER1_CLASS} {B_TRAINER1_NAME} sent\\nout {B_BUFF1}!",
+    "pt_br": "{B_TRAINER1_CLASS} {B_TRAINER1_NAME}\\nenviou {B_BUFF1}!",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_GoPkmn",
+    "file": "src/battle_message.c",
+    "en_len": 8,
+    "en": "Go! {B_PLAYER_MON1_NAME}!",
+    "pt_br": "Vai! {B_PLAYER_MON1_NAME}!",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_GoPkmn2",
+    "file": "src/battle_message.c",
+    "en_len": 8,
+    "en": "Go! {B_BUFF1}!",
+    "pt_br": "Vai! {B_BUFF1}!",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_AttackerUsedX",
+    "file": "src/battle_message.c",
+    "en_len": 11,
+    "en": "{B_ATK_NAME_WITH_PREFIX} used\\n{B_BUFF2}",
+    "pt_br": "{B_ATK_NAME_WITH_PREFIX} usou\\n{B_BUFF2}",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_AttackMissed",
+    "file": "src/battle_message.c",
+    "en_len": 20,
+    "en": "{B_ATK_NAME_WITH_PREFIX}'s\\nattack missed!",
+    "pt_br": "O ataque de {B_ATK_NAME_WITH_PREFIX}\\nerrou!",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_ItDoesntAffect",
+    "file": "src/battle_message.c",
+    "en_len": 22,
+    "en": "It doesn't affect\\n{B_DEF_NAME_WITH_PREFIX}…",
+    "pt_br": "Não afeta\\n{B_DEF_NAME_WITH_PREFIX}…",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_AttackerFainted",
+    "file": "src/battle_message.c",
+    "en_len": 13,
+    "en": "{B_ATK_NAME_WITH_PREFIX}\\nfainted!\\p",
+    "pt_br": "{B_ATK_NAME_WITH_PREFIX}\\ndesmaiou!\\p",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_TargetFainted",
+    "file": "src/battle_message.c",
+    "en_len": 13,
+    "en": "{B_DEF_NAME_WITH_PREFIX}\\nfainted!\\p",
+    "pt_br": "{B_DEF_NAME_WITH_PREFIX}\\ndesmaiou!\\p",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_CriticalHit",
+    "file": "src/battle_message.c",
+    "en_len": 16,
+    "en": "A critical hit!",
+    "pt_br": "Um acerto crítico!",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_NotVeryEffective",
+    "file": "src/battle_message.c",
+    "en_len": 25,
+    "en": "It's not very effective…",
+    "pt_br": "Não é muito efetivo…",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_SuperEffective",
+    "file": "src/battle_message.c",
+    "en_len": 22,
+    "en": "It's super effective!",
+    "pt_br": "É super efetivo!",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_GotAwaySafely",
+    "file": "src/battle_message.c",
+    "en_len": 22,
+    "en": "{RAW FC 10 11 00}Got away safely!\\p",
+    "pt_br": "{RAW FC 10 11 00}Fugiu em segurança!\\p",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_ButItFailed",
+    "file": "src/battle_message.c",
+    "en_len": 15,
+    "en": "But it failed!",
+    "pt_br": "Mas falhou!",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnLearnedMove",
+    "file": "src/battle_message.c",
+    "en_len": 18,
+    "en": "{B_BUFF1} learned\\n{B_BUFF2}!{WAIT_SE}\\p",
+    "pt_br": "{B_BUFF1} aprendeu\\n{B_BUFF2}!{WAIT_SE}\\p",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PkmnLearnedMove2",
+    "file": "src/battle_message.c",
+    "en_len": 15,
+    "en": "{B_ATK_NAME_WITH_PREFIX} learned\\n{B_BUFF1}!",
+    "pt_br": "{B_ATK_NAME_WITH_PREFIX} aprendeu\\n{B_BUFF1}!",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_GotchaPkmnCaught",
+    "file": "src/battle_message.c",
+    "en_len": 30,
+    "en": "Gotcha!\\n{B_OPPONENT_MON1_NAME} was caught!{WAIT_SE}{RAW FC 0B 42 01}\\p",
+    "pt_br": "Conseguiu!\\n{B_OPPONENT_MON1_NAME} foi capturado!{WAIT_SE}{RAW FC 0B 42 01}\\p",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_GotchaPkmnCaught2",
+    "file": "src/battle_message.c",
+    "en_len": 32,
+    "en": "Gotcha!\\n{B_OPPONENT_MON1_NAME} was caught!{WAIT_SE}{RAW FC 0B 42 01}{RAW FC 08 7F}",
+    "pt_br": "Conseguiu!\\n{B_OPPONENT_MON1_NAME} foi capturado!{WAIT_SE}{RAW FC 0B 42 01}{RAW FC 08 7F}",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_Trainer1UsedItem",
+    "file": "src/battle_message.c",
+    "en_len": 15,
+    "en": "{B_TRAINER1_CLASS} {B_TRAINER1_NAME}\\nused {B_LAST_ITEM}!",
+    "pt_br": "{B_TRAINER1_CLASS} {B_TRAINER1_NAME}\\nusou {B_LAST_ITEM}!",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_Trainer1WithdrewPkmn",
+    "file": "src/battle_message.c",
+    "en_len": 19,
+    "en": "{B_TRAINER1_CLASS} {B_TRAINER1_NAME}\\nwithdrew {B_BUFF1}!",
+    "pt_br": "{B_TRAINER1_CLASS} {B_TRAINER1_NAME}\\nrecolheu {B_BUFF1}!",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PlayerDefeatedLinkTrainerTrainer1",
+    "file": "src/battle_message.c",
+    "en_len": 24,
+    "en": "Player defeated\\n{B_TRAINER1_CLASS} {B_TRAINER1_NAME}!\\p",
+    "pt_br": "Você derrotou\\n{B_TRAINER1_CLASS} {B_TRAINER1_NAME}!\\p",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_PlayerLostAgainstTrainer1",
+    "file": "src/battle_message.c",
+    "en_len": 27,
+    "en": "Player lost against\\n{B_TRAINER1_CLASS} {B_TRAINER1_NAME}!",
+    "pt_br": "Você perdeu para\\n{B_TRAINER1_CLASS} {B_TRAINER1_NAME}!",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "c:src/battle_message.c:sText_Trainer1Fled",
+    "file": "src/battle_message.c",
+    "en_len": 16,
+    "en": "{RAW FC 10 11 00}{B_TRAINER1_CLASS} {B_TRAINER1_NAME} fled!",
+    "pt_br": "{RAW FC 10 11 00}{B_TRAINER1_CLASS} {B_TRAINER1_NAME} fugiu!",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "s:gOtherText_NewName",
+    "file": "data/event_scripts.s",
+    "en_len": 9,
+    "en": "NEW NAME",
+    "pt_br": "NOVO NOME",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "s:gControlsGuide_Text_Intro",
+    "file": "data/event_scripts.s",
+    "en_len": 72,
+    "en": "The various buttons will be explained in\\nthe order of their importance.",
+    "pt_br": "Os vários botões serão explicados\\nna ordem de sua importância.",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "s:gControlsGuide_Text_DPad",
+    "file": "data/event_scripts.s",
+    "en_len": 69,
+    "en": "Moves the main character.\\nAlso used to choose various data\\nheadings.",
+    "pt_br": "Move o personagem principal.\\nTambém escolhe opções e itens\\nnos menus.",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "s:gControlsGuide_Text_AButton",
+    "file": "data/event_scripts.s",
+    "en_len": 63,
+    "en": "Used to confirm a choice, check\\nthings, chat, and scroll text.",
+    "pt_br": "Confirma escolhas, examina\\nobjetos, fala e avança texto.",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "s:gControlsGuide_Text_BButton",
+    "file": "data/event_scripts.s",
+    "en_len": 50,
+    "en": "Used to exit, cancel a choice,\\nand cancel a mode.",
+    "pt_br": "Sai de menus, cancela escolhas\\ne cancela ações.",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "s:gControlsGuide_Text_StartButton",
+    "file": "data/event_scripts.s",
+    "en_len": 36,
+    "en": "Press this button to open the\\nMENU.",
+    "pt_br": "Aperte este botão para abrir o\\nMENU.",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "s:gControlsGuide_Text_SelectButton",
+    "file": "data/event_scripts.s",
+    "en_len": 50,
+    "en": "Used to shift items and to use\\na registered item.",
+    "pt_br": "Organiza itens e usa o item\\nregistrado como atalho.",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "s:gControlsGuide_Text_LRButtons",
+    "file": "data/event_scripts.s",
+    "en_len": 84,
+    "en": "If you need help playing the\\ngame, or on how to do things,\\npress the L or R Button.",
+    "pt_br": "Se precisar de ajuda para jogar\\nou saber como fazer algo, aperte\\no botão L ou R.",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "s:gPikachuIntro_Text_Page1",
+    "file": "data/event_scripts.s",
+    "en_len": 231,
+    "en": "In the world which you are about to\\nenter, you will embark on a grand\\nadventure with you as the hero.\\n\\nSpeak to people and check things\\nwherever you go, be it towns, roads,\\nor caves. Gather information and\\nhints from every source.",
+    "pt_br": "No mundo em que você está prestes\\na entrar, viverá uma grande aventura\\ncomo o protagonista.\\n\\nConverse com as pessoas e examine\\ntudo por onde passar, em cidades,\\nrotas ou cavernas. Reúna dicas e\\ninformações por todo o caminho.",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "s:gPikachuIntro_Text_Page2",
+    "file": "data/event_scripts.s",
+    "en_len": 206,
+    "en": "New paths will open to you by helping\\npeople in need, overcoming challenges,\\nand solving mysteries.\\n\\nAt times, you will be challenged by\\nothers and attacked by wild creatures.\\nBe brave and keep pushing on.",
+    "pt_br": "Novos caminhos se abrirão ao ajudar\\npessoas, superar desafios e desvendar\\nmistérios.\\n\\nÀs vezes, você será desafiado por\\ntreinadores e encontrará criaturas\\nselvagens. Tenha coragem e siga em\\nfrente!",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "s:gPikachuIntro_Text_Page3",
+    "file": "data/event_scripts.s",
+    "en_len": 191,
+    "en": "Through your adventure, we hope\\nthat you will interact with all sorts\\nof people and achieve personal growth.\\nThat is our biggest objective.\\n\\nPress the A Button, and let your\\nadventure begin!",
+    "pt_br": "Nesta aventura, esperamos que você\\nconheça muitas pessoas e cresça\\ncomo treinador.\\nEsse é o nosso maior objetivo.\\n\\nAperte o botão A e que comece a\\nsua aventura!",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "s:gOakSpeech_Text_WelcomeToTheWorld",
+    "file": "data/event_scripts.s",
+    "en_len": 142,
+    "en": "Hello, there!\\nGlad to meet you!\\pWelcome to the world of POKéMON!\\pMy name is OAK.\\pPeople affectionately refer to me\\nas the POKéMON PROFESSOR.\\p",
+    "pt_br": "Olá! Que prazer conhecer você!\\pBem-vindo ao mundo dos POKÉMON!\\pMeu nome é CARVALHO.\\pMuitos me chamam com carinho\\nde PROFESSOR POKÉMON.\\p",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "s:gOakSpeech_Text_ThisWorld",
+    "file": "data/event_scripts.s",
+    "en_len": 12,
+    "en": "This world…",
+    "pt_br": "Este mundo…",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "s:gOakSpeech_Text_IsInhabitedFarAndWide",
+    "file": "data/event_scripts.s",
+    "en_len": 57,
+    "en": "…is inhabited far and wide by\\ncreatures called POKéMON.\\p",
+    "pt_br": "…é habitado por criaturas\\nchamadas POKÉMON.\\p",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "s:gOakSpeech_Text_IStudyPokemon",
+    "file": "data/event_scripts.s",
+    "en_len": 114,
+    "en": "For some people, POKéMON are pets.\\nOthers use them for battling.\\pAs for myself…\\pI study POKéMON as a profession.\\p",
+    "pt_br": "Para alguns, POKÉMON são amigos.\\nOutros os usam em batalhas.\\pQuanto a mim…\\pEu estudo POKÉMON como profissão.\\p",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "s:gOakSpeech_Text_TellMeALittleAboutYourself",
+    "file": "data/event_scripts.s",
+    "en_len": 45,
+    "en": "But first, tell me a little about\\nyourself.\\p",
+    "pt_br": "Mas antes, conte-me um pouco\\nsobre você.\\p",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "s:gOakSpeech_Text_AskPlayerGender",
+    "file": "data/event_scripts.s",
+    "en_len": 47,
+    "en": "Now tell me. Are you a boy?\\nOr are you a girl?",
+    "pt_br": "Diga-me: você é um garoto?\\nOu é uma garota?",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "s:gOakSpeech_Text_YourNameWhatIsIt",
+    "file": "data/event_scripts.s",
+    "en_len": 41,
+    "en": "Let's begin with your name.\\nWhat is it?\\p",
+    "pt_br": "Vamos começar pelo seu nome.\\nQual é o seu nome?\\p",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "s:gOakSpeech_Text_SoYourNameIsPlayer",
+    "file": "data/event_scripts.s",
+    "en_len": 27,
+    "en": "Right…\\nSo your name is {PLAYER}.",
+    "pt_br": "Certo…\\nEntão seu nome é {PLAYER}.",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "s:gOakSpeech_Text_WhatWasHisName",
+    "file": "data/event_scripts.s",
+    "en_len": 99,
+    "en": "This is my grandson.\\pHe's been your rival since you both\\nwere babies.\\p…Erm, what was his name now?",
+    "pt_br": "Este aqui é o meu neto.\\pEle tem sido seu rival desde que\\nvocês eram bebês.\\p…Hum, qual era o nome dele mesmo?",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "s:gOakSpeech_Text_YourRivalsNameWhatWasIt",
+    "file": "data/event_scripts.s",
+    "en_len": 36,
+    "en": "Your rival's name, what was it now?",
+    "pt_br": "O nome do seu rival, qual era mesmo?",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "s:gOakSpeech_Text_ConfirmRivalName",
+    "file": "data/event_scripts.s",
+    "en_len": 16,
+    "en": "…Er, was it {RIVAL}?",
+    "pt_br": "…Hum, era {RIVAL}?",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "s:gOakSpeech_Text_RememberRivalsName",
+    "file": "data/event_scripts.s",
+    "en_len": 47,
+    "en": "That's right! I remember now!\\nHis name is {RIVAL}!\\p",
+    "pt_br": "Isso mesmo! Lembrei agora!\\nO nome dele é {RIVAL}!\\p",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "s:gOakSpeech_Text_LetsGo",
+    "file": "data/event_scripts.s",
+    "en_len": 117,
+    "en": "{PLAYER}!\\pYour very own POKéMON legend is\\nabout to unfold!\\pA world of dreams and adventures\\nwith POKéMON awaits! Let's go!",
+    "pt_br": "{PLAYER}!\\pA sua própria lenda POKÉMON está\\nprestes a começar!\\pUm mundo de sonhos e aventuras\\ncom POKÉMON espera! Vamos lá!",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "s:gText_WouldYouLikeToSaveTheGame",
+    "file": "data/event_scripts.s",
+    "en_len": 33,
+    "en": "Would you like to save the game?",
+    "pt_br": "Gostaria de salvar o jogo?",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "s:gText_AlreadySaveFile_WouldLikeToOverwrite",
+    "file": "data/event_scripts.s",
+    "en_len": 59,
+    "en": "There is already a saved file.\\nIs it okay to overwrite it?",
+    "pt_br": "Já existe um jogo salvo.\\nDeseja sobrescrevê-lo?",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "s:gText_SavingDontTurnOffThePower",
+    "file": "data/event_scripts.s",
+    "en_len": 34,
+    "en": "SAVING…\\nDON'T TURN OFF THE POWER.",
+    "pt_br": "SALVANDO…\\nNÃO DESLIGUE O JOGO.",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "s:gText_PlayerSavedTheGame",
+    "file": "data/event_scripts.s",
+    "en_len": 19,
+    "en": "{PLAYER} saved the game.",
+    "pt_br": "{PLAYER} salvou o jogo!",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "s:gText_DifferentGameFile",
+    "file": "data/event_scripts.s",
+    "en_len": 229,
+    "en": "WARNING!\\pThere is a different game file that\\nis already saved.\\pIf you save now, the other file's\\nadventure, including items and\\lPOKéMON, will be entirely lost.\\pAre you sure you want to save now\\nand overwrite the other save file?",
+    "pt_br": "ATENÇÃO!\\pJá existe outro arquivo de jogo\\nsalvo neste cartucho.\\pSe salvar agora, a aventura do\\noutro arquivo, incluindo itens e\\lPOKÉMON, será totalmente perdida.\\pTem certeza de que deseja salvar\\ne sobrescrever o outro arquivo?",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "s:PalletTown_Text_OakDontGoOut",
+    "file": "data/event_scripts.s",
+    "en_len": 30,
+    "en": "OAK: Hey! Wait!\\nDon't go out!",
+    "pt_br": "CARVALHO: Ei! Espere!\\nNão vá aí fora!",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "s:PalletTown_Text_OakGrassUnsafeNeedMon",
+    "file": "data/event_scripts.s",
+    "en_len": 126,
+    "en": "OAK: It's unsafe!\\nWild POKéMON live in tall grass!\\pYou need your own POKéMON for\\nyour protection.\\pI know!\\nHere, come with me!",
+    "pt_br": "CARVALHO: É perigoso!\\nPOKÉMON selvagens vivem no mato!\\pVocê precisa do seu próprio POKÉMON\\npara se proteger.\\pJá sei!\\nVenha comigo até o laboratório!",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "s:PalletTown_Text_RaisingMonsToo",
+    "file": "data/event_scripts.s",
+    "en_len": 69,
+    "en": "I'm raising POKéMON, too.\\pWhen they get strong, they can\\nprotect me.",
+    "pt_br": "Eu também estou criando POKÉMON.\\pQuando ficarem fortes, eles poderão\\nme proteger!",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "s:PalletTown_Text_CanStoreItemsAndMonsInPC",
+    "file": "data/event_scripts.s",
+    "en_len": 89,
+    "en": "Technology is incredible!\\pYou can now store and recall items\\nand POKéMON as data via PC.",
+    "pt_br": "A tecnologia é incrível!\\pAgora você pode guardar e retirar\\nitens e POKÉMON como dados no PC.",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "s:PalletTown_Text_OakPokemonResearchLab",
+    "file": "data/event_scripts.s",
+    "en_len": 25,
+    "en": "OAK POKéMON RESEARCH LAB",
+    "pt_br": "LAB. DE PESQUISA POKÉMON CARVALHO",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "s:PalletTown_Text_PlayersHouse",
+    "file": "data/event_scripts.s",
+    "en_len": 11,
+    "en": "{PLAYER}'s house",
+    "pt_br": "Casa de {PLAYER}",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "s:PalletTown_Text_RivalsHouse",
+    "file": "data/event_scripts.s",
+    "en_len": 11,
+    "en": "{RIVAL}'s house",
+    "pt_br": "Casa de {RIVAL}",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "s:PalletTown_Text_TownSign",
+    "file": "data/event_scripts.s",
+    "en_len": 42,
+    "en": "PALLET TOWN\\nShades of your journey await!",
+    "pt_br": "CIDADE DE PALLET\\nCores da sua jornada aguardam!",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "s:PalletTown_Text_PressStartToOpenMenu",
+    "file": "data/event_scripts.s",
+    "en_len": 43,
+    "en": "TRAINER TIPS\\pPress START to open the MENU!",
+    "pt_br": "DICAS DE TREINADOR\\pAperte START para abrir o MENU!",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "s:PalletTown_PlayersHouse_1F_Text_AllBoysLeaveOakLookingForYou",
+    "file": "data/event_scripts.s",
+    "en_len": 112,
+    "en": "MOM: …Right.\\nAll boys leave home someday.\\lIt said so on TV.\\pOh, yes. PROF. OAK, next door, was\\nlooking for you.",
+    "pt_br": "MÃE: …É verdade.\\nTodo garoto sai de casa um dia.\\lDisseram isso na TV.\\pAh, sim! O PROF. CARVALHO, aqui ao\\nlado, estava procurando por você.",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "s:PalletTown_PlayersHouse_1F_Text_AllGirlsLeaveOakLookingForYou",
+    "file": "data/event_scripts.s",
+    "en_len": 113,
+    "en": "MOM: …Right.\\nAll girls dream of traveling.\\lIt said so on TV.\\pOh, yes. PROF. OAK, next door, was\\nlooking for you.",
+    "pt_br": "MÃE: …É verdade.\\nToda garota sonha em viajar.\\lDisseram isso na TV.\\pAh, sim! O PROF. CARVALHO, aqui ao\\nlado, estava procurando por você.",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "s:PalletTown_PlayersHouse_1F_Text_YouShouldTakeQuickRest",
+    "file": "data/event_scripts.s",
+    "en_len": 39,
+    "en": "MOM: {PLAYER}!\\nYou should take a quick rest.",
+    "pt_br": "MÃE: {PLAYER}!\\nVocê deveria descansar um pouco.",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "s:PalletTown_PlayersHouse_1F_Text_LookingGreatTakeCare",
+    "file": "data/event_scripts.s",
+    "en_len": 70,
+    "en": "MOM: Oh, good! You and your\\nPOKéMON are looking great.\\lTake care now!",
+    "pt_br": "MÃE: Que ótimo! Você e seus\\nPOKÉMON estão cheios de energia.\\lCuide-se bem!",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "s:PalletTown_PlayersHouse_1F_Text_MovieOnTVFourBoysOnRailroad",
+    "file": "data/event_scripts.s",
+    "en_len": 84,
+    "en": "There's a movie on TV.\\nFour boys are walking on railroad\\ltracks.\\p…I better go, too.",
+    "pt_br": "Há um filme passando na TV.\\nQuatro garotos caminham pelos\\ltrilhos do trem.\\p…Melhor eu ir andando também.",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "s:PalletTown_PlayersHouse_1F_Text_MovieOnTVGirlOnBrickRoad",
+    "file": "data/event_scripts.s",
+    "en_len": 103,
+    "en": "There's a movie on TV.\\nA girl with her hair in pigtails is\\lwalking up a brick road.\\p…I better go, too.",
+    "pt_br": "Há um filme passando na TV.\\nUma garota de trancinhas caminha\\lpor uma estrada de tijolos.\\p…Melhor eu ir andando também.",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "s:PalletTown_PlayersHouse_1F_Text_OopsWrongSide",
+    "file": "data/event_scripts.s",
+    "en_len": 18,
+    "en": "Oops, wrong side…",
+    "pt_br": "Ops, lado errado…",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "s:PalletTown_PlayersHouse_2F_Text_PlayedWithNES",
+    "file": "data/event_scripts.s",
+    "en_len": 48,
+    "en": "{PLAYER} played with the NES.\\p…Okay!\\nIt's time to go!",
+    "pt_br": "{PLAYER} jogou um pouco de NES.\\p…Certo!\\nEstá na hora de partir!",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "s:PalletTown_PlayersHouse_2F_Text_PressLRForHelp",
+    "file": "data/event_scripts.s",
+    "en_len": 81,
+    "en": "It's a posted notice…\\pIf you're confused, ask for HELP!\\nPress the L or R Button!",
+    "pt_br": "É um aviso na parede…\\pSe tiver dúvidas, peça AJUDA!\\nAperte o botão L ou R!",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "s:PalletTown_RivalsHouse_Text_HiBrothersAtLab",
+    "file": "data/event_scripts.s",
+    "en_len": 56,
+    "en": "DAISY: Hi, {PLAYER}!\\pMy brother, {RIVAL}, is out at\\nGrandpa's LAB.",
+    "pt_br": "DAISY: Oi, {PLAYER}!\\pMeu irmão, {RIVAL}, foi ao\\nlaboratório do vovô.",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "s:PalletTown_RivalsHouse_Text_HeardYouBattledRival",
+    "file": "data/event_scripts.s",
+    "en_len": 70,
+    "en": "DAISY: {PLAYER}, I heard you had\\na battle against {RIVAL}.\\pI wish I'd seen that!",
+    "pt_br": "DAISY: {PLAYER}, soube que você\\nbatalhou contra o {RIVAL}!\\pQueria muito ter assistido!",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "s:PalletTown_ProfessorOaksLab_Text_RivalGrampsIsntAround",
+    "file": "data/event_scripts.s",
+    "en_len": 45,
+    "en": "{RIVAL}: What, it's only {PLAYER}?\\nGramps isn't around.",
+    "pt_br": "{RIVAL}: O quê, é só você, {PLAYER}?\\nO vovô não está aqui.",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "s:PalletTown_ProfessorOaksLab_Text_RivalFedUpWithWaiting",
+    "file": "data/event_scripts.s",
+    "en_len": 37,
+    "en": "{RIVAL}: Gramps!\\nI'm fed up with waiting!",
+    "pt_br": "{RIVAL}: Vovô!\\nCansei de esperar!",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "s:PalletTown_ProfessorOaksLab_Text_OakThreeMonsChooseOne",
+    "file": "data/event_scripts.s",
+    "en_len": 302,
+    "en": "OAK: {RIVAL}?\\nLet me think…\\pOh, that's right, I told you to\\ncome! Just wait!\\pHere, {PLAYER}.\\pThere are three POKéMON here.\\pHaha!\\pThe POKéMON are held inside\\nthese POKé BALLS.\\pWhen I was young, I was a serious\\nPOKéMON TRAINER.\\pBut now, in my old age, I have\\nonly these three left.\\pYou can have one.\\nGo on, choose!",
+    "pt_br": "CARVALHO: {RIVAL}?\\nDeixe-me pensar…\\pAh, é verdade, eu pedi para você\\nvir! Espere só um momento!\\pAqui, {PLAYER}.\\pExistem três POKÉMON sobre a mesa.\\pHaha!\\pOs POKÉMON estão dentro destas\\nPOKÉ BOLAS.\\pQuando eu era jovem, fui um grande\\nTREINADOR POKÉMON.\\pMas agora, na minha idade, só me\\nrestam estes três.\\pVocê pode ficar com um.\\nVá em frente, escolha!",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "s:PalletTown_ProfessorOaksLab_Text_RivalNoFairWhatAboutMe",
+    "file": "data/event_scripts.s",
+    "en_len": 41,
+    "en": "{RIVAL}: Hey! Gramps! No fair!\\nWhat about me?",
+    "pt_br": "{RIVAL}: Ei! Vovô! Que injusto!\\nE quanto a mim?",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "s:PalletTown_ProfessorOaksLab_Text_OakBePatientRival",
+    "file": "data/event_scripts.s",
+    "en_len": 44,
+    "en": "OAK: Be patient, {RIVAL}.\\nYou can have one, too!",
+    "pt_br": "CARVALHO: Tenha paciência, {RIVAL}.\\nVocê também vai ganhar um!",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "s:PalletTown_ProfessorOaksLab_Text_OakWhichOneWillYouChoose",
+    "file": "data/event_scripts.s",
+    "en_len": 97,
+    "en": "OAK: Now, {PLAYER}.\\pInside those three POKé BALLS are\\nPOKéMON.\\pWhich one will you choose for\\nyourself?",
+    "pt_br": "CARVALHO: Agora, {PLAYER}.\\pDentro destas três POKÉ BOLAS\\nestão os POKÉMON.\\pQual deles você vai escolher?",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "s:PalletTown_ProfessorOaksLab_Text_OakHeyDontGoAwayYet",
+    "file": "data/event_scripts.s",
+    "en_len": 29,
+    "en": "OAK: Hey!\\nDon't go away yet!",
+    "pt_br": "CARVALHO: Ei!\\nNão vá embora ainda!",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "s:PalletTown_ProfessorOaksLab_Text_OakChoosingCharmander",
+    "file": "data/event_scripts.s",
+    "en_len": 115,
+    "en": "Ah! CHARMANDER is your choice.\\nYou should raise it patiently.\\pSo, {PLAYER}, you're claiming the\\nFIRE POKéMON CHARMANDER?",
+    "pt_br": "Ah! CHARMANDER é a sua escolha.\\nCrie-o com bastante paciência.\\pEntão, {PLAYER}, vai escolher o\\nPOKÉMON de FOGO CHARMANDER?",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "s:PalletTown_ProfessorOaksLab_Text_OakChoosingSquirtle",
+    "file": "data/event_scripts.s",
+    "en_len": 107,
+    "en": "Hm! SQUIRTLE is your choice.\\nIt's one worth raising.\\pSo, {PLAYER}, you've decided on the\\nWATER POKéMON SQUIRTLE?",
+    "pt_br": "Hum! SQUIRTLE é a sua escolha.\\nVale muito a pena criá-lo.\\pEntão, {PLAYER}, decidiu escolher o\\nPOKÉMON de ÁGUA SQUIRTLE?",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "s:PalletTown_ProfessorOaksLab_Text_OakChoosingBulbasaur",
+    "file": "data/event_scripts.s",
+    "en_len": 115,
+    "en": "I see! BULBASAUR is your choice.\\nIt's very easy to raise.\\pSo, {PLAYER}, you want to go with\\nthe GRASS POKéMON BULBASAUR?",
+    "pt_br": "Entendo! BULBASAUR é a sua escolha.\\nEle é muito fácil de criar.\\pEntão, {PLAYER}, quer ficar com o\\nPOKÉMON de GRAMA BULBASAUR?",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "s:PalletTown_ProfessorOaksLab_Text_OakThisMonIsEnergetic",
+    "file": "data/event_scripts.s",
+    "en_len": 40,
+    "en": "This POKéMON is really quite\\nenergetic!",
+    "pt_br": "Este POKÉMON é realmente muito\\ncheio de energia!",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "s:PalletTown_ProfessorOaksLab_Text_ReceivedMonFromOak",
+    "file": "data/event_scripts.s",
+    "en_len": 35,
+    "en": "{PLAYER} received the {STR_VAR_1}\\nfrom PROF. OAK!",
+    "pt_br": "{PLAYER} recebeu {STR_VAR_1}\\ndo PROF. CARVALHO!",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "s:PalletTown_ProfessorOaksLab_Text_RivalIllTakeThisOneThen",
+    "file": "data/event_scripts.s",
+    "en_len": 30,
+    "en": "{RIVAL}: I'll take this one, then!",
+    "pt_br": "{RIVAL}: Então eu fico com este!",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "s:PalletTown_ProfessorOaksLab_Text_RivalReceivedMonFromOak",
+    "file": "data/event_scripts.s",
+    "en_len": 35,
+    "en": "{RIVAL} received the {STR_VAR_1}\\nfrom PROF. OAK!",
+    "pt_br": "{RIVAL} recebeu {STR_VAR_1}\\ndo PROF. CARVALHO!",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "s:PalletTown_ProfessorOaksLab_Text_RivalMyMonLooksTougher",
+    "file": "data/event_scripts.s",
+    "en_len": 47,
+    "en": "{RIVAL}: My POKéMON looks a lot\\ntougher than yours.",
+    "pt_br": "{RIVAL}: Meu POKÉMON parece muito\\nmais forte que o seu.",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "s:PalletTown_ProfessorOaksLab_Text_RivalLetsCheckOutMons",
+    "file": "data/event_scripts.s",
+    "en_len": 70,
+    "en": "{RIVAL}: Wait, {PLAYER}!\\nLet's check out our POKéMON!\\pCome on, I'll take you on!",
+    "pt_br": "{RIVAL}: Espere, {PLAYER}!\\nVamos testar nossos POKÉMON!\\pVenha, eu desafio você!",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "s:PalletTown_ProfessorOaksLab_Text_RivalDefeat",
+    "file": "data/event_scripts.s",
+    "en_len": 48,
+    "en": "WHAT?\\nUnbelievable!\\lI picked the wrong POKéMON!",
+    "pt_br": "O QUÊ?!\\nInacreditável!\\lEu escolhi o POKÉMON errado!",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "s:PalletTown_ProfessorOaksLab_Text_RivalGoToughenMyMon",
+    "file": "data/event_scripts.s",
+    "en_len": 85,
+    "en": "{RIVAL}: Okay! I'll make my\\nPOKéMON battle to toughen it up!\\p{PLAYER}! Gramps!\\nSmell you later!",
+    "pt_br": "{RIVAL}: Tudo bem! Vou fazer meu\\nPOKÉMON batalhar para ficar forte!\\p{PLAYER}! Vovô!\\nAté mais ver!",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "s:PalletTown_ProfessorOaksLab_Text_OakCanReachNextTownWithMon",
+    "file": "data/event_scripts.s",
+    "en_len": 125,
+    "en": "OAK: If a wild POKéMON appears,\\nyour POKéMON can battle it.\\pWith it at your side, you should be\\nable to reach the next town.",
+    "pt_br": "CARVALHO: Se um POKÉMON selvagem\\naparecer, o seu pode enfrentá-lo.\\pCom ele ao seu lado, você conseguirá\\nchegar à próxima cidade.",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "s:PalletTown_ProfessorOaksLab_Text_OakBattleMonForItToGrow",
+    "file": "data/event_scripts.s",
+    "en_len": 88,
+    "en": "OAK: {PLAYER}, raise your young\\nPOKéMON by making it battle.\\pIt has to battle for it to grow.",
+    "pt_br": "CARVALHO: {PLAYER}, fortaleça seu\\nPOKÉMON participando de batalhas.\\pEle precisa batalhar para crescer.",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "s:PalletTown_ProfessorOaksLab_Text_PressStartToOpenMenu",
+    "file": "data/event_scripts.s",
+    "en_len": 30,
+    "en": "Press START to open the MENU!",
+    "pt_br": "Aperte START para abrir o MENU!",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "s:PalletTown_ProfessorOaksLab_Text_SaveOptionInMenu",
+    "file": "data/event_scripts.s",
+    "en_len": 50,
+    "en": "The SAVE option is on the MENU.\\nUse it regularly.",
+    "pt_br": "A opção SALVAR fica no MENU.\\nUse-a regularmente.",
+    "source": "tier1_handcrafted"
+  },
+  {
+    "key": "s:PalletTown_ProfessorOaksLab_Text_AllMonTypesHaveStrongAndWeakPoints",
+    "file": "data/event_scripts.s",
+    "en_len": 62,
+    "en": "All POKéMON types have strong and\\nweak points against others.",
+    "pt_br": "Todos os tipos de POKÉMON têm\\npontos fortes e pontos fracos.",
+    "source": "tier1_handcrafted"
+  }
+]
