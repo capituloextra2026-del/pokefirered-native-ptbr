@@ -21,17 +21,23 @@
 #include "global.h"
 #include "battle.h"
 #include "event_data.h"
+#include "field_player_avatar.h"
 #include "fieldmap.h"
+#include "item.h"
 #include "main.h"
 #include "metatile_behavior.h"
 #include "money.h"
 #include "overworld.h"
+#include "pokedex.h"
 #include "pokemon.h"
 #include "save.h"
 extern u32 gSaveCounter;
 #include "script.h"
+#include "constants/battle.h"
 #include "constants/event_objects.h"
 #include "constants/flags.h"
+#include "constants/items.h"
+#include "constants/pokemon.h"
 
 enum {
     CMD_STEP      = 1,
@@ -52,8 +58,15 @@ typedef struct {
 typedef struct {
     int16_t x;
     int16_t y;
-    uint8_t kind; /* 0=none, 1=NPC/person, 2=item_ball */
+    uint8_t kind; /* 0=none, 1=NPC/person, 2=item_ball, 3=door/warp */
 } AgentEntity;
+
+typedef struct {
+    uint16_t move_id;
+    uint8_t  pp;
+    uint8_t  power;
+    uint8_t  type;
+} AgentMove;
 
 typedef struct {
     uint32_t frame;
@@ -78,9 +91,77 @@ typedef struct {
     uint8_t  entity_count;
     AgentEntity entities[16];
     uint8_t  adj_tiles[4]; /* 0=UP, 1=DOWN, 2=LEFT, 3=RIGHT: 0=livre,1=parede,2=porta/warp,3=mato,4=agua,5=pulo,6=npc,7=item */
+    /* --- v2 expansion (+167 bytes) --- */
+    uint16_t map_width;
+    uint16_t map_height;
+    uint8_t  map_conn_mask;       /* bit0=N, bit1=S, bit2=W, bit3=E */
+    uint8_t  player_elevation;
+    uint8_t  local_grid[11 * 11]; /* egocentric [-5..+5]x[-5..+5] */
+    uint8_t  battle_flags;        /* bit0=trainer, bit1=double, bit2=safari, bit3=legendary */
+    uint8_t  battle_action_cursor;
+    uint8_t  battle_move_cursor;
+    uint8_t  active_party_idx;
+    uint8_t  player_type1;
+    uint8_t  player_type2;
+    uint8_t  enemy_type1;
+    uint8_t  enemy_type2;
+    uint8_t  player_status;       /* bit0=SLP,1=PSN,2=BRN,3=FRZ,4=PAR,5=TOX */
+    uint8_t  enemy_status;
+    AgentMove active_moves[4];
+    uint8_t  pokeballs_count;
+    uint8_t  potions_count;
+    uint8_t  status_heals_count;
+    uint8_t  key_items_mask;
+    uint8_t  hm_mask;
+    uint8_t  party_status_mask;
+    uint16_t dex_seen;
+    uint16_t dex_caught;
     uint8_t  screen_gray[120 * 80];
 } AgentObs;
 #pragma pack(pop)
+
+static uint8_t pack_status1(u32 st) {
+    uint8_t m = 0;
+    if (st & STATUS1_SLEEP)        m |= (1u << 0);
+    if (st & STATUS1_POISON)       m |= (1u << 1);
+    if (st & STATUS1_BURN)         m |= (1u << 2);
+    if (st & STATUS1_FREEZE)       m |= (1u << 3);
+    if (st & STATUS1_PARALYSIS)    m |= (1u << 4);
+    if (st & STATUS1_TOXIC_POISON) m |= (1u << 5);
+    return m;
+}
+
+static uint8_t clamp_u8(u32 v) {
+    return v > 255u ? 255u : (uint8_t)v;
+}
+
+static uint8_t classify_tile(int tx, int ty, const AgentEntity *ents, uint8_t ec) {
+    for (uint8_t j = 0; j < ec; j++) {
+        if (ents[j].x == tx && ents[j].y == ty) {
+            if (ents[j].kind == 2) return 7;
+            if (ents[j].kind == 3) return 2;
+            return 6;
+        }
+    }
+    u8 beh = (u8)MapGridGetMetatileBehaviorAt((s16)(tx + 7), (s16)(ty + 7));
+    if (MetatileBehavior_IsWarpDoor(beh) || MetatileBehavior_IsWarpDoor_2(beh) || MetatileBehavior_IsWarpPad(beh)) {
+        return 2;
+    }
+    if (MetatileBehavior_IsTallGrass(beh)) {
+        return 3;
+    }
+    if (MetatileBehavior_IsSurfable(beh)) {
+        return 4;
+    }
+    if (MetatileBehavior_IsJumpEast(beh) || MetatileBehavior_IsJumpWest(beh)
+        || MetatileBehavior_IsJumpNorth(beh) || MetatileBehavior_IsJumpSouth(beh)) {
+        return 5;
+    }
+    if (MapGridGetCollisionAt(tx + 7, ty + 7)) {
+        return 1;
+    }
+    return 0;
+}
 
 static bool     s_enabled;
 static bool     s_started;
@@ -139,6 +220,10 @@ static void write_obs(uint64_t frame, const uint32_t *argb, uint8_t want_rgb) {
         obs.y = (int16_t)gSaveBlock1Ptr->pos.y;
         obs.money = GetMoney(&gSaveBlock1Ptr->money);
     }
+    if (gMain.callback1 == CB1_Overworld) {
+        obs.facing = (uint8_t)GetPlayerFacingDirection();
+        obs.player_elevation = (uint8_t)PlayerGetElevation();
+    }
     obs.in_battle = (gMain.inBattle != 0) ? 1 : 0;
     obs.dialog_active = ScriptContext_IsEnabled() ? 1 : 0;
     obs.menu_state = (uint8_t)(gSaveCounter & 0xFFu); /* contador real de saves in-game */
@@ -153,12 +238,34 @@ static void write_obs(uint64_t frame, const uint32_t *argb, uint8_t want_rgb) {
     obs.badges = badges;
 
     uint64_t fb = 0;
-    if (FlagGet(FLAG_SYS_POKEMON_GET)) fb |= (1ull << 0);
-    if (FlagGet(FLAG_SYS_POKEDEX_GET)) fb |= (1ull << 1);
-    if (FlagGet(FLAG_SYS_B_DASH))      fb |= (1ull << 2);
+    if (FlagGet(FLAG_SYS_POKEMON_GET))                       fb |= (1ull << 0);
+    if (FlagGet(FLAG_SYS_POKEDEX_GET))                       fb |= (1ull << 1);
+    if (FlagGet(FLAG_SYS_B_DASH))                            fb |= (1ull << 2);
+    if (FlagGet(FLAG_VISITED_OAKS_LAB))                      fb |= (1ull << 3);
+    if (FlagGet(FLAG_BEAT_RIVAL_IN_OAKS_LAB))                fb |= (1ull << 4);
+    if (FlagGet(FLAG_GOT_POTION_ON_ROUTE_1))                 fb |= (1ull << 5);
+    if (FlagGet(FLAG_GOT_POKEBALLS_FROM_OAK_AFTER_22_RIVAL)) fb |= (1ull << 6);
+    if (FlagGet(FLAG_GOT_TM39_FROM_BROCK))                   fb |= (1ull << 7);
+    if (FlagGet(FLAG_GOT_FOSSIL_FROM_MT_MOON))               fb |= (1ull << 8);
+    if (FlagGet(FLAG_HELPED_BILL_IN_SEA_COTTAGE))            fb |= (1ull << 9);
+    if (FlagGet(FLAG_GOT_SS_TICKET))                         fb |= (1ull << 10);
+    if (FlagGet(FLAG_GOT_HM01))                              fb |= (1ull << 11);
+    if (FlagGet(FLAG_GOT_HM02))                              fb |= (1ull << 12);
+    if (FlagGet(FLAG_GOT_HM03))                              fb |= (1ull << 13);
+    if (FlagGet(FLAG_GOT_HM04))                              fb |= (1ull << 14);
+    if (FlagGet(FLAG_GOT_HM05))                              fb |= (1ull << 15);
+    if (FlagGet(FLAG_GOT_BICYCLE))                           fb |= (1ull << 16);
+    if (FlagGet(FLAG_OPENED_ROCKET_HIDEOUT))                 fb |= (1ull << 17);
+    if (FlagGet(FLAG_RESCUED_MR_FUJI))                       fb |= (1ull << 18);
+    if (FlagGet(FLAG_GOT_POKE_FLUTE))                        fb |= (1ull << 19);
+    if (FlagGet(FLAG_WOKE_UP_ROUTE_12_SNORLAX))              fb |= (1ull << 20);
+    if (FlagGet(FLAG_GOT_MASTER_BALL_FROM_SILPH))            fb |= (1ull << 21);
+    if (FlagGet(FLAG_GOT_EXP_SHARE_FROM_OAKS_AIDE))          fb |= (1ull << 22);
+    if (FlagGet(FLAG_GOT_OLD_ROD))                           fb |= (1ull << 23);
     obs.flags_bitmap = fb;
 
     uint8_t pcount = 0;
+    uint8_t pstat_mask = 0;
     for (int i = 0; i < PARTY_SIZE; i++) {
         u16 sp = GetMonData(&gPlayerParty[i], MON_DATA_SPECIES);
         if (sp == 0) {
@@ -169,15 +276,95 @@ static void write_obs(uint64_t frame, const uint32_t *argb, uint8_t want_rgb) {
         obs.party[i].hp = (uint16_t)GetMonData(&gPlayerParty[i], MON_DATA_HP);
         obs.party[i].max_hp = (uint16_t)GetMonData(&gPlayerParty[i], MON_DATA_MAX_HP);
         obs.party[i].exp = (uint32_t)GetMonData(&gPlayerParty[i], MON_DATA_EXP);
+        if (GetMonData(&gPlayerParty[i], MON_DATA_STATUS) != 0) {
+            pstat_mask |= (uint8_t)(1u << i);
+        }
         pcount++;
     }
     obs.party_count = pcount;
+    obs.party_status_mask = pstat_mask;
 
     if (obs.in_battle) {
         obs.enemy_species = (uint16_t)GetMonData(&gEnemyParty[0], MON_DATA_SPECIES);
         obs.enemy_level = (uint8_t)GetMonData(&gEnemyParty[0], MON_DATA_LEVEL);
         obs.enemy_hp = (uint16_t)GetMonData(&gEnemyParty[0], MON_DATA_HP);
         obs.enemy_max_hp = (uint16_t)GetMonData(&gEnemyParty[0], MON_DATA_MAX_HP);
+
+        uint8_t bf = 0;
+        if (gBattleTypeFlags & BATTLE_TYPE_TRAINER)                            bf |= (1u << 0);
+        if (gBattleTypeFlags & BATTLE_TYPE_DOUBLE)                             bf |= (1u << 1);
+        if (gBattleTypeFlags & BATTLE_TYPE_SAFARI)                             bf |= (1u << 2);
+        if (gBattleTypeFlags & (BATTLE_TYPE_LEGENDARY | BATTLE_TYPE_LEGENDARY_FRLG)) bf |= (1u << 3);
+        obs.battle_flags = bf;
+        obs.battle_action_cursor = gActionSelectionCursor[0];
+        obs.battle_move_cursor = gMoveSelectionCursor[0];
+        obs.active_party_idx = (uint8_t)(gBattlerPartyIndexes[0] < PARTY_SIZE ? gBattlerPartyIndexes[0] : 0);
+        obs.player_type1 = gBattleMons[0].type1;
+        obs.player_type2 = gBattleMons[0].type2;
+        obs.enemy_type1 = gBattleMons[1].type1;
+        obs.enemy_type2 = gBattleMons[1].type2;
+        obs.player_status = pack_status1(gBattleMons[0].status1);
+        obs.enemy_status = pack_status1(gBattleMons[1].status1);
+        for (int m = 0; m < MAX_MON_MOVES; m++) {
+            u16 mid = gBattleMons[0].moves[m];
+            obs.active_moves[m].move_id = mid;
+            obs.active_moves[m].pp = gBattleMons[0].pp[m];
+            obs.active_moves[m].power = mid ? gBattleMoves[mid].power : 0;
+            obs.active_moves[m].type = mid ? gBattleMoves[mid].type : TYPE_NONE;
+        }
+    } else if (pcount > 0) {
+        u16 sp0 = obs.party[0].species;
+        obs.player_type1 = gSpeciesInfo[sp0].types[0];
+        obs.player_type2 = gSpeciesInfo[sp0].types[1];
+        obs.player_status = pack_status1(GetMonData(&gPlayerParty[0], MON_DATA_STATUS));
+        for (int m = 0; m < MAX_MON_MOVES; m++) {
+            u16 mid = (u16)GetMonData(&gPlayerParty[0], (s32)(MON_DATA_MOVE1 + m));
+            obs.active_moves[m].move_id = mid;
+            obs.active_moves[m].pp = (uint8_t)GetMonData(&gPlayerParty[0], (s32)(MON_DATA_PP1 + m));
+            obs.active_moves[m].power = mid ? gBattleMoves[mid].power : 0;
+            obs.active_moves[m].type = mid ? gBattleMoves[mid].type : TYPE_NONE;
+        }
+    }
+
+    if (gSaveBlock1Ptr != NULL && gSaveBlock2Ptr != NULL) {
+        u32 balls = BagGetQuantityByItemId(ITEM_POKE_BALL)
+                  + BagGetQuantityByItemId(ITEM_GREAT_BALL)
+                  + BagGetQuantityByItemId(ITEM_ULTRA_BALL)
+                  + BagGetQuantityByItemId(ITEM_MASTER_BALL);
+        u32 pots = BagGetQuantityByItemId(ITEM_POTION)
+                 + BagGetQuantityByItemId(ITEM_SUPER_POTION)
+                 + BagGetQuantityByItemId(ITEM_HYPER_POTION)
+                 + BagGetQuantityByItemId(ITEM_MAX_POTION)
+                 + BagGetQuantityByItemId(ITEM_FULL_RESTORE);
+        u32 heals = BagGetQuantityByItemId(ITEM_ANTIDOTE)
+                  + BagGetQuantityByItemId(ITEM_PARALYZE_HEAL)
+                  + BagGetQuantityByItemId(ITEM_AWAKENING)
+                  + BagGetQuantityByItemId(ITEM_BURN_HEAL)
+                  + BagGetQuantityByItemId(ITEM_FULL_HEAL);
+        obs.pokeballs_count = clamp_u8(balls);
+        obs.potions_count = clamp_u8(pots);
+        obs.status_heals_count = clamp_u8(heals);
+
+        uint8_t km = 0;
+        if (CheckBagHasItem(ITEM_OAKS_PARCEL, 1)) km |= (1u << 0);
+        if (CheckBagHasItem(ITEM_TOWN_MAP, 1))    km |= (1u << 1);
+        if (CheckBagHasItem(ITEM_BICYCLE, 1))     km |= (1u << 2);
+        if (CheckBagHasItem(ITEM_POKE_FLUTE, 1))  km |= (1u << 3);
+        if (CheckBagHasItem(ITEM_SILPH_SCOPE, 1)) km |= (1u << 4);
+        if (FlagGet(FLAG_GOT_SS_TICKET))          km |= (1u << 5);
+        if (CheckBagHasItem(ITEM_CARD_KEY, 1))    km |= (1u << 6);
+        if (CheckBagHasItem(ITEM_GOLD_TEETH, 1))  km |= (1u << 7);
+        obs.key_items_mask = km;
+
+        uint8_t hm = 0;
+        for (int h = 0; h < 6; h++) {
+            if (CheckBagHasItem((u16)(ITEM_HM01 + h), 1)) {
+                hm |= (uint8_t)(1u << h);
+            }
+        }
+        obs.hm_mask = hm;
+        obs.dex_seen = (uint16_t)GetNationalPokedexCount(FLAG_GET_SEEN);
+        obs.dex_caught = (uint16_t)GetNationalPokedexCount(FLAG_GET_CAUGHT);
     }
 
     uint8_t ec = 0;
@@ -203,35 +390,30 @@ static void write_obs(uint64_t frame, const uint32_t *argb, uint8_t want_rgb) {
     obs.entity_count = ec;
 
     if (gSaveBlock1Ptr != NULL && !obs.in_battle && gMain.callback1 == CB1_Overworld) {
-        static const int kDx[4] = { 0, 0, -1, 1 };
-        static const int kDy[4] = { -1, 1, 0, 0 };
-        for (int d = 0; d < 4; d++) {
-            int tx = (int)obs.x + kDx[d];
-            int ty = (int)obs.y + kDy[d];
-            uint8_t code = 0;
-            for (uint8_t j = 0; j < ec; j++) {
-                if (obs.entities[j].x == tx && obs.entities[j].y == ty) {
-                    code = (obs.entities[j].kind == 2) ? 7 : 6;
-                    break;
-                }
-            }
-            if (code == 0) {
-                u8 beh = (u8)MapGridGetMetatileBehaviorAt((s16)(tx + 7), (s16)(ty + 7));
-                if (MetatileBehavior_IsWarpDoor(beh) || MetatileBehavior_IsWarpDoor_2(beh) || MetatileBehavior_IsWarpPad(beh)) {
-                    code = 2;
-                } else if (MetatileBehavior_IsTallGrass(beh)) {
-                    code = 3;
-                } else if (MetatileBehavior_IsSurfable(beh)) {
-                    code = 4;
-                } else if (MetatileBehavior_IsJumpEast(beh) || MetatileBehavior_IsJumpWest(beh)
-                           || MetatileBehavior_IsJumpNorth(beh) || MetatileBehavior_IsJumpSouth(beh)) {
-                    code = 5;
-                } else if (MapGridGetCollisionAt(tx + 7, ty + 7)) {
-                    code = 1;
-                }
-            }
-            obs.adj_tiles[d] = code;
+        if (gMapHeader.mapLayout != NULL) {
+            obs.map_width = (uint16_t)gMapHeader.mapLayout->width;
+            obs.map_height = (uint16_t)gMapHeader.mapLayout->height;
         }
+        if (gMapHeader.connections != NULL && gMapHeader.connections->connections != NULL) {
+            uint8_t cm = 0;
+            for (s32 c = 0; c < gMapHeader.connections->count; c++) {
+                u8 dir = gMapHeader.connections->connections[c].direction;
+                if (dir == CONNECTION_NORTH)      cm |= (1u << 0);
+                else if (dir == CONNECTION_SOUTH) cm |= (1u << 1);
+                else if (dir == CONNECTION_WEST)  cm |= (1u << 2);
+                else if (dir == CONNECTION_EAST)  cm |= (1u << 3);
+            }
+            obs.map_conn_mask = cm;
+        }
+        for (int dy = -5; dy <= 5; dy++) {
+            for (int dx = -5; dx <= 5; dx++) {
+                obs.local_grid[(dy + 5) * 11 + (dx + 5)] = classify_tile((int)obs.x + dx, (int)obs.y + dy, obs.entities, ec);
+            }
+        }
+        obs.adj_tiles[0] = obs.local_grid[4 * 11 + 5]; /* UP    */
+        obs.adj_tiles[1] = obs.local_grid[6 * 11 + 5]; /* DOWN  */
+        obs.adj_tiles[2] = obs.local_grid[5 * 11 + 4]; /* LEFT  */
+        obs.adj_tiles[3] = obs.local_grid[5 * 11 + 6]; /* RIGHT */
     }
 
     if (argb) {
