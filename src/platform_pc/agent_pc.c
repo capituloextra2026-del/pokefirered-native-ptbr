@@ -189,7 +189,7 @@ static void write_obs(uint64_t frame, const uint32_t *argb, uint8_t want_rgb) {
     }
     obs.entity_count = ec;
 
-    if (gSaveBlock1Ptr != NULL && !obs.in_battle) {
+    if (gSaveBlock1Ptr != NULL && !obs.in_battle && gMain.callback1 == CB1_Overworld) {
         static const int kDx[4] = { 0, 0, -1, 1 };
         static const int kDy[4] = { -1, 1, 0, 0 };
         for (int d = 0; d < 4; d++) {
