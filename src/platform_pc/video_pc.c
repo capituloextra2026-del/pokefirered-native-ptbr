@@ -7,6 +7,7 @@
  * PFR_HEADLESS=1: no window (tests). PFR_SCALE=n: window size.
  */
 #include "pc_hal.h"
+#include "savestate_pc.h"
 
 #include "hw_pc.h"
 #include "platform_pc.h"
@@ -59,12 +60,30 @@ static SDL_Renderer *s_ren;
 static SDL_Texture *s_tex;
 static SDL_GameController *s_pad;
 static bool s_headless, s_quit;
+static bool s_fast_forward;
+static uint32_t s_status_until;
 static uint16_t (*s_override)(uint64_t);
 static void (*s_frame_hook)(uint64_t, const uint32_t *);
 
 void pc_input_set_override(uint16_t (*fn)(uint64_t)) { s_override = fn; }
 void pc_video_set_frame_hook(void (*fn)(uint64_t, const uint32_t *)) { s_frame_hook = fn; }
 bool pc_quit_requested(void) { return s_quit; }
+bool pc_fast_forward_active(void) { return s_fast_forward; }
+
+void pc_video_set_status(const char *msg, uint32_t duration_ms) {
+    if (s_headless || !s_win) {
+        return;
+    }
+    if (msg && *msg) {
+        char title[256];
+        snprintf(title, sizeof title, "%s  %s", PC_GAME_TITLE, msg);
+        SDL_SetWindowTitle(s_win, title);
+        s_status_until = SDL_GetTicks() + duration_ms;
+    } else {
+        SDL_SetWindowTitle(s_win, PC_GAME_TITLE);
+        s_status_until = 0;
+    }
+}
 
 bool pc_video_init(void) {
     const char *h = getenv("PFR_HEADLESS");
@@ -173,6 +192,13 @@ uint16_t pc_input_poll(void) {
                     (e.key.keysym.sym == SDLK_RETURN && (e.key.keysym.mod & KMOD_ALT))) {
                     bool fs = SDL_GetWindowFlags(s_win) & SDL_WINDOW_FULLSCREEN_DESKTOP;
                     SDL_SetWindowFullscreen(s_win, fs ? 0 : SDL_WINDOW_FULLSCREEN_DESKTOP);
+                } else if (!e.key.repeat) {
+                    if (e.key.keysym.sym == SDLK_F5) pc_savestate_request_save_slot();
+                    else if (e.key.keysym.sym == SDLK_F8) pc_savestate_request_load_slot();
+                    else if (e.key.keysym.sym == SDLK_F6) pc_savestate_cycle_slot(-1);
+                    else if (e.key.keysym.sym == SDLK_F7) pc_savestate_cycle_slot(+1);
+                    else if (e.key.keysym.sym == SDLK_F9) pc_savestate_request_screenshot();
+                    else if (e.key.keysym.sym == SDLK_TAB) s_fast_forward = !s_fast_forward;
                 }
                 break;
             case SDL_CONTROLLERDEVICEADDED:

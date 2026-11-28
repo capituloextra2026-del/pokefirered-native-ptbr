@@ -116,6 +116,15 @@ const uint8_t *pc_flash_data(void) {
     return s_flash;
 }
 
+void pc_flash_load_state(const uint8_t *data, size_t size) {
+    load();
+    if (size > sizeof s_flash) {
+        size = sizeof s_flash;
+    }
+    memcpy(s_flash, data, size);
+    s_dirty = false;
+}
+
 /* ---- chip operations -------------------------------------------------------- */
 
 static u16 PcProgramFlashByte(u16 sectorNum, u32 offset, u8 data) {

@@ -20,12 +20,30 @@ extern "C" {
  * a store to plain memory cannot start a transfer on PC. Full 64-bit
  * pointers are kept; the registers still receive their (32-bit) values for
  * code that reads them back. control = DMAxCNT_H << 16 | count. */
+typedef struct {
+    uint32_t armed;
+    uint16_t cnt;
+    uint16_t pad;
+    uint32_t count;
+    uint32_t pad2;
+    uint64_t src;
+    uint64_t dest;
+    uint64_t dest_reload;
+} PcDmaChannelState;
+
 void pc_dma_set(int ch, const volatile void *src, volatile void *dest, uint32_t control);
 void pc_dma_stop(int ch);
 void pc_dma_on_hblank(void);   /* visible lines only */
 void pc_dma_on_vblank(void);
+void pc_dma_save_state(PcDmaChannelState out[4]);
+void pc_dma_load_state(const PcDmaChannelState in[4]);
 
 /* ---- interrupts and frame timing (irq_pc.c) ------------------------------ */
+typedef struct {
+    int32_t line;
+    int32_t reserved;
+} PcIrqState;
+
 typedef void (*PcIntrFunc)(void);
 /* Table in the game's order (gIntrTableTemplate: VCount, Serial, Timer3,
  * HBlank, VBlank, Timer0-2, DMA0-3, Keypad, GamePak), as IntrMain uses it. */
@@ -38,6 +56,11 @@ void pc_irq_raise(uint16_t flag);
  * This is what WaitForVBlank()/VBlankIntrWait() do on PC. */
 void pc_wait_vblank(void);
 uint64_t pc_frame_count(void);
+/* Hook called at the safe top-level frame boundary (end of pc_wait_vblank). */
+void pc_irq_set_boundary_hook(void (*fn)(uint64_t frame, const uint32_t *argb));
+void pc_irq_set_skip_render(bool skip);
+void pc_irq_save_state(PcIrqState *out);
+void pc_irq_load_state(const PcIrqState *in);
 /* One scanline of time passes (rendering, IRQs, DMA). For game loops that
  * busy-wait on a register the hardware changes by itself (REG_VCOUNT...). */
 void pc_advance_line(void);
@@ -47,8 +70,29 @@ void pc_advance_line(void);
 uint16_t pc_vcount_for_game_code(void);
 
 /* ---- timers (timer_pc.c) -------------------------------------------------- */
+typedef struct {
+    uint32_t running;
+    uint16_t reload;
+    uint16_t published;
+    uint32_t counter;
+    uint32_t sub;
+} PcTimerState;
+
 void pc_timers_step(uint32_t cycles);
 void pc_timers_reset(void);
+void pc_timers_save_state(PcTimerState out[4]);
+void pc_timers_load_state(const PcTimerState in[4]);
+
+/* ---- GPU affine state (gpu_pc.c) ----------------------------------------- */
+typedef struct {
+    int32_t  refx[2];
+    int32_t  refy[2];
+    uint32_t rawx[2];
+    uint32_t rawy[2];
+} PcGpuState;
+
+void pc_gpu_save_state(PcGpuState *out);
+void pc_gpu_load_state(const PcGpuState *in);
 
 /* ---- video and input (video_pc.c) ---------------------------------------- */
 bool pc_video_init(void);          /* PFR_HEADLESS=1: no window */
@@ -57,6 +101,10 @@ void pc_video_present(const uint32_t *argb240x160);
 uint16_t pc_input_poll(void);
 bool pc_quit_requested(void);
 void pc_video_shutdown(void);
+/* Temporary status message appended to the window title (e.g. "[Slot 1 salvo!]"). */
+void pc_video_set_status(const char *msg, uint32_t duration_ms);
+/* True while the user holds Tab or has toggled fast-forward turbo mode. */
+bool pc_fast_forward_active(void);
 /* Test hook: when set, replaces keyboard/gamepad input for every frame. */
 void pc_input_set_override(uint16_t (*fn)(uint64_t frame));
 /* Test hook: called with every finished frame (240x160 ARGB). */
@@ -66,6 +114,9 @@ void pc_video_set_frame_hook(void (*fn)(uint64_t frame, const uint32_t *argb));
 /* Path of the 128 KiB flash image; default "save.bin" (env PFR_SAVE). */
 void pc_flash_set_path(const char *path);
 const uint8_t *pc_flash_data(void);
+/* Replaces the in-memory 128 KiB flash buffer (used by save state load;
+ * does not overwrite the .sav file on disk until the game saves). */
+void pc_flash_load_state(const uint8_t *data, size_t size);
 /* Writes pending changes to disk (called at each VBlank and at exit). */
 void pc_flash_flush(void);
 
@@ -90,10 +141,41 @@ int pc_lang_is_ptbr(void);
 void pc_rom_log(void);
 
 /* ---- sound output (audio_pc.c) -------------------------------------------- */
+typedef struct {
+    uint32_t on;
+    int32_t  volume;
+    int32_t  env_dir;
+    int32_t  env_period;
+    int32_t  env_timer;
+    int32_t  length;
+    double   phase;
+    int32_t  sweep_period;
+    int32_t  sweep_timer;
+    int32_t  sweep_shift;
+    int32_t  sweep_neg;
+    int32_t  shadow_freq;
+    uint16_t lfsr;
+    uint16_t pad;
+    double   noise_acc;
+} PcPsgChannelState;
+
+typedef struct {
+    PcPsgChannelState psg[4];
+    double   seq_acc;
+    int32_t  seq_step;
+    int32_t  prev_r;
+    int32_t  prev_l;
+    int32_t  pad;
+    double   out_acc;
+} PcAudioState;
+
 void pc_audio_init(void);   /* PFR_MUTE=1: no device; PFR_WAV=file.wav: record */
 /* One VBlank of DirectSound (FIFO A = right, FIFO B = left, n samples at the
  * engine rate) plus the PSG channels read from NR10-NR52. */
 void pc_audio_frame(const int8_t *right, const int8_t *left, int n);
+void pc_audio_save_state(PcAudioState *out);
+void pc_audio_load_state(const PcAudioState *in);
+void pc_audio_clear_queue(void);
 void pc_audio_shutdown(void);
 
 /* ---- crash reports and hang watchdog (crash_pc.c) ------------------------ */

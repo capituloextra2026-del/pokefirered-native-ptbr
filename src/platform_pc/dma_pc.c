@@ -129,3 +129,27 @@ static void run_timed(int timing) {
 
 void pc_dma_on_hblank(void) { run_timed(2); }
 void pc_dma_on_vblank(void) { run_timed(1); }
+
+void pc_dma_save_state(PcDmaChannelState out[4]) {
+    for (int i = 0; i < 4; i++) {
+        out[i].armed = s_ch[i].armed ? 1u : 0u;
+        out[i].cnt = s_ch[i].cnt;
+        out[i].pad = 0;
+        out[i].count = s_ch[i].count;
+        out[i].pad2 = 0;
+        out[i].src = (uint64_t)s_ch[i].src;
+        out[i].dest = (uint64_t)s_ch[i].dest;
+        out[i].dest_reload = (uint64_t)s_ch[i].dest_reload;
+    }
+}
+
+void pc_dma_load_state(const PcDmaChannelState in[4]) {
+    for (int i = 0; i < 4; i++) {
+        s_ch[i].armed = in[i].armed != 0;
+        s_ch[i].cnt = in[i].cnt;
+        s_ch[i].count = in[i].count;
+        s_ch[i].src = (uintptr_t)in[i].src;
+        s_ch[i].dest = (uintptr_t)in[i].dest;
+        s_ch[i].dest_reload = (uintptr_t)in[i].dest_reload;
+    }
+}

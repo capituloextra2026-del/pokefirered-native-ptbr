@@ -38,6 +38,29 @@ static int s_line;             /* next line to process */
 static uint64_t s_frames;
 static uint32_t s_frame[PC_GBA_WIDTH * PC_GBA_HEIGHT];
 static bool s_in_handler;
+static bool s_skip_render;
+static int s_skip_env = -1;
+static void (*s_boundary_hook)(uint64_t, const uint32_t *);
+
+void pc_irq_set_boundary_hook(void (*fn)(uint64_t, const uint32_t *)) {
+    s_boundary_hook = fn;
+}
+
+void pc_irq_set_skip_render(bool skip) {
+    s_skip_render = skip;
+    s_skip_env = skip ? 1 : 0;
+}
+
+void pc_irq_save_state(PcIrqState *out) {
+    out->line = s_line;
+    out->reserved = 0;
+}
+
+void pc_irq_load_state(const PcIrqState *in) {
+    if (in->line >= 0 && in->line < LINES_PER_FRAME) {
+        s_line = in->line;
+    }
+}
 
 /* IntrMain's priority order, as a table index for each IF bit. */
 static const struct { uint16_t flag; int index; } kOrder[] = {
@@ -112,7 +135,7 @@ static void pace(void) {
         const char *e = getenv("PFR_FAST");
         fast = e && *e && *e != '0';
     }
-    if (fast) {
+    if (fast || pc_fast_forward_active()) {
         return;
     }
     uint64_t freq = SDL_GetPerformanceFrequency();
@@ -141,10 +164,15 @@ static void do_line(int line) {
     if ((stat >> 8) == line && (stat & 0x20)) {
         pc_irq_raise(F_VCOUNT);
     }
+    if (s_skip_env < 0) {
+        const char *se = getenv("PFR_SKIP_RENDER");
+        s_skip_env = (se && *se && *se != '0') ? 1 : 0;
+        s_skip_render = s_skip_env != 0;
+    }
     if (line == 0) {
         pc_gpu_frame_start();
     }
-    if (line < PC_GBA_HEIGHT) {
+    if (line < PC_GBA_HEIGHT && !s_skip_render) {
         pc_gpu_render_line(line, s_frame + line * PC_GBA_WIDTH);
     }
     /* HBlank: DMA first (it stalls the CPU), then the IRQ. */
@@ -208,6 +236,9 @@ void pc_wait_vblank(void) {
      * such as SetGpuReg() relies on VCOUNT being in 161..225 then (it writes
      * registers directly instead of queueing them for the next VBlank). */
     step_line();
+    if (s_boundary_hook) {
+        s_boundary_hook(s_frames, s_frame);
+    }
 }
 
 void pc_advance_line(void) {

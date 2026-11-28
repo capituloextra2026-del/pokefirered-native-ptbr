@@ -392,6 +392,61 @@ void pc_audio_frame(const int8_t *right, const int8_t *left, int n) {
     }
 }
 
+void pc_audio_save_state(PcAudioState *out) {
+    memset(out, 0, sizeof *out);
+    for (int i = 0; i < 4; i++) {
+        out->psg[i].on = s_psg[i].on ? 1u : 0u;
+        out->psg[i].volume = s_psg[i].volume;
+        out->psg[i].env_dir = s_psg[i].env_dir;
+        out->psg[i].env_period = s_psg[i].env_period;
+        out->psg[i].env_timer = s_psg[i].env_timer;
+        out->psg[i].length = s_psg[i].length;
+        out->psg[i].phase = s_psg[i].phase;
+        out->psg[i].sweep_period = s_psg[i].sweep_period;
+        out->psg[i].sweep_timer = s_psg[i].sweep_timer;
+        out->psg[i].sweep_shift = s_psg[i].sweep_shift;
+        out->psg[i].sweep_neg = s_psg[i].sweep_neg;
+        out->psg[i].shadow_freq = s_psg[i].shadow_freq;
+        out->psg[i].lfsr = s_psg[i].lfsr;
+        out->psg[i].noise_acc = s_psg[i].noise_acc;
+    }
+    out->seq_acc = s_seq_acc;
+    out->seq_step = s_seq_step;
+    out->prev_r = s_prev_r;
+    out->prev_l = s_prev_l;
+    out->out_acc = s_out_acc;
+}
+
+void pc_audio_load_state(const PcAudioState *in) {
+    for (int i = 0; i < 4; i++) {
+        s_psg[i].on = in->psg[i].on != 0;
+        s_psg[i].volume = in->psg[i].volume;
+        s_psg[i].env_dir = in->psg[i].env_dir;
+        s_psg[i].env_period = in->psg[i].env_period;
+        s_psg[i].env_timer = in->psg[i].env_timer;
+        s_psg[i].length = in->psg[i].length;
+        s_psg[i].phase = in->psg[i].phase;
+        s_psg[i].sweep_period = in->psg[i].sweep_period;
+        s_psg[i].sweep_timer = in->psg[i].sweep_timer;
+        s_psg[i].sweep_shift = in->psg[i].sweep_shift;
+        s_psg[i].sweep_neg = in->psg[i].sweep_neg;
+        s_psg[i].shadow_freq = in->psg[i].shadow_freq;
+        s_psg[i].lfsr = in->psg[i].lfsr;
+        s_psg[i].noise_acc = in->psg[i].noise_acc;
+    }
+    s_seq_acc = in->seq_acc;
+    s_seq_step = in->seq_step;
+    s_prev_r = in->prev_r;
+    s_prev_l = in->prev_l;
+    s_out_acc = in->out_acc;
+}
+
+void pc_audio_clear_queue(void) {
+    if (s_dev) {
+        SDL_ClearQueuedAudio(s_dev);
+    }
+}
+
 void pc_audio_shutdown(void) {
     if (s_dev) {
         SDL_CloseAudioDevice(s_dev);

@@ -214,6 +214,7 @@ add_executable(${PFR_EXE_NAME}
     ${PFR_ROOT}/src/platform_pc/sound_pc.c
     ${PFR_ROOT}/src/platform_pc/layout_check_pc.c
     ${PFR_ROOT}/src/platform_pc/debug_pc.c
+    ${PFR_ROOT}/src/platform_pc/agent_pc.c
     ${PFR_ROOT}/src/platform_pc/isagbprn_pc.c
     ${PFR_ROOT}/src/platform_pc/lang_pc.c
     ${PFR_ROOT}/src/platform_pc/lang_tables_pc.c

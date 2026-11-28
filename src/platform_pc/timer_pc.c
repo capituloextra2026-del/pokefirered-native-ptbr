@@ -96,3 +96,23 @@ void pc_timers_reset(void) {
         s_tm[i] = (Timer){ 0 };
     }
 }
+
+void pc_timers_save_state(PcTimerState out[4]) {
+    for (int i = 0; i < 4; i++) {
+        out[i].running = s_tm[i].running ? 1u : 0u;
+        out[i].reload = s_tm[i].reload;
+        out[i].published = s_tm[i].published;
+        out[i].counter = s_tm[i].counter;
+        out[i].sub = s_tm[i].sub;
+    }
+}
+
+void pc_timers_load_state(const PcTimerState in[4]) {
+    for (int i = 0; i < 4; i++) {
+        s_tm[i].running = in[i].running != 0;
+        s_tm[i].reload = in[i].reload;
+        s_tm[i].published = in[i].published;
+        s_tm[i].counter = in[i].counter;
+        s_tm[i].sub = in[i].sub;
+    }
+}

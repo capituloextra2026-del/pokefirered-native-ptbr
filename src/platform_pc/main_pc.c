@@ -18,9 +18,11 @@
 #include <stdlib.h>
 #include <string.h>
 
+#include "agent_pc.h"
 #include "hw_pc.h"
 #include "pc_hal.h"
 #include "platform_pc.h"
+#include "savestate_pc.h"
 
 void AgbMain(void);
 void RegisterRamReset(uint32_t flags);
@@ -241,6 +243,14 @@ static void run_game(void *arg) {
     pc_crash_install();
     pc_lang_apply();          /* French strings, before the snapshot */
     snapshot_game_data();
+    pc_savestate_set_game_region(GAME_DATA_BEGIN, s_snapshot_size, (uintptr_t)&AgbMain);
+    pc_savestate_set_lang(pc_lang_current());
+    pc_savestate_init();
+    if (pc_agent_enabled()) {
+        pc_irq_set_boundary_hook(pc_agent_on_frame);
+    } else {
+        pc_irq_set_boundary_hook(pc_savestate_on_frame_boundary);
+    }
     if (setjmp(s_reset_jump) != 0) {
         memcpy(GAME_DATA_BEGIN, s_snapshot, s_snapshot_size);
         for (int ch = 0; ch < 4; ch++) {
@@ -268,6 +278,17 @@ int main(int argc, char **argv) {
             cli_lang = argv[++i];
         } else if (strncmp(argv[i], "--lang=", 7) == 0) {
             cli_lang = argv[i] + 7;
+        } else if (strcmp(argv[i], "--agent") == 0) {
+            pc_agent_enable();
+#if defined(_WIN32)
+            _putenv("PFR_HEADLESS=1");
+            _putenv("PFR_FAST=1");
+            _putenv("PFR_MUTE=1");
+#else
+            setenv("PFR_HEADLESS", "1", 1);
+            setenv("PFR_FAST", "1", 1);
+            setenv("PFR_MUTE", "1", 1);
+#endif
         }
     }
     pc_rom_set_cli(cli_rom, cli_dir);
@@ -293,10 +314,14 @@ int main(int argc, char **argv) {
     if (e && *e) {
         s_regs = strdup(e);
     }
-    e = getenv("PFR_INPUT");
-    if (e && *e) {
-        s_input = strdup(e);
-        pc_input_set_override(scripted_input);
+    if (pc_agent_enabled()) {
+        pc_input_set_override(pc_agent_input);
+    } else {
+        e = getenv("PFR_INPUT");
+        if (e && *e) {
+            s_input = strdup(e);
+            pc_input_set_override(scripted_input);
+        }
     }
     pc_run_on_low_stack(run_game, NULL);
     pc_flash_flush();

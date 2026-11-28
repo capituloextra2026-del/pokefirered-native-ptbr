@@ -1,4 +1,5 @@
 #include "gpu_pc.h"
+#include "pc_hal.h"
 
 #include "hw_pc.h"
 
@@ -360,5 +361,23 @@ void pc_gpu_render_frame(uint32_t *out) {
     pc_gpu_frame_start();
     for (int y = 0; y < H; y++) {
         pc_gpu_render_line(y, out + y * W);
+    }
+}
+
+void pc_gpu_save_state(PcGpuState *out) {
+    for (int i = 0; i < 2; i++) {
+        out->refx[i] = s_refx[i];
+        out->refy[i] = s_refy[i];
+        out->rawx[i] = s_rawx[i];
+        out->rawy[i] = s_rawy[i];
+    }
+}
+
+void pc_gpu_load_state(const PcGpuState *in) {
+    for (int i = 0; i < 2; i++) {
+        s_refx[i] = in->refx[i];
+        s_refy[i] = in->refy[i];
+        s_rawx[i] = in->rawx[i];
+        s_rawy[i] = in->rawy[i];
     }
 }
