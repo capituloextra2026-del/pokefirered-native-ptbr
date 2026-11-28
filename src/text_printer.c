@@ -12,6 +12,62 @@ static u16 sLastTextShadowColor;
 
 COMMON_DATA const struct FontInfo *gFonts = NULL;
 COMMON_DATA struct GlyphInfo gGlyphInfo = {0};
+char gPcWindowText[128] = {0};
+
+static char pc_decode_gba_char(u8 c)
+{
+    if (c == 0x00 || c == 0xFE) return ' ';
+    if (c >= 0xA1 && c <= 0xAA) return (char)('0' + (c - 0xA1));
+    if (c >= 0xBB && c <= 0xD4) return (char)('A' + (c - 0xBB));
+    if (c >= 0xD5 && c <= 0xEE) return (char)('a' + (c - 0xD5));
+    if (c == 0xAB) return '!';
+    if (c == 0xAC) return '?';
+    if (c == 0xAD) return '.';
+    if (c == 0xAE) return '-';
+    if (c == 0xB8) return ',';
+    if (c == 0xBA) return '/';
+    if (c == 0xF0) return ':';
+    if (c == 0x01 || c == 0x02 || c == 0x03 || c == 0x42) return 'A';
+    if (c == 0x16 || c == 0x17 || c == 0x68 || c == 0x40) return 'a';
+    if (c == 0x04) return 'C';
+    if (c == 0x19) return 'c';
+    if (c == 0x05 || c == 0x06 || c == 0x07) return 'E';
+    if (c == 0x1A || c == 0x1B || c == 0x1C) return 'e';
+    if (c == 0x5A) return 'I';
+    if (c == 0x6F) return 'i';
+    if (c == 0x0D || c == 0x0E || c == 0x0F || c == 0x43) return 'O';
+    if (c == 0x22 || c == 0x23 || c == 0x24 || c == 0x41) return 'o';
+    if (c == 0x11 || c == 0x12 || c == 0x13) return 'U';
+    if (c == 0x26 || c == 0x27 || c == 0x28) return 'u';
+    return 0;
+}
+
+static void pc_capture_window_text(u8 winId, const u8 *str)
+{
+    char tmp[128];
+    int pos = 0;
+    if (!str) return;
+    tmp[pos++] = 'W';
+    if (winId >= 10) tmp[pos++] = (char)('0' + (winId / 10) % 10);
+    tmp[pos++] = (char)('0' + (winId % 10));
+    tmp[pos++] = ':';
+    for (int i = 0; i < 180 && pos < 120; i++) {
+        u8 c = str[i];
+        if (c == 0xFF) break;
+        if (c == 0xFD || c == 0xFC) {
+            if (c == 0xFC && i + 1 < 180) i++;
+            continue;
+        }
+        char d = pc_decode_gba_char(c);
+        if (d) tmp[pos++] = d;
+    }
+    tmp[pos] = '\0';
+    if (pos > 4) {
+        for (int i = 0; i < 128; i++) {
+            gPcWindowText[i] = (i <= pos) ? tmp[i] : '\0';
+        }
+    }
+}
 
 static const u8 sFontHalfRowOffsets[] =
 {
@@ -72,6 +128,8 @@ bool16 AddTextPrinter(struct TextPrinterTemplate *textSubPrinter, u8 speed, void
 
     if (!gFonts)
         return FALSE;
+
+    pc_capture_window_text(textSubPrinter->windowId, textSubPrinter->currentChar);
 
     sTempTextPrinter.active = TRUE;
     sTempTextPrinter.state = RENDER_STATE_HANDLE_CHAR;

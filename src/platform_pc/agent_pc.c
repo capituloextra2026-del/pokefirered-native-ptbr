@@ -36,6 +36,7 @@
 #include "save.h"
 extern u32 gSaveCounter;
 extern u8 PC_GetStartMenuState(u8 *out_cursor, u8 *out_count, u8 *out_option);
+extern char gPcWindowText[128];
 #include "script.h"
 #include "constants/battle.h"
 #include "constants/event_objects.h"
@@ -123,6 +124,7 @@ typedef struct {
     uint8_t  menu_id;     /* 0=none, 1=Start, 2=Bag, 3=Party, 4=Submenu, 5=Dialog/Choice, 6=Battle */
     uint8_t  menu_cursor;
     uint8_t  menu_option;
+    char     window_text[128];
     uint8_t  screen_gray[120 * 80];
 } AgentObs;
 #pragma pack(pop)
@@ -402,6 +404,7 @@ static void write_obs(uint64_t frame, const uint32_t *argb, uint8_t want_rgb) {
             obs.menu_option = obs.menu_cursor;
         }
     }
+    memcpy(obs.window_text, gPcWindowText, sizeof obs.window_text);
 
     uint8_t ec = 0;
     for (int i = 0; i < OBJECT_EVENTS_COUNT && ec < 16; i++) {
