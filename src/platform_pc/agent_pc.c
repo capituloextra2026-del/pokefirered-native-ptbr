@@ -26,6 +26,7 @@
 #include "overworld.h"
 #include "pokemon.h"
 #include "script.h"
+#include "constants/event_objects.h"
 #include "constants/flags.h"
 
 enum {
@@ -43,6 +44,12 @@ typedef struct {
     uint16_t max_hp;
     uint32_t exp;
 } AgentMon;
+
+typedef struct {
+    int16_t x;
+    int16_t y;
+    uint8_t kind; /* 0=none, 1=NPC/person, 2=item_ball */
+} AgentEntity;
 
 typedef struct {
     uint32_t frame;
@@ -64,6 +71,8 @@ typedef struct {
     uint16_t enemy_hp;
     uint16_t enemy_max_hp;
     uint64_t flags_bitmap;
+    uint8_t  entity_count;
+    AgentEntity entities[16];
     uint8_t  screen_gray[120 * 80];
 } AgentObs;
 #pragma pack(pop)
@@ -164,6 +173,18 @@ static void write_obs(uint64_t frame, const uint32_t *argb, uint8_t want_rgb) {
         obs.enemy_hp = (uint16_t)GetMonData(&gEnemyParty[0], MON_DATA_HP);
         obs.enemy_max_hp = (uint16_t)GetMonData(&gEnemyParty[0], MON_DATA_MAX_HP);
     }
+
+    uint8_t ec = 0;
+    for (int i = 0; i < OBJECT_EVENTS_COUNT && ec < 16; i++) {
+        if (!gObjectEvents[i].active || gObjectEvents[i].isPlayer) {
+            continue;
+        }
+        obs.entities[ec].x = (int16_t)(gObjectEvents[i].currentCoords.x - 7);
+        obs.entities[ec].y = (int16_t)(gObjectEvents[i].currentCoords.y - 7);
+        obs.entities[ec].kind = (gObjectEvents[i].graphicsId == OBJ_EVENT_GFX_ITEM_BALL) ? 2 : 1;
+        ec++;
+    }
+    obs.entity_count = ec;
 
     if (argb) {
         /* Downsample 240x160 ARGB -> 120x80 grayscale (2x2 nearest). */
