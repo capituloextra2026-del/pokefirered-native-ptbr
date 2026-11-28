@@ -24,14 +24,18 @@
 #include "field_player_avatar.h"
 #include "fieldmap.h"
 #include "item.h"
+#include "item_menu.h"
 #include "main.h"
+#include "menu.h"
 #include "metatile_behavior.h"
 #include "money.h"
 #include "overworld.h"
+#include "party_menu.h"
 #include "pokedex.h"
 #include "pokemon.h"
 #include "save.h"
 extern u32 gSaveCounter;
+extern u8 PC_GetStartMenuState(u8 *out_cursor, u8 *out_count, u8 *out_option);
 #include "script.h"
 #include "constants/battle.h"
 #include "constants/event_objects.h"
@@ -116,6 +120,9 @@ typedef struct {
     uint8_t  party_status_mask;
     uint16_t dex_seen;
     uint16_t dex_caught;
+    uint8_t  menu_id;     /* 0=none, 1=Start, 2=Bag, 3=Party, 4=Submenu, 5=Dialog/Choice, 6=Battle */
+    uint8_t  menu_cursor;
+    uint8_t  menu_option;
     uint8_t  screen_gray[120 * 80];
 } AgentObs;
 #pragma pack(pop)
@@ -365,6 +372,35 @@ static void write_obs(uint64_t frame, const uint32_t *argb, uint8_t want_rgb) {
         obs.hm_mask = hm;
         obs.dex_seen = (uint16_t)GetNationalPokedexCount(FLAG_GET_SEEN);
         obs.dex_caught = (uint16_t)GetNationalPokedexCount(FLAG_GET_CAUGHT);
+    }
+
+    {
+        u8 sm_cur = 0, sm_cnt = 0, sm_opt = 0;
+        if (obs.in_battle) {
+            obs.menu_id = 6;
+            obs.menu_cursor = gActionSelectionCursor[0];
+            obs.menu_option = gMoveSelectionCursor[0];
+        } else if (PC_GetStartMenuState(&sm_cur, &sm_cnt, &sm_opt)) {
+            obs.menu_id = 1;
+            obs.menu_cursor = sm_cur;
+            obs.menu_option = sm_opt;
+        } else if (gMain.callback2 == CB2_BagMenuFromStartMenu || gMain.callback2 == CB2_BagMenuFromBattle) {
+            obs.menu_id = 2;
+            obs.menu_cursor = Menu_GetCursorPos();
+            obs.menu_option = obs.menu_cursor;
+        } else if (gMain.callback2 == CB2_PartyMenuFromStartMenu) {
+            obs.menu_id = 3;
+            obs.menu_cursor = Menu_GetCursorPos();
+            obs.menu_option = obs.menu_cursor;
+        } else if (obs.dialog_active) {
+            obs.menu_id = 5;
+            obs.menu_cursor = Menu_GetCursorPos();
+            obs.menu_option = obs.menu_cursor;
+        } else if (gMain.callback1 != CB1_Overworld || !obs.player_free) {
+            obs.menu_id = 4;
+            obs.menu_cursor = Menu_GetCursorPos();
+            obs.menu_option = obs.menu_cursor;
+        }
     }
 
     uint8_t ec = 0;

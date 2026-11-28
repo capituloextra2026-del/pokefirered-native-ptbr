@@ -147,6 +147,16 @@ static const u8 *const sStartMenuDescPointers[] = {
     gStartMenuDesc_Player
 };
 
+u8 PC_GetStartMenuState(u8 *out_cursor, u8 *out_count, u8 *out_option)
+{
+    if (!FuncIsActiveTask(Task_StartMenuHandleInput))
+        return 0;
+    if (out_cursor) *out_cursor = sStartMenuCursorPos;
+    if (out_count)  *out_count  = sNumStartMenuItems;
+    if (out_option) *out_option = (sStartMenuCursorPos < sNumStartMenuItems) ? sStartMenuOrder[sStartMenuCursorPos] : 0xFF;
+    return 1;
+}
+
 static const struct BgTemplate sBGTemplates_AfterLinkSaveMessage[] = {
     {
         .bg = 0,
