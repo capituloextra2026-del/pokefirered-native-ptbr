@@ -387,6 +387,16 @@ static void write_obs(uint64_t frame, const uint32_t *argb, uint8_t want_rgb) {
             ec++;
         }
     }
+    /* Exporta gatilhos/colisores de cutscene carregados no mapa atual (coordEvents, kind = 4). */
+    if (gMain.callback1 == CB1_Overworld && gMapHeader.events != NULL && gMapHeader.events->coordEvents != NULL) {
+        int cc = gMapHeader.events->coordEventCount;
+        for (int i = 0; i < cc && ec < 16; i++) {
+            obs.entities[ec].x = (int16_t)gMapHeader.events->coordEvents[i].x;
+            obs.entities[ec].y = (int16_t)gMapHeader.events->coordEvents[i].y;
+            obs.entities[ec].kind = 4;
+            ec++;
+        }
+    }
     obs.entity_count = ec;
 
     if (gSaveBlock1Ptr != NULL && !obs.in_battle && gMain.callback1 == CB1_Overworld) {
